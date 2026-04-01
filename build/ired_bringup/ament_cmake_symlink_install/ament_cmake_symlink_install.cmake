@@ -23,7 +23,7 @@ function(ament_cmake_symlink_install_directory cmake_current_source_dir)
 
   # make destination absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_bringup/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_bringup/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -123,7 +123,7 @@ function(ament_cmake_symlink_install_files cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_bringup/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_bringup/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -181,7 +181,7 @@ function(ament_cmake_symlink_install_programs cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_bringup/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_bringup/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -251,7 +251,7 @@ function(ament_cmake_symlink_install_targets)
 
     # make destination an absolute path and ensure that it exists
     if(NOT IS_ABSOLUTE "${destination}")
-      set(destination "/home/pp/Tawan-pe-/install/ired_bringup/${destination}")
+      set(destination "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_bringup/${destination}")
     endif()
     if(NOT EXISTS "${destination}")
       file(MAKE_DIRECTORY "${destination}")
@@ -311,58 +311,58 @@ message(STATUS "Execute custom install script")
 # begin of custom install code
 
 # install("TARGETS" "forward_kinematics_node" "inverse_kinematics_node" "imu_node" "iredcr_modbus_node" "odom_node" "DESTINATION" "lib/ired_bringup")
-include("/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
+include("/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(DIRECTORY "launch" "param" "urdf" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_directory("/home/pp/Tawan-pe-/src/robot/ired_bringup" DIRECTORY "launch" "param" "urdf" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_directory("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" DIRECTORY "launch" "param" "urdf" "DESTINATION" "share/ired_bringup")
 
 # install(DIRECTORY "include/" "DESTINATION" "include/")
-ament_cmake_symlink_install_directory("/home/pp/Tawan-pe-/src/robot/ired_bringup" DIRECTORY "include/" "DESTINATION" "include/")
+ament_cmake_symlink_install_directory("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" DIRECTORY "include/" "DESTINATION" "include/")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_bringup" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_bringup" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_bringup" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_bringup" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_bringup" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_bringup/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_bringup/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_bringup/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_bringup/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_bringup/environment")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_bringup/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_bringup/environment")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_bringup/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_bringup/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_bringup/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_bringup/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_bringup/environment")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_bringup/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_bringup/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_bringup")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_bringup")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_bringup")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_bringup")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_bringup")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/packages/ired_bringup" "DESTINATION" "share/ament_index/resource_index/packages")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/packages/ired_bringup" "DESTINATION" "share/ament_index/resource_index/packages")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/packages/ired_bringup" "DESTINATION" "share/ament_index/resource_index/packages")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_index/share/ament_index/resource_index/packages/ired_bringup" "DESTINATION" "share/ament_index/resource_index/packages")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_export_include_directories/ament_cmake_export_include_directories-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake" "DESTINATION" "share/ired_bringup/cmake")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake" "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_core/ired_bringupConfig-version.cmake" "DESTINATION" "share/ired_bringup/cmake")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake" "/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_core/ired_bringupConfig-version.cmake" "DESTINATION" "share/ired_bringup/cmake")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake" "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_core/ired_bringupConfig-version.cmake" "DESTINATION" "share/ired_bringup/cmake")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake" "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_core/ired_bringupConfig-version.cmake" "DESTINATION" "share/ired_bringup/cmake")
 
-# install(FILES "/home/pp/Tawan-pe-/src/robot/ired_bringup/package.xml" "DESTINATION" "share/ired_bringup")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_bringup" FILES "/home/pp/Tawan-pe-/src/robot/ired_bringup/package.xml" "DESTINATION" "share/ired_bringup")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/package.xml" "DESTINATION" "share/ired_bringup")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/package.xml" "DESTINATION" "share/ired_bringup")

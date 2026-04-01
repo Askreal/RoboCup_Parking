@@ -1,0 +1,29 @@
+[2.577s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data
+[3.377s] running develop
+[3.841s] running egg_info
+[3.841s] creating ros2_aruco.egg-info
+[3.872s] writing ros2_aruco.egg-info/PKG-INFO
+[3.873s] writing dependency_links to ros2_aruco.egg-info/dependency_links.txt
+[3.873s] writing entry points to ros2_aruco.egg-info/entry_points.txt
+[3.873s] writing requirements to ros2_aruco.egg-info/requires.txt
+[3.873s] writing top-level names to ros2_aruco.egg-info/top_level.txt
+[3.873s] writing manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[3.943s] reading manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[3.945s] writing manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[3.979s] running build_ext
+[3.980s] Creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages/ros2-aruco.egg-link (link to .)
+[3.982s] Installing aruco_generate_marker script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[3.982s] Installing aruco_node script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[3.985s] 
+[3.986s] Installed /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco
+[3.986s] running symlink_data
+[3.986s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ament_index
+[3.986s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ament_index/resource_index
+[3.987s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ament_index/resource_index/packages
+[3.987s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/resource/ros2_aruco -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ament_index/resource_index/packages
+[3.987s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/package.xml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco
+[3.987s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/launch
+[3.987s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/launch/aruco_recognition.launch.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/launch
+[3.987s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/config
+[3.987s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/config/aruco_parameters.yaml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/config
+[4.079s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data

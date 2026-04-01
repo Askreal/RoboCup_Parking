@@ -1,0 +1,51 @@
+[0.121s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ired_aruco -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco
+[1.701s] -- The C compiler identification is GNU 13.3.0
+[1.701s] -- The CXX compiler identification is GNU 13.3.0
+[1.701s] -- Detecting C compiler ABI info
+[1.701s] -- Detecting C compiler ABI info - done
+[1.701s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.701s] -- Detecting C compile features
+[1.701s] -- Detecting C compile features - done
+[1.701s] -- Detecting CXX compiler ABI info
+[1.701s] -- Detecting CXX compiler ABI info - done
+[1.702s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.702s] -- Detecting CXX compile features
+[1.702s] -- Detecting CXX compile features - done
+[1.702s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.702s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.702s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.702s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.702s] -- Found ros2_aruco_interfaces: 0.1.0 (/home/pi/robot_ws/install/ros2_aruco_interfaces/share/ros2_aruco_interfaces/cmake)
+[1.702s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.702s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.702s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.702s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.702s] -- Configuring done (1.5s)
+[1.702s] -- Generating done (0.0s)
+[1.702s] -- Build files have been written to: /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco
+[1.705s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ired_aruco -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco
+[1.706s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco -- -j16 -l16
+[1.766s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco -- -j16 -l16
+[1.767s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco
+[1.778s] -- Install configuration: ""
+[1.778s] -- Execute custom install script
+[1.779s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/launch/aruco_detect.launch.py
+[1.794s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/rviz/aruco.rviz
+[1.806s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/config/camera_calibration/ost.txt
+[1.817s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/config/camera_calibration/ost.yaml
+[1.829s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/package_run_dependencies/ired_aruco
+[1.842s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/parent_prefix_path/ired_aruco
+[1.854s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/ament_prefix_path.sh
+[1.867s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/ament_prefix_path.dsv
+[1.880s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/path.sh
+[1.893s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/path.dsv
+[1.905s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.bash
+[1.917s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.sh
+[1.929s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.zsh
+[1.939s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.dsv
+[1.953s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/package.dsv
+[1.967s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/packages/ired_aruco
+[1.979s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/cmake/ired_arucoConfig.cmake
+[1.992s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/cmake/ired_arucoConfig-version.cmake
+[2.010s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_aruco/share/ired_aruco/package.xml
+[2.025s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco

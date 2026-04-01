@@ -1,8 +1,8 @@
-# Install script for directory: /home/pp/Tawan-pe-/src/robot/cms
+# Install script for directory: /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/pp/Tawan-pe-/install/csm")
+  set(CMAKE_INSTALL_PREFIX "/home/pi/tawanpe_comback/RoboCup_Parking/install/csm")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -43,7 +43,7 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/pp/Tawan-pe-/build/csm/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
+  include("/home/pi/tawanpe_comback/RoboCup_Parking/build/csm/ament_cmake_symlink_install/ament_cmake_symlink_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -54,5 +54,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/pp/Tawan-pe-/build/csm/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/pi/tawanpe_comback/RoboCup_Parking/build/csm/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

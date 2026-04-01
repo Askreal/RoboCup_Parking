@@ -1,1 +1,1 @@
-/home/pp/Tawan-pe-/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake
+/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_bringup/ament_cmake_core/ired_bringupConfig.cmake

@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "rosidl_typesupport_interface/macros.h"
-#include "ired_msgs/msg/detail/motor_control__functions.h"
 #include "ired_msgs/msg/detail/motor_control__type_support.h"
+#include "ired_msgs/msg/detail/motor_control__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
 #include "ired_msgs/msg/detail/motor_control__struct.h"
 
 #ifdef __cplusplus

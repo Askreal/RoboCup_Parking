@@ -1,1 +1,1 @@
-/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash
+/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash

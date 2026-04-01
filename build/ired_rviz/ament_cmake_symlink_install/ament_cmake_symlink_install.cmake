@@ -23,7 +23,7 @@ function(ament_cmake_symlink_install_directory cmake_current_source_dir)
 
   # make destination absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_rviz/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -123,7 +123,7 @@ function(ament_cmake_symlink_install_files cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_rviz/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -181,7 +181,7 @@ function(ament_cmake_symlink_install_programs cmake_current_source_dir)
 
   # make destination an absolute path and ensure that it exists
   if(NOT IS_ABSOLUTE "${ARG_DESTINATION}")
-    set(ARG_DESTINATION "/home/pp/Tawan-pe-/install/ired_rviz/${ARG_DESTINATION}")
+    set(ARG_DESTINATION "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/${ARG_DESTINATION}")
   endif()
   if(NOT EXISTS "${ARG_DESTINATION}")
     file(MAKE_DIRECTORY "${ARG_DESTINATION}")
@@ -251,7 +251,7 @@ function(ament_cmake_symlink_install_targets)
 
     # make destination an absolute path and ensure that it exists
     if(NOT IS_ABSOLUTE "${destination}")
-      set(destination "/home/pp/Tawan-pe-/install/ired_rviz/${destination}")
+      set(destination "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/${destination}")
     endif()
     if(NOT EXISTS "${destination}")
       file(MAKE_DIRECTORY "${destination}")
@@ -311,46 +311,46 @@ message(STATUS "Execute custom install script")
 # begin of custom install code
 
 # install(DIRECTORY "launch" "rviz" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_directory("/home/pp/Tawan-pe-/src/robot/ired_rviz" DIRECTORY "launch" "rviz" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_directory("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" DIRECTORY "launch" "rviz" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_rviz" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_rviz" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_rviz" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ired_rviz" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_rviz" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_rviz" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_rviz" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/ired_rviz" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_rviz/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_rviz/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh" "DESTINATION" "share/ired_rviz/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_rviz/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_rviz/environment")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_rviz/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/ament_prefix_path.dsv" "DESTINATION" "share/ired_rviz/environment")
 
 # install(FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_rviz/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_rviz/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/opt/ros/jazzy/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/ired_rviz/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_rviz/environment")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_rviz/environment")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_rviz/environment")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/ired_rviz/environment")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.bash" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.sh" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.zsh" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_environment_hooks/package.dsv" "DESTINATION" "share/ired_rviz")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/packages/ired_rviz" "DESTINATION" "share/ament_index/resource_index/packages")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/packages/ired_rviz" "DESTINATION" "share/ament_index/resource_index/packages")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/packages/ired_rviz" "DESTINATION" "share/ament_index/resource_index/packages")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_index/share/ament_index/resource_index/packages/ired_rviz" "DESTINATION" "share/ament_index/resource_index/packages")
 
-# install(FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake" "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_core/ired_rvizConfig-version.cmake" "DESTINATION" "share/ired_rviz/cmake")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake" "/home/pp/Tawan-pe-/build/ired_rviz/ament_cmake_core/ired_rvizConfig-version.cmake" "DESTINATION" "share/ired_rviz/cmake")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake" "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig-version.cmake" "DESTINATION" "share/ired_rviz/cmake")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake" "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig-version.cmake" "DESTINATION" "share/ired_rviz/cmake")
 
-# install(FILES "/home/pp/Tawan-pe-/src/robot/ired_rviz/package.xml" "DESTINATION" "share/ired_rviz")
-ament_cmake_symlink_install_files("/home/pp/Tawan-pe-/src/robot/ired_rviz" FILES "/home/pp/Tawan-pe-/src/robot/ired_rviz/package.xml" "DESTINATION" "share/ired_rviz")
+# install(FILES "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz/package.xml" "DESTINATION" "share/ired_rviz")
+ament_cmake_symlink_install_files("/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz" FILES "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_rviz/package.xml" "DESTINATION" "share/ired_rviz")

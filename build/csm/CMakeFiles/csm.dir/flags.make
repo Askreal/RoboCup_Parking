@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -Dcsm_EXPORTS
 
-CXX_INCLUDES = -I/home/pp/Tawan-pe-/src/robot/cms/include -I/home/pp/Tawan-pe-/src/robot/cms/src -I/usr/include/eigen3
+CXX_INCLUDES = -I/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms/include -I/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms/src -I/usr/include/eigen3
 
 CXX_FLAGS = -fPIC
 

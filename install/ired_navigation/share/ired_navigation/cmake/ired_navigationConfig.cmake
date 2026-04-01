@@ -1,1 +1,1 @@
-/home/pp/Tawan-pe-/build/ired_navigation/ament_cmake_core/ired_navigationConfig.cmake
+/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation/ament_cmake_core/ired_navigationConfig.cmake

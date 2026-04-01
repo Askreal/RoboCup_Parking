@@ -18,32 +18,40 @@ class OmniDockingController(Node):
             '/station_vector', 
             self.error_callback,  
             10
-        )
+                )
+        # ── PID Gains ──────────────────────────────────────────────────────────
+        self.kp_x   = 0.35
+        self.kp_y   = 0.25   # ✅ Was 0.0 — y error is ~0.084, needs correction
+        self.kp_yaw = 0.20   # ✅ Was 0.0 — yaw error is ~-0.088, needs correction
 
-        # ── PID Gains (tune these on real hardware!) ──────────────────────────
-        self.kp_x   = 0.5
-        self.kp_y   = 0.5
-        self.kp_yaw = 0.8
+        self.ki_x   = 0.01   # Small integral to overcome steady-state on X
+        self.ki_y   = 0.005  # ✅ Small I for Y
+        self.ki_yaw = 0.005  # ✅ Small I for yaw
 
-        self.ki_x   = 0.01   
-        self.ki_y   = 0.01
-        self.ki_yaw = 0.02
-
-        self.kd_x   = 0.05   
-        self.kd_y   = 0.05
-        self.kd_yaw = 0.1
+        self.kd_x   = 0.08
+        self.kd_y   = 0.05   # ✅ Dampen the noisy Y signal
+        self.kd_yaw = 0.05   # ✅ Dampen the noisy Z signal     
+        self.get_logger().info("🔥 Running PID Update V2")
 
         # ── Velocity Limits ───────────────────────────────────────────────────
-        self.max_linear  = 0.3   # m/s
-        self.max_angular = 0.5   # rad/s
+        self.max_linear  = 0.3
+        self.max_angular = 0.5
 
-        # ── Deadband: ignore tiny errors (prevents micro-jitter) ──────────────
-        self.deadband_xy  = 0.01   # meters
-        self.deadband_yaw = 0.005  # radians
+        # ── Add these approach zones ──────────────────────────────────────────
+        self.slow_zone   = 0.20   # meters — start slowing down
+        self.crawl_zone  = 0.10   # meters — near-contact crawl speed
+        self.max_linear_slow  = 0.10  # m/s in slow zone
+        self.max_linear_crawl = 0.04  # m/s in crawl zone
 
-        # ── Docking Complete Thresholds ───────────────────────────────────────
-        self.goal_xy  = 0.02   # meters 
-        self.goal_yaw = 0.01   # radians
+            # ── Deadband ───────────────────────────────────────────────────────────
+        self.deadband_xy  = 0.015  # ✅ Raised slightly — Y/Z are very noisy near 0
+        self.deadband_yaw = 0.015  # ✅ Raised to suppress z noise
+
+        # ── Docking Complete Thresholds ────────────────────────────────────────
+        self.goal_x   = 0.069  # Keep — x is already stable here
+        self.goal_y   = 0.020  # ✅ Relaxed from 0.003 — noise floor is ~±0.02
+        self.goal_yaw = 0.020  # ✅ Was 0.0 — impossible to hit; relaxed to ±0.02
+        
 
         # ── PID State ─────────────────────────────────────────────────────────
         self.integral  = [0.0, 0.0, 0.0]   
@@ -58,7 +66,6 @@ class OmniDockingController(Node):
         # ── State ─────────────────────────────────────────────────────────────
         self.docking_complete = False
         self.dt = 0.05  
-
         self.get_logger().info('✅ Omni Docking Controller Ready! Waiting for errors...')
 
     # ─────────────────────────────────────────────────────────────────────────
@@ -74,16 +81,22 @@ class OmniDockingController(Node):
 
         # ── 1. Check if docking is complete ───────────────────────────────────
         xy_error = math.hypot(error_x, error_y)
-        if xy_error < self.goal_xy and abs(error_yaw) < self.goal_yaw:
+        if abs(error_x) < self.goal_x and abs(error_y) < self.goal_y and abs(error_yaw) < self.goal_yaw:            
             self.get_logger().info('🎯 Docking Complete! Robot stopped.')
             self.docking_complete = True
             self.publish_stop()
             return
 
         # ── 2. Apply Deadband (ignore noise near zero) ────────────────────────
-        if abs(error_x)   < self.deadband_xy:  error_x   = 0.0
-        if abs(error_y)   < self.deadband_xy:  error_y   = 0.0
-        if abs(error_yaw) < self.deadband_yaw: error_yaw = 0.0
+        if abs(error_x)   < self.deadband_xy:  
+            error_x   = 0.0
+            self.get_logger().info("error_x in deadband")
+        if abs(error_y)   < self.deadband_xy:  
+            error_y   = 0.0
+            self.get_logger().info("error_x in deadband")
+        if abs(error_yaw) < self.deadband_yaw: 
+            error_yaw = 0.0
+            self.get_logger().info("error_x in deadband")
 
         errors = [error_x, error_y, error_yaw]
 
@@ -103,19 +116,31 @@ class OmniDockingController(Node):
 
         self.prev_error = errors
 
-        # ── 4. Build & Clamp TwistStamped message ─────────────────────────────
-        # 🎯 ต้องใส่ Header, Stamp และ Frame ID ก่อนส่ง
+        # ── 4. Dynamic speed limit based on X distance ────────────────────────
+        if abs(error_x) < self.crawl_zone:
+            effective_max = self.max_linear_crawl   # Very close — crawl
+        elif abs(error_x) < self.slow_zone:
+            # Linear interpolation between crawl and full speed
+            t = (abs(error_x) - self.crawl_zone) / (self.slow_zone - self.crawl_zone)
+            effective_max = self.max_linear_crawl + t * (self.max_linear_slow - self.max_linear_crawl)
+        else:
+            effective_max = self.max_linear         # Far away — full speed
+
         cmd = TwistStamped()
         cmd.header.stamp = self.get_clock().now().to_msg()
         cmd.header.frame_id = 'base_link'
-        
-        cmd.twist.linear.x  = self._clamp(outputs[0], self.max_linear)
-        cmd.twist.linear.y  = self._clamp(outputs[1], self.max_linear)
+
+        cmd.twist.linear.x  = self._clamp(outputs[0], effective_max)   # ✅ Ramp limited
+        cmd.twist.linear.y  = self._clamp(outputs[1], effective_max)   # ✅ Same limit
         cmd.twist.angular.z = self._clamp(outputs[2], self.max_angular)
 
         self.cmd_pub.publish(cmd)
 
         self.get_logger().info(
+            f'pid_x = ({self.kp_x} , {self.ki_x} , {self.kd_x})'
+            f'pid_y = ({self.kp_y} , {self.ki_y} , {self.kd_y})'
+            f'pid_yaw = ({self.kp_yaw} , {self.ki_yaw} , {self.kd_yaw})'
+
             f'err=({error_x:.3f}, {error_y:.3f}, {error_yaw:.3f}) → '
             f'cmd=({cmd.twist.linear.x:.3f}, {cmd.twist.linear.y:.3f}, {cmd.twist.angular.z:.3f})'
         )
