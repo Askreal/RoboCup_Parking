@@ -10,43 +10,32 @@ class OmniDockingController(Node):
 
         # ── Publishers & Subscribers ──────────────────────────────────────────
         # 🎯 เปลี่ยนชนิดข้อความเป็น TwistStamped
-        self.cmd_pub = self.create_publisher(
-                TwistStamped, 
-                '/cmd_vel', 10)
+        self.cmd_pub = self.create_publisher(TwistStamped, '/cmd_vel', 10)
         self.error_sub = self.create_subscription(
             Vector3, 
-            '/station_vector', 
+            '/docking_error', 
             self.error_callback,  
             10
-                )
-        # ── PID Gains (V7: The Final Polish) ──────────────────────────────────
-        self.kp_x   = 0.30   # 🏆 ลูกรักคนเดิม ห้ามแตะ!
-        
-        self.kp_y   = 0.30   # 📉 ลดลงนิดนึง เพื่อลดความเกรี้ยวกราด
-        self.kp_yaw = 0.30   # 📉 ลดลงจาก 0.40 เพื่อกันไม่ให้มันเหวี่ยงทะลุเป้า
+        )
 
-        self.ki_x   = 0.0    
-        self.ki_y   = 0.01   # 📉 หรี่ลงครึ่งนึง ให้มันค่อยๆ ดึงกลับแบบผู้ดี
-        self.ki_yaw = 0.01   # 📉 หรี่ลงครึ่งนึง ป้องกันอาการคลื่นทะเล
+        # ── PID Gains (tune these on real hardware!) ──────────────────────────
+        self.kp_x   = 0.5
+        self.kp_y   = 0.5
+        self.kp_yaw = 0.8
 
-        self.kd_x   = 0.08   # 🏆 ลูกรัก ห้ามแตะ!
-        self.kd_y   = 0.0    # 🚫 สั่งประหาร! ปิดโช้คอัพทิ้ง เพื่อฆ่าแถบสีแดงหนาๆ
-        self.kd_yaw = 0.0    # 🚫 สั่งประหาร! ปิดทิ้งไปเลย ลดการแกว่งของเซ็นเซอร์
-        
-        self.get_logger().info("🔥 Running PID Update V7: Noisy Killer")
+        self.ki_x   = 0.01   
+        self.ki_y   = 0.01
+        self.ki_yaw = 0.02
+
+        self.kd_x   = 0.05   
+        self.kd_y   = 0.05
+        self.kd_yaw = 0.1
 
         # ── Velocity Limits ───────────────────────────────────────────────────
-        self.max_linear  = 0.3
-        self.max_angular = 0.5
-
-        # ── Add these approach zones ──────────────────────────────────────────
-        self.slow_zone   = 0.20   # meters — start slowing down
-        self.crawl_zone  = 0.10   # meters — near-contact crawl speed
-        self.max_linear_slow  = 0.10  # m/s in slow zone
-        self.max_linear_crawl = 0.04  # m/s in crawl zone
+        self.max_linear  = 0.3   # m/s
+        self.max_angular = 0.5   # rad/s
 
         # ── Deadband (ด่านเมินเฉยต่อ Noise ป้องกันมอเตอร์สั่น) ───────────────────
-        # ขยายขึ้นมานิดนึง เพื่อฆ่าก้อนสีแดงหนาๆ ทิ้ง หุ่นจะได้ไม่สั่นยุกยิกตอนสไลด์
         self.deadband_xy  = 0.03  
         self.deadband_yaw = 0.05  
 
@@ -56,12 +45,11 @@ class OmniDockingController(Node):
         
         # ✅ ขยายประตูแกน Z ให้กว้างระดับ -0.1 ถึง 0.1 ตามที่คุณต้องการ!
         self.goal_yaw = 0.10
-        
 
         # ── PID State ─────────────────────────────────────────────────────────
         self.integral  = [0.0, 0.0, 0.0]   
         self.prev_error = [0.0, 0.0, 0.0]
-        self.integral_limit  = 0.3           
+        self.integral_limit = 0.3           
 
         # ── Watchdog: stop robot if perception node dies ──────────────────────
         self.watchdog_timeout = 0.5         
@@ -71,6 +59,7 @@ class OmniDockingController(Node):
         # ── State ─────────────────────────────────────────────────────────────
         self.docking_complete = False
         self.dt = 0.05  
+
         self.get_logger().info('✅ Omni Docking Controller Ready! Waiting for errors...')
 
     # ─────────────────────────────────────────────────────────────────────────
@@ -136,26 +125,48 @@ class OmniDockingController(Node):
         else:
             effective_max = self.max_linear         # Far away — full speed
 
+        # ── Phase thresholds ──────────────────────────────────
+        self.phase_yaw_only  = 0.40   # m  — beyond this: yaw correction only
+        self.phase_align     = 0.20   # m  — between 0.20–0.40: Y + Yaw
+                                    #      below 0.20: X only (blind dock)
+
+        if current_distance_x > self.phase_yaw_only:  # e.g. 0.40 m
+            # Phase 1: Creep forward slowly, focus on Yaw
+            x_limit = self.max_linear * 0.3   # only 30% forward speed
+            outputs[1] = 0.0                  # no Y correction yet
+            # Yaw runs at full gain
+
+        elif current_distance_x > self.phase_align:   # e.g. 0.20 m
+            # Phase 2: Medium forward, correct Y + Yaw
+            x_limit = self.max_linear * 0.6   # 60% forward speed
+            # Y and Yaw both run freely
+
+        else:
+            # Phase 3: Gate check
+            y_ready   = abs(error_y)   < self.goal_y
+            yaw_ready = abs(error_yaw) < self.goal_yaw
+
+            if y_ready and yaw_ready:
+                x_limit = self.max_linear     # full speed commit
+                outputs[1] = 0.0
+                outputs[2] = 0.0
+                self.integral[1] = 0.0
+                self.integral[2] = 0.0
+            else:
+                # Hold X, finish aligning
+                x_limit = 0.0
+                self.get_logger().warn(
+                    f'⚠️ Holding X — aligning: '
+                    f'Y={error_y:.3f}, Yaw={error_yaw:.3f}'
+                )
+
         cmd = TwistStamped()
         cmd.header.stamp = self.get_clock().now().to_msg()
         cmd.header.frame_id = 'base_link'
 
-        cmd.twist.linear.x  = self._clamp(outputs[0], effective_max)   # ✅ Ramp limited
-        cmd.twist.linear.y  = self._clamp(outputs[1], effective_max)   # ✅ Same limit
+        cmd.twist.linear.x  = self._clamp(outputs[0], x_limit)
+        cmd.twist.linear.y  = self._clamp(outputs[1], self.max_linear)
         cmd.twist.angular.z = self._clamp(outputs[2], self.max_angular)
-
-        # ── 5. ท่าไม้ตาย V8 "หลับตาจอด" (Blind Docking Override) ────────────────
-        # ถ้าระยะห่างน้อยกว่า 15 เซนติเมตร (ปรับระยะได้ตามความเหมาะสมของ Lidar คุณ)
-        if current_distance_x < 0.15:
-            # ห้ามพิมพ์ Log ตรงนี้โดยตรง ไม่งั้นมันจะสแปมหน้าจอรัวๆ (ถ้าจะพิมพ์ให้ใช้ info_once หรือ throttle)
-            # สั่งเตะปลั๊ก Y และ Yaw ทิ้ง! ล็อกพวงมาลัยวิ่งตรงอย่างเดียว
-            cmd.twist.linear.y = 0.0
-            cmd.twist.angular.z = 0.0
-            
-            # เคลียร์ค่า Integral ทิ้งด้วย เพื่อไม่ให้มันสะสมพลังงานตอนหลับตา
-            self.integral[1] = 0.0
-            self.integral[2] = 0.0
-        # ──────────────────────────────────────────────────────────────────────
 
         self.cmd_pub.publish(cmd)
 
