@@ -45,14 +45,17 @@ class OmniDockingController(Node):
         self.max_linear_slow  = 0.10  # m/s in slow zone
         self.max_linear_crawl = 0.04  # m/s in crawl zone
 
-            # ── Deadband ───────────────────────────────────────────────────────────
-        self.deadband_xy  = 0.015  # ✅ Raised slightly — Y/Z are very noisy near 0
-        self.deadband_yaw = 0.015  # ✅ Raised to suppress z noise
+        # ── Deadband (ด่านเมินเฉยต่อ Noise ป้องกันมอเตอร์สั่น) ───────────────────
+        # ขยายขึ้นมานิดนึง เพื่อฆ่าก้อนสีแดงหนาๆ ทิ้ง หุ่นจะได้ไม่สั่นยุกยิกตอนสไลด์
+        self.deadband_xy  = 0.03  
+        self.deadband_yaw = 0.05  
 
-        # ── Docking Complete Thresholds ────────────────────────────────────────
-        self.goal_x   = 0.005  # Keep — x is already stable here
-        self.goal_y   = 0.020  # ✅ Relaxed from 0.003 — noise floor is ~±0.02
-        self.goal_yaw = 0.020  # ✅ Was 0.0 — impossible to hit; relaxed to ±0.02
+        # ── Docking Complete Thresholds (ประตูชัย) ────────────────────────────
+        self.goal_x   = 0.069  # (ใช้ค่าเดิมที่คุณตั้งไว้ได้เลยครับ)
+        self.goal_y   = 0.03   # ขยายให้กว้างนิดนึง จะได้ประกาศจบงานง่ายขึ้น
+        
+        # ✅ ขยายประตูแกน Z ให้กว้างระดับ -0.1 ถึง 0.1 ตามที่คุณต้องการ!
+        self.goal_yaw = 0.10
         
 
         # ── PID State ─────────────────────────────────────────────────────────
@@ -71,7 +74,7 @@ class OmniDockingController(Node):
         self.get_logger().info('✅ Omni Docking Controller Ready! Waiting for errors...')
 
     # ─────────────────────────────────────────────────────────────────────────
-    def error_callback(self, msg: Vector3):
+    def error_callback(self, msg): # Type hint อาจจะเอาออกหรือใส่ : Vector3 ตามเดิมก็ได้ครับ
         if self.docking_complete:
             return
 
@@ -92,13 +95,15 @@ class OmniDockingController(Node):
         # ── 2. Apply Deadband (ignore noise near zero) ────────────────────────
         if abs(error_x)   < self.deadband_xy:  
             error_x   = 0.0
-            self.get_logger().info("error_x in deadband")
+            # self.get_logger().info("error_x in deadband") # คอมเมนต์ไว้จะได้ไม่รกหน้าจอ
+        
         if abs(error_y)   < self.deadband_xy:  
             error_y   = 0.0
-            self.get_logger().info("error_x in deadband")
+            # self.get_logger().info("error_y in deadband") # แก้ชื่อให้ถูก
+            
         if abs(error_yaw) < self.deadband_yaw: 
             error_yaw = 0.0
-            self.get_logger().info("error_x in deadband")
+            # self.get_logger().info("error_yaw in deadband") # แก้ชื่อให้ถูก
 
         errors = [error_x, error_y, error_yaw]
 
@@ -119,11 +124,14 @@ class OmniDockingController(Node):
         self.prev_error = errors
 
         # ── 4. Dynamic speed limit based on X distance ────────────────────────
-        if abs(error_x) < self.crawl_zone:
+        # เราใช้ msg.x (ระยะจริง) แทน error_x เพราะ error_x อาจโดน Deadband บังคับเป็น 0 ไปแล้ว
+        current_distance_x = abs(msg.x) 
+
+        if current_distance_x < self.crawl_zone:
             effective_max = self.max_linear_crawl   # Very close — crawl
-        elif abs(error_x) < self.slow_zone:
+        elif current_distance_x < self.slow_zone:
             # Linear interpolation between crawl and full speed
-            t = (abs(error_x) - self.crawl_zone) / (self.slow_zone - self.crawl_zone)
+            t = (current_distance_x - self.crawl_zone) / (self.slow_zone - self.crawl_zone)
             effective_max = self.max_linear_crawl + t * (self.max_linear_slow - self.max_linear_crawl)
         else:
             effective_max = self.max_linear         # Far away — full speed
@@ -136,14 +144,23 @@ class OmniDockingController(Node):
         cmd.twist.linear.y  = self._clamp(outputs[1], effective_max)   # ✅ Same limit
         cmd.twist.angular.z = self._clamp(outputs[2], self.max_angular)
 
+        # ── 5. ท่าไม้ตาย V8 "หลับตาจอด" (Blind Docking Override) ────────────────
+        # ถ้าระยะห่างน้อยกว่า 15 เซนติเมตร (ปรับระยะได้ตามความเหมาะสมของ Lidar คุณ)
+        if current_distance_x < 0.15:
+            # ห้ามพิมพ์ Log ตรงนี้โดยตรง ไม่งั้นมันจะสแปมหน้าจอรัวๆ (ถ้าจะพิมพ์ให้ใช้ info_once หรือ throttle)
+            # สั่งเตะปลั๊ก Y และ Yaw ทิ้ง! ล็อกพวงมาลัยวิ่งตรงอย่างเดียว
+            cmd.twist.linear.y = 0.0
+            cmd.twist.angular.z = 0.0
+            
+            # เคลียร์ค่า Integral ทิ้งด้วย เพื่อไม่ให้มันสะสมพลังงานตอนหลับตา
+            self.integral[1] = 0.0
+            self.integral[2] = 0.0
+        # ──────────────────────────────────────────────────────────────────────
+
         self.cmd_pub.publish(cmd)
 
         self.get_logger().info(
-            f'pid_x = ({self.kp_x} , {self.ki_x} , {self.kd_x})'
-            f'pid_y = ({self.kp_y} , {self.ki_y} , {self.kd_y})'
-            f'pid_yaw = ({self.kp_yaw} , {self.ki_yaw} , {self.kd_yaw})'
-
-            f'err=({error_x:.3f}, {error_y:.3f}, {error_yaw:.3f}) → '
+            f'err=({msg.x:.3f}, {msg.y:.3f}, {msg.z:.3f}) → '
             f'cmd=({cmd.twist.linear.x:.3f}, {cmd.twist.linear.y:.3f}, {cmd.twist.angular.z:.3f})'
         )
 
