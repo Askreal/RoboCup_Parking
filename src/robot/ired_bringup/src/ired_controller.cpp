@@ -133,7 +133,7 @@
                     motor_data_msg_.pid_motor_rear_left[i]      = pid_data_.at(i + 6);
                     motor_data_msg_.pid_motor_rear_right[i]     = pid_data_.at(i + 9);
                 }
-            } else
+            } else{
                 RCLCPP_ERROR(this->get_logger(), "iRED Controller : Cannot read PID Data");
             update_pid_data_check_ = false;
         }

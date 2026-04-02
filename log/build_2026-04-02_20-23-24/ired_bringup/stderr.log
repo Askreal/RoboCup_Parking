@@ -1,0 +1,21 @@
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:88:11:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+   88 |         } [01;31m[Kelse[m[K {
+      |           [01;31m[K^~~~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:93:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+   93 |         [01;31m[Kif[m[K (imu_reset_check_) {
+      |         [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:103:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  103 |         [01;31m[Kif[m[K (pid_reset_check_) {
+      |         [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:113:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  113 |         [01;31m[Kif[m[K (pid_tuning_check_) {
+      |         [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:127:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  127 |         [01;31m[Kif[m[K (update_pid_data_check_) {
+      |         [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:140:5:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  140 |     [01;31m[K}[m[K
+      |     [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/iredcr_modbus_node.dir/build.make:76: CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/iredcr_modbus_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
