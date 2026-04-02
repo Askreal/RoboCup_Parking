@@ -19,19 +19,21 @@ class OmniDockingController(Node):
             self.error_callback,  
             10
                 )
-        # ── PID Gains ──────────────────────────────────────────────────────────
-        self.kp_x   = 0.30
-        self.kp_y   = 0.25   # ✅ Was 0.0 — y error is ~0.084, needs correction
-        self.kp_yaw = 0.20   # ✅ Was 0.0 — yaw error is ~-0.088, needs correction
+        # ── PID Gains (V7: The Final Polish) ──────────────────────────────────
+        self.kp_x   = 0.30   # 🏆 ลูกรักคนเดิม ห้ามแตะ!
+        
+        self.kp_y   = 0.30   # 📉 ลดลงนิดนึง เพื่อลดความเกรี้ยวกราด
+        self.kp_yaw = 0.30   # 📉 ลดลงจาก 0.40 เพื่อกันไม่ให้มันเหวี่ยงทะลุเป้า
 
-        self.ki_x   = 0.01   # Small integral to overcome steady-state on X
-        self.ki_y   = 0.005  # ✅ Small I for Y
-        self.ki_yaw = 0.005  # ✅ Small I for yaw
- 
-        self.kd_x   = 0.08
-        self.kd_y   = 0.05   # ✅ Dampen the noisy Y signal
-        self.kd_yaw = 0.05   # ✅ Dampen the noisy Z signal     
-        self.get_logger().info("🔥 Running PID Update V2")
+        self.ki_x   = 0.0    
+        self.ki_y   = 0.01   # 📉 หรี่ลงครึ่งนึง ให้มันค่อยๆ ดึงกลับแบบผู้ดี
+        self.ki_yaw = 0.01   # 📉 หรี่ลงครึ่งนึง ป้องกันอาการคลื่นทะเล
+
+        self.kd_x   = 0.08   # 🏆 ลูกรัก ห้ามแตะ!
+        self.kd_y   = 0.0    # 🚫 สั่งประหาร! ปิดโช้คอัพทิ้ง เพื่อฆ่าแถบสีแดงหนาๆ
+        self.kd_yaw = 0.0    # 🚫 สั่งประหาร! ปิดทิ้งไปเลย ลดการแกว่งของเซ็นเซอร์
+        
+        self.get_logger().info("🔥 Running PID Update V7: Noisy Killer")
 
         # ── Velocity Limits ───────────────────────────────────────────────────
         self.max_linear  = 0.3
@@ -48,7 +50,7 @@ class OmniDockingController(Node):
         self.deadband_yaw = 0.015  # ✅ Raised to suppress z noise
 
         # ── Docking Complete Thresholds ────────────────────────────────────────
-        self.goal_x   = 0.069  # Keep — x is already stable here
+        self.goal_x   = 0.005  # Keep — x is already stable here
         self.goal_y   = 0.020  # ✅ Relaxed from 0.003 — noise floor is ~±0.02
         self.goal_yaw = 0.020  # ✅ Was 0.0 — impossible to hit; relaxed to ±0.02
         
@@ -81,6 +83,7 @@ class OmniDockingController(Node):
 
         # ── 1. Check if docking is complete ───────────────────────────────────
         xy_error = math.hypot(error_x, error_y)
+        if abs(error_x) < self.goal_x and abs(error_y) < self.goal_y and abs(error_yaw) < self.goal_yaw:            
             self.get_logger().info('🎯 Docking Complete! Robot stopped.')
             self.docking_complete = True
             self.publish_stop()
