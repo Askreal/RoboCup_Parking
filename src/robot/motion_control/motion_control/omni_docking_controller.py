@@ -20,14 +20,14 @@ class OmniDockingController(Node):
             10
                 )
         # ── PID Gains ──────────────────────────────────────────────────────────
-        self.kp_x   = 0.35
+        self.kp_x   = 0.30
         self.kp_y   = 0.25   # ✅ Was 0.0 — y error is ~0.084, needs correction
         self.kp_yaw = 0.20   # ✅ Was 0.0 — yaw error is ~-0.088, needs correction
 
         self.ki_x   = 0.01   # Small integral to overcome steady-state on X
         self.ki_y   = 0.005  # ✅ Small I for Y
         self.ki_yaw = 0.005  # ✅ Small I for yaw
-
+ 
         self.kd_x   = 0.08
         self.kd_y   = 0.05   # ✅ Dampen the noisy Y signal
         self.kd_yaw = 0.05   # ✅ Dampen the noisy Z signal     
@@ -81,7 +81,6 @@ class OmniDockingController(Node):
 
         # ── 1. Check if docking is complete ───────────────────────────────────
         xy_error = math.hypot(error_x, error_y)
-        if abs(error_x) < self.goal_x and abs(error_y) < self.goal_y and abs(error_yaw) < self.goal_yaw:            
             self.get_logger().info('🎯 Docking Complete! Robot stopped.')
             self.docking_complete = True
             self.publish_stop()
