@@ -1,0 +1,41 @@
+[1.472s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build
+[1.738s] running develop
+[1.888s] Removing /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired-teleop.egg-link (link to .)
+[1.991s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build
+[1.992s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_teleop build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/install.log --single-version-externally-managed install_data --force
+[2.197s] running egg_info
+[2.210s] writing ../../../build/ired_teleop/ired_teleop.egg-info/PKG-INFO
+[2.210s] writing dependency_links to ../../../build/ired_teleop/ired_teleop.egg-info/dependency_links.txt
+[2.211s] writing entry points to ../../../build/ired_teleop/ired_teleop.egg-info/entry_points.txt
+[2.211s] writing requirements to ../../../build/ired_teleop/ired_teleop.egg-info/requires.txt
+[2.211s] writing top-level names to ../../../build/ired_teleop/ired_teleop.egg-info/top_level.txt
+[2.235s] reading manifest file '../../../build/ired_teleop/ired_teleop.egg-info/SOURCES.txt'
+[2.236s] writing manifest file '../../../build/ired_teleop/ired_teleop.egg-info/SOURCES.txt'
+[2.236s] running build
+[2.236s] running build_py
+[2.236s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build
+[2.236s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib
+[2.236s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop
+[2.237s] copying ired_teleop/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop
+[2.237s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[2.237s] copying ired_teleop/script/teleop_keyboard.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[2.237s] copying ired_teleop/script/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[2.237s] running install
+[2.241s] running install_lib
+[2.254s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop
+[2.254s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop
+[2.254s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[2.254s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script/teleop_keyboard.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[2.254s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[2.254s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/__init__.py to __init__.cpython-312.pyc
+[2.255s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script/teleop_keyboard.py to teleop_keyboard.cpython-312.pyc
+[2.255s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script/__init__.py to __init__.cpython-312.pyc
+[2.256s] running install_data
+[2.256s] copying resource/ired_teleop -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/share/ament_index/resource_index/packages
+[2.256s] copying package.xml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/share/ired_teleop
+[2.256s] running install_egg_info
+[2.273s] Copying ../../../build/ired_teleop/ired_teleop.egg-info to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop-2.0.1-py3.12.egg-info
+[2.273s] running install_scripts
+[2.368s] Installing teleop_keyboard script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/ired_teleop
+[2.369s] writing list of installed files to '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/install.log'
+[2.430s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_teleop build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/install.log --single-version-externally-managed install_data --force

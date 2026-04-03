@@ -1,0 +1,24 @@
+[1.645s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/build --no-deps symlink_data
+[2.362s] running develop
+[3.058s] running egg_info
+[3.065s] creating motion_control.egg-info
+[3.131s] writing motion_control.egg-info/PKG-INFO
+[3.131s] writing dependency_links to motion_control.egg-info/dependency_links.txt
+[3.131s] writing entry points to motion_control.egg-info/entry_points.txt
+[3.132s] writing requirements to motion_control.egg-info/requires.txt
+[3.134s] writing top-level names to motion_control.egg-info/top_level.txt
+[3.134s] writing manifest file 'motion_control.egg-info/SOURCES.txt'
+[3.302s] reading manifest file 'motion_control.egg-info/SOURCES.txt'
+[3.303s] writing manifest file 'motion_control.egg-info/SOURCES.txt'
+[3.366s] running build_ext
+[3.369s] Creating /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion-control.egg-link (link to .)
+[3.369s] Installing omni_docking_controller script to /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/lib/motion_control
+[3.369s] 
+[3.369s] Installed /home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control
+[3.369s] running symlink_data
+[3.369s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/share/ament_index
+[3.369s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/share/ament_index/resource_index
+[3.369s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/share/ament_index/resource_index/packages
+[3.369s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/resource/motion_control -> /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/share/ament_index/resource_index/packages
+[3.369s] symbolically linking /home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/package.xml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/share/motion_control
+[3.467s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/motion_control/build --no-deps symlink_data

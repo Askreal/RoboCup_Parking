@@ -1,0 +1,944 @@
+[0.751s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros
+[0.804s] -- The C compiler identification is GNU 13.3.0
+[0.857s] -- The CXX compiler identification is GNU 13.3.0
+[0.878s] -- Detecting C compiler ABI info
+[0.971s] -- Detecting C compiler ABI info - done
+[0.980s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.980s] -- Detecting C compile features
+[0.981s] -- Detecting C compile features - done
+[0.993s] -- Detecting CXX compiler ABI info
+[1.126s] -- Detecting CXX compiler ABI info - done
+[1.136s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.136s] -- Detecting CXX compile features
+[1.137s] -- Detecting CXX compile features - done
+[1.145s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.359s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.467s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.618s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.770s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.839s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.914s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.960s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.208s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.220s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.527s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.597s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.676s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.971s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[3.134s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[3.452s] -- Configuring done (2.7s)
+[3.512s] -- Generating done (0.0s)
+[3.522s] -- Build files have been written to: /home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros
+[3.542s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros
+[3.543s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros -- -j16 -l16
+[3.633s] [  2%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[3.634s] [  7%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/timer.cpp.o[0m
+[3.638s] [  7%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/src/rplidar_node.cpp.o[0m
+[3.638s] [ 10%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+[3.644s] [ 13%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[3.644s] [ 18%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[3.644s] [ 15%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[3.649s] [ 21%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[3.649s] [ 26%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/rplidar_driver.cpp.o[0m
+[3.649s] [ 26%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/hal/thread.cpp.o[0m
+[3.660s] [ 28%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/timer.cpp.o[0m
+[3.660s] [ 31%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[3.662s] [ 36%] [32mBuilding CXX object CMakeFiles/rplidar_client.dir/src/rplidar_client.cpp.o[0m
+[3.662s] [ 39%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/src/rplidar_node.cpp.o[0m
+[3.665s] [ 34%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[3.665s] [ 42%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[4.177s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.177s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.177s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.177s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[4.177s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.177s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.177s]       |                [01;35m[K^[m[K
+[4.180s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.180s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.180s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.180s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.180s]       |                    [01;35m[K^[m[K
+[4.213s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::[01;32m[Kopen[m[K(const char*, uint32_t, uint32_t)[m[K’:
+[4.214s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.214s]    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
+[4.214s]       |                                                                 [01;35m[K~~~~~~~~~^~~~~[m[K
+[4.214s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::[01;32m[Kflush[m[K(_u32)[m[K’:
+[4.214s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:281:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.214s]   281 | void raw_serial::flush( [01;35m[K_u32 flags[m[K)
+[4.214s]       |                         [01;35m[K~~~~~^~~~~[m[K
+[4.214s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::[01;32m[Kwaitforsent[m[K(_u32, size_t*)[m[K’:
+[4.214s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:286:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.214s]   286 | int raw_serial::waitforsent([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[4.214s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[4.215s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::[01;32m[Kwaitforrecv[m[K(_u32, size_t*)[m[K’:
+[4.215s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:292:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.215s]   292 | int raw_serial::waitforrecv([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[4.215s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[4.216s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::[01;32m[KcancelOperation[m[K()[m[K’:
+[4.216s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[4.216s]   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
+[4.216s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.236s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[Kconnect[m[K(const char*, _u32, _u32)[m[K’:
+[4.237s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.237s]    67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
+[4.237s]       |                                                                        [01;35m[K~~~~~^~~~[m[K
+[4.238s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[Kreset[m[K(_u32)[m[K’:
+[4.240s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:101:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.240s]   101 |     u_result RPlidarDriver::reset([01;35m[K_u32 timeout[m[K)
+[4.240s]       |                                   [01;35m[K~~~~~^~~~~~~[m[K
+[4.240s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[KgetScanDataWithInterval[m[K(rplidar_response_measurement_node_t*, size_t&)[m[K’:
+[4.240s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:180:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodebuffer[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.240s]   180 |     u_result RPlidarDriver::getScanDataWithInterval([01;35m[Krplidar_response_measurement_node_t * nodebuffer[m[K, size_t & count)
+[4.240s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[4.240s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:180:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcount[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.241s]   180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, [01;35m[Ksize_t & count[m[K)
+[4.241s]       |                                                                                                       [01;35m[K~~~~~~~~~^~~~~[m[K
+[4.364s] [ 44%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[4.411s] [ 47%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_async_transceiver.cpp.o[0m
+[4.411s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.411s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.412s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.412s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[4.412s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[4.412s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.413s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.413s]       |                [01;35m[K^[m[K
+[4.415s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.415s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.415s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.415s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.415s]       |                    [01;35m[K^[m[K
+[4.456s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.456s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.456s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.457s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[4.457s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[4.457s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.457s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.457s]       |                [01;35m[K^[m[K
+[4.458s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.459s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.459s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.459s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.459s]       |                    [01;35m[K^[m[K
+[4.521s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
+[4.521s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[4.521s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.521s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[4.521s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[4.521s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.521s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[4.521s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[4.521s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.522s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[4.522s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[4.522s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.522s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[4.522s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[4.522s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[4.522s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.522s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[4.522s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[4.522s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.522s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[4.522s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[4.522s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.522s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[4.522s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[4.523s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.523s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[4.523s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[4.527s] [ 50%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_crc.cpp.o[0m
+[4.537s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.537s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.537s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.537s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[4.537s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.537s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.537s]       |                [01;35m[K^[m[K
+[4.539s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.539s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.539s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.539s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.539s]       |                    [01;35m[K^[m[K
+[4.540s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::[01;32m[Kopen[m[K(const char*, uint32_t, uint32_t)[m[K’:
+[4.540s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.540s]    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
+[4.540s]       |                                                                 [01;35m[K~~~~~~~~~^~~~~[m[K
+[4.540s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::[01;32m[Kflush[m[K(_u32)[m[K’:
+[4.541s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:281:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.541s]   281 | void raw_serial::flush( [01;35m[K_u32 flags[m[K)
+[4.541s]       |                         [01;35m[K~~~~~^~~~~[m[K
+[4.541s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::[01;32m[Kwaitforsent[m[K(_u32, size_t*)[m[K’:
+[4.541s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:286:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.541s]   286 | int raw_serial::waitforsent([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[4.541s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[4.542s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual int rp::arch::net::raw_serial::[01;32m[Kwaitforrecv[m[K(_u32, size_t*)[m[K’:
+[4.542s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:292:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.542s]   292 | int raw_serial::waitforrecv([01;35m[K_u32 timeout[m[K, size_t * returned_size)
+[4.542s]       |                             [01;35m[K~~~~~^~~~~~~[m[K
+[4.542s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kvirtual void rp::arch::net::raw_serial::[01;32m[KcancelOperation[m[K()[m[K’:
+[4.542s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[4.542s]   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
+[4.542s]       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.565s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.566s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.566s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.566s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[4.566s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.566s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.566s]       |                [01;35m[K^[m[K
+[4.569s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.569s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.569s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.569s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.569s]       |                    [01;35m[K^[m[K
+[4.570s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[4.570s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[4.570s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[4.570s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.571s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.571s]       |                [01;35m[K^[m[K
+[4.571s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
+[4.571s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[4.571s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.571s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[4.571s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[4.572s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.572s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[4.572s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[4.572s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.572s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[4.572s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[4.572s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.572s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[4.572s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[4.574s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[4.575s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.575s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[4.575s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[4.575s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.575s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[4.575s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[4.575s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.575s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[4.575s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[4.575s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.575s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[4.575s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[4.575s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.575s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.575s]       |                    [01;35m[K^[m[K
+[4.624s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/arch_linux.h:42[m[K,
+[4.624s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:41[m[K:
+[4.624s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:[m[K In member function ‘[01m[Kvirtual u_result rp::arch::net::DGramSocketImpl::[01;32m[KsendTo[m[K(const rp::net::SocketAddress*, const void*, size_t)[m[K’:
+[4.624s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:733:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[4.624s]   733 |             assert([01;35m[Kans == len[m[K);
+[4.624s]       |                    [01;35m[K~~~~^~~~~~[m[K
+[4.629s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/hal/thread.cpp:43[m[K:
+[4.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In static member function ‘[01m[Kstatic rp::hal::Thread rp::hal::Thread::[01;32m[Kcreate[m[K(thread_proc_t, void*)[m[K’:
+[4.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:52:57:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type-Wcast-function-type]8;;[m[K]
+[4.630s]    52 |     pthread_create((pthread_t *)&newborn._handle, NULL, [01;35m[K(void * (*)(void *))proc[m[K, data);
+[4.630s]       |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In member function ‘[01m[Ku_result rp::hal::Thread::[01;32m[Kjoin[m[K(long unsigned int)[m[K’:
+[4.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.630s]   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
+[4.630s]       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+[4.632s] [ 52%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[4.642s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.642s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.642s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.642s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+[4.642s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.642s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.642s]       |                [01;35m[K^[m[K
+[4.642s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.643s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.643s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.643s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.643s]       |                    [01;35m[K^[m[K
+[4.674s] [ 55%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+[4.689s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/arch_linux.h:42[m[K,
+[4.689s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:41[m[K:
+[4.689s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:[m[K In member function ‘[01m[Kvirtual u_result rp::arch::net::DGramSocketImpl::[01;32m[KsendTo[m[K(const rp::net::SocketAddress*, const void*, size_t)[m[K’:
+[4.689s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/net_socket.cpp:733:24:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[4.690s]   733 |             assert([01;35m[Kans == len[m[K);
+[4.690s]       |                    [01;35m[K~~~~^~~~~~[m[K
+[4.712s] [ 57%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+[4.721s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.721s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.721s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.721s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunnpacker_commondef.h:41[m[K,
+[4.721s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:39[m[K:
+[4.721s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.721s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.721s]       |                [01;35m[K^[m[K
+[4.721s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.721s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.722s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.722s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.722s]       |                    [01;35m[K^[m[K
+[4.745s] [ 60%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[4.769s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.769s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.769s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.769s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[4.769s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[4.769s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.769s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.769s]       |                [01;35m[K^[m[K
+[4.771s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.772s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.772s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.772s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.772s]       |                    [01;35m[K^[m[K
+[4.795s] [ 63%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
+[4.822s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.822s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.822s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.822s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[4.822s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[4.822s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.822s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.822s]       |                [01;35m[K^[m[K
+[4.825s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.825s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.825s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.825s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.825s]       |                    [01;35m[K^[m[K
+[4.830s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
+[4.831s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[4.831s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.831s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[4.831s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[4.832s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.833s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[4.833s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.833s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[4.833s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.833s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[4.833s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.833s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[4.833s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.833s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[4.833s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[4.833s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.834s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[4.834s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[4.834s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.835s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[4.836s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[4.850s] [ 65%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_tcp_channel.cpp.o[0m
+[4.911s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.912s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.912s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.912s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[4.912s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:39[m[K:
+[4.912s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.912s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.912s]       |                [01;35m[K^[m[K
+[4.912s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.912s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.912s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.912s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.912s]       |                    [01;35m[K^[m[K
+[4.913s] [ 68%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/hal/thread.cpp.o[0m
+[4.937s] [ 71%] [32mBuilding CXX object CMakeFiles/rplidar_node.dir/sdk/src/sl_udp_channel.cpp.o[0m
+[4.973s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[4.973s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[4.973s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[4.973s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[4.973s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.974s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[4.974s]       |                [01;35m[K^[m[K
+[4.975s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[4.975s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[4.975s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[4.976s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[4.976s]       |                    [01;35m[K^[m[K
+[4.977s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
+[4.977s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[4.977s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.977s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[4.977s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[4.977s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.978s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[4.978s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[4.978s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.978s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[4.978s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[4.978s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.978s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[4.978s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[4.978s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[4.978s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.978s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[4.978s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[4.979s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.979s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[4.979s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[4.979s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.979s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[4.979s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[4.979s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.979s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[4.979s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.005s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:[m[K In member function ‘[01m[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::[01;32m[K_onScanNodeDenseCapsuleData[m[K(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)[m[K’:
+[5.005s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on cast result type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.005s]   763 |             const int dist = [01;35m[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)[m[K;
+[5.005s]       |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.026s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
+[5.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[5.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.027s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[5.027s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[5.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.027s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[5.027s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[5.028s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.028s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[5.028s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[5.028s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.028s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[5.028s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[5.028s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[5.028s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.028s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[5.032s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[5.032s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.032s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[5.032s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[5.032s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.032s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[5.032s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[5.032s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.032s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[5.032s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.076s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.cpp:44[m[K:
+[5.079s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[5.079s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.079s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[5.079s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[5.079s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
+[5.079s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[5.079s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.079s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[5.080s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[5.080s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.080s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[5.080s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[5.080s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.080s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[5.080s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[5.080s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.080s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[5.080s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[5.080s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[5.080s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.080s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[5.080s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[5.084s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.085s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[5.085s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[5.085s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.085s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[5.085s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[5.085s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.085s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[5.085s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.091s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:[m[K In member function ‘[01m[Kvoid sl::internal::unpacker::UnpackerHandler_DenseCapsuleNode::[01;32m[K_onScanNodeDenseCapsuleData[m[K(rplidar_response_dense_capsule_measurement_nodes_t&, sl::internal::LIDARSampleDataUnpackerInner*)[m[K’:
+[5.091s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:763:30:[m[K [01;35m[Kwarning: [m[Ktype qualifiers ignored on cast result type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wignored-qualifiers-Wignored-qualifiers]8;;[m[K]
+[5.091s]   763 |             const int dist = [01;35m[Kstatic_cast<const int>(_cached_previous_dense_capsuledata.cabins[pos].distance)[m[K;
+[5.091s]       |                              [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.139s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.139s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.139s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[5.139s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.139s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.139s]       |                [01;35m[K^[m[K
+[5.139s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.139s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.139s]       |                    [01;35m[K^[m[K
+[5.148s] [ 73%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/rplidar_driver.cpp.o[0m
+[5.171s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.171s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.171s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[5.172s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.172s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.172s]       |                [01;35m[K^[m[K
+[5.172s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.172s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.172s]       |                    [01;35m[K^[m[K
+[5.176s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::TcpChannel::[01;32m[KsetStatus[m[K(_u32)[m[K’:
+[5.179s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:109:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.179s]   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[5.179s]       |                        [01;35m[K~~~~~^~~~[m[K
+[5.216s] [ 76%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_async_transceiver.cpp.o[0m
+[5.238s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.238s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.242s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[5.242s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.242s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.242s]       |                [01;35m[K^[m[K
+[5.242s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.242s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.242s]       |                    [01;35m[K^[m[K
+[5.243s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::UdpChannel::[01;32m[KsetStatus[m[K(_u32)[m[K’:
+[5.244s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:112:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.244s]   112 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[5.244s]       |                        [01;35m[K~~~~~^~~~[m[K
+[5.275s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.275s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.275s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.275s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[5.275s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.275s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.275s]       |                [01;35m[K^[m[K
+[5.275s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.275s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.275s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.275s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.275s]       |                    [01;35m[K^[m[K
+[5.282s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.282s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.282s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.282s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[5.282s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:39[m[K:
+[5.282s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.282s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.282s]       |                [01;35m[K^[m[K
+[5.285s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.285s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.285s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.285s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.285s]       |                    [01;35m[K^[m[K
+[5.313s] [ 78%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_crc.cpp.o[0m
+[5.323s] [ 81%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+[5.326s] [ 84%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[5.337s] [ 86%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_serial_channel.cpp.o[0m
+[5.339s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.339s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_crc.h:36[m[K,
+[5.339s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_crc.cpp:33[m[K:
+[5.339s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.339s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.340s]       |                [01;35m[K^[m[K
+[5.341s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.341s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.344s]       |                    [01;35m[K^[m[K
+[5.349s] [ 89%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_tcp_channel.cpp.o[0m
+[5.369s] [ 92%] [32mBuilding CXX object CMakeFiles/rplidar_composition.dir/sdk/src/sl_udp_channel.cpp.o[0m
+[5.395s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
+[5.395s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[5.395s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.395s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[5.395s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[5.396s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.396s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[5.396s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[5.396s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.396s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[5.396s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[5.396s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.396s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[5.396s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[5.396s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[5.396s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.396s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[5.397s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[5.397s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.397s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[5.397s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[5.397s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.397s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[5.399s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[5.400s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.400s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[5.400s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.418s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:50[m[K:
+[5.418s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[5.418s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.418s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[5.418s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[5.418s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.418s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[5.418s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[5.418s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.418s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[5.418s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[5.418s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.418s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[5.418s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[5.419s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[5.419s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.419s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[5.419s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[5.419s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.419s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[5.419s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[5.419s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.419s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[5.419s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[5.419s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.419s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[5.419s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.429s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:51[m[K:
+[5.429s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[5.430s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.430s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[5.430s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[5.459s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[Kreset[m[K(sl_u32)[m[K’:
+[5.459s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:511:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.459s]   511 |         sl_result reset([01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[5.459s]       |                         [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.459s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.459s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.459s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.459s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunnpacker_commondef.h:41[m[K,
+[5.460s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:39[m[K:
+[5.460s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.460s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.460s]       |                [01;35m[K^[m[K
+[5.460s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.460s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.460s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.460s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.460s]       |                    [01;35m[K^[m[K
+[5.463s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KstartScan[m[K(bool, bool, sl_u32, sl::LidarScanMode*)[m[K’:
+[5.463s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:586:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.463s]   586 |         sl_result startScan(bool force, bool useTypicalScan, [01;35m[Ksl_u32 options = 0[m[K, LidarScanMode* outUsedScanMode = nullptr)
+[5.463s]       |                                                              [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[5.466s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[Kstop[m[K(sl_u32)[m[K’:
+[5.466s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:763:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.466s]   763 |         sl_result stop([01;35m[Ksl_u32 timeout = DEFAULT_TIMEOUT[m[K)
+[5.466s]       |                        [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.468s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KgetFrequency[m[K(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)[m[K’:
+[5.468s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:880:110:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.468s]   880 |         sl_result getFrequency(const LidarScanMode& scanMode, [01;35m[Kconst sl_lidar_response_measurement_node_hq_t* nodes[m[K, size_t count, float& frequency)
+[5.468s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[5.470s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KgetMotorInfo[m[K(sl::LidarMotorInfo&, sl_u32)[m[K’:
+[5.471s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1023:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.471s]  1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, [01;35m[Ksl_u32 timeoutInMs[m[K)
+[5.471s]       |                                                           [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[5.472s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Ku_result sl::SlamtecLidarDriver::[01;32m[KgetScanModeCount[m[K(sl_u16&, sl_u32)[m[K’:
+[5.472s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1199:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.472s]  1199 |         u_result getScanModeCount(sl_u16& modeCount, [01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[5.472s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.491s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.492s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.492s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.492s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[5.492s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.492s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.492s]       |                [01;35m[K^[m[K
+[5.493s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.494s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.494s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.494s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.494s]       |                    [01;35m[K^[m[K
+[5.525s] /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp: In instantiation of ‘[01m[Kvoid sl::RawSampleNodeHolder<T>::[01;32m[KpushNode[m[K(_u64, const T*) [35m[K[with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int][m[K[m[K’:
+[5.525s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1648:42:[m[K   required from here
+[5.525s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:202:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp_uS[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.525s]   202 |         void pushNode([01;35m[K_u64 timestamp_uS[m[K, const T* node)
+[5.525s]       |                       [01;35m[K~~~~~^~~~~~~~~~~~[m[K
+[5.618s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
+[5.618s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[5.618s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.618s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[5.618s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[5.625s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.626s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.626s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.626s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/hal/thread.cpp:35[m[K:
+[5.626s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.626s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.626s]       |                [01;35m[K^[m[K
+[5.626s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.626s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.626s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.626s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.626s]       |                    [01;35m[K^[m[K
+[5.630s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.630s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.630s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:33[m[K:
+[5.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.630s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.630s]       |                [01;35m[K^[m[K
+[5.630s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.630s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.630s]       |                    [01;35m[K^[m[K
+[5.634s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::TcpChannel::[01;32m[KsetStatus[m[K(_u32)[m[K’:
+[5.635s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_tcp_channel.cpp:109:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.635s]   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[5.635s]       |                        [01;35m[K~~~~~^~~~[m[K
+[5.657s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/hal/thread.cpp:43[m[K:
+[5.657s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In static member function ‘[01m[Kstatic rp::hal::Thread rp::hal::Thread::[01;32m[Kcreate[m[K(thread_proc_t, void*)[m[K’:
+[5.657s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:52:57:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type-Wcast-function-type]8;;[m[K]
+[5.657s]    52 |     pthread_create((pthread_t *)&newborn._handle, NULL, [01;35m[K(void * (*)(void *))proc[m[K, data);
+[5.657s]       |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.657s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:[m[K In member function ‘[01m[Ku_result rp::hal::Thread::[01;32m[Kjoin[m[K(long unsigned int)[m[K’:
+[5.657s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.657s]   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
+[5.657s]       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+[5.661s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K At global scope:
+[5.662s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:83:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[5.662s]    83 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)
+[5.662s]       |                 [01;35m[K^~~~~~~[m[K
+[5.662s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:75:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[Kconvert[m[K(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[5.662s]    75 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)
+[5.662s]       |                 [01;35m[K^~~~~~~[m[K
+[5.662s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:70:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[KprintDeprecationWarn[m[K(const char*, const char*)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[5.662s]    70 |     static void [01;35m[KprintDeprecationWarn[m[K(const char* fn, const char* replacement)
+[5.662s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[5.670s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.671s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.671s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:33[m[K:
+[5.671s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.671s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.671s]       |                [01;35m[K^[m[K
+[5.673s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.673s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.673s]       |                    [01;35m[K^[m[K
+[5.676s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:[m[K In member function ‘[01m[Kvoid sl::UdpChannel::[01;32m[KsetStatus[m[K(_u32)[m[K’:
+[5.676s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_udp_channel.cpp:112:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.676s]   112 |         void setStatus([01;35m[K_u32 flag[m[K){}
+[5.676s]       |                        [01;35m[K~~~~~^~~~[m[K
+[5.676s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
+[5.676s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[5.676s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.676s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[5.676s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[5.676s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.677s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[5.677s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[5.677s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.677s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[5.677s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[5.677s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.677s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[5.677s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[5.680s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[5.681s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.681s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[5.681s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[5.681s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.681s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[5.681s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[5.681s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.681s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[5.681s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[5.681s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.681s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[5.681s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[5.715s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.715s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.715s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.715s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:33[m[K:
+[5.715s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.715s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.715s]       |                [01;35m[K^[m[K
+[5.715s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.716s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.716s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.716s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.716s]       |                    [01;35m[K^[m[K
+[5.719s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.719s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.719s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.719s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.cpp:35[m[K:
+[5.719s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.719s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.719s]       |                [01;35m[K^[m[K
+[5.719s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.719s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.720s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.720s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.720s]       |                    [01;35m[K^[m[K
+[5.773s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[Kconnect[m[K(const char*, _u32, _u32)[m[K’:
+[5.774s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.774s]    67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
+[5.774s]       |                                                                        [01;35m[K~~~~~^~~~[m[K
+[5.774s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[Kreset[m[K(_u32)[m[K’:
+[5.774s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:101:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.774s]   101 |     u_result RPlidarDriver::reset([01;35m[K_u32 timeout[m[K)
+[5.774s]       |                                   [01;35m[K~~~~~^~~~~~~[m[K
+[5.774s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[KgetScanDataWithInterval[m[K(rplidar_response_measurement_node_t*, size_t&)[m[K’:
+[5.775s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:180:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodebuffer[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.775s]   180 |     u_result RPlidarDriver::getScanDataWithInterval([01;35m[Krplidar_response_measurement_node_t * nodebuffer[m[K, size_t & count)
+[5.775s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[5.775s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/rplidar_driver.cpp:180:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcount[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.775s]   180 |     u_result RPlidarDriver::getScanDataWithInterval(rplidar_response_measurement_node_t * nodebuffer, [01;35m[Ksize_t & count[m[K)
+[5.775s]       |                                                                                                       [01;35m[K~~~~~~~~~^~~~~[m[K
+[5.800s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.cpp:44[m[K:
+[5.800s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[5.800s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.800s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[5.800s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[5.824s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[5.824s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[5.824s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_serial_channel.cpp:33[m[K:
+[5.824s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.824s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.824s]       |                [01;35m[K^[m[K
+[5.825s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.825s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.825s]       |                    [01;35m[K^[m[K
+[5.874s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.874s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.874s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.874s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:35[m[K:
+[5.874s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.874s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.874s]       |                [01;35m[K^[m[K
+[5.875s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.875s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.875s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.875s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.875s]       |                    [01;35m[K^[m[K
+[5.933s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_protocol.h:36[m[K,
+[5.933s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:39[m[K,
+[5.933s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sdkcommon.h:49[m[K,
+[5.933s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:33[m[K:
+[5.933s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.933s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[5.933s]       |                [01;35m[K^[m[K
+[5.934s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar_cmd.h:36[m[K,
+[5.934s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/rplidar.h:40[m[K:
+[5.934s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[5.934s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[5.934s]       |                    [01;35m[K^[m[K
+[5.951s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
+[5.951s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[5.952s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.952s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[5.952s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[6.026s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:50[m[K:
+[6.026s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
+[6.026s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.026s]    54 |         virtual void onCustomSampleDataDecoded([01;35m[K_u8 ansType[m[K, _u32 customCode, const void* data, size_t size) {}
+[6.026s]       |                                                [01;35m[K~~~~^~~~~~~[m[K
+[6.026s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KcustomCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.026s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, [01;35m[K_u32 customCode[m[K, const void* data, size_t size) {}
+[6.027s]       |                                                             [01;35m[K~~~~~^~~~~~~~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:90:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, [01;35m[Kconst void* data[m[K, size_t size) {}
+[6.027s]       |                                                                              [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:54:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    54 |         virtual void onCustomSampleDataDecoded(_u8 ansType, _u32 customCode, const void* data, [01;35m[Ksize_t size[m[K) {}
+[6.027s]       |                                                                                                [01;35m[K~~~~~~~^~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonDecodingError[m[K(int, _u8, const void*, size_t)[m[K’:
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrMsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    56 |         virtual void onDecodingError([01;35m[Kint errMsg[m[K, _u8 ansType, const void* payload, size_t size) {}
+[6.027s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    56 |         virtual void onDecodingError(int errMsg, [01;35m[K_u8 ansType[m[K, const void* payload, size_t size) {}
+[6.027s]       |                                                  [01;35m[K~~~~^~~~~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, [01;35m[Kconst void* payload[m[K, size_t size) {}
+[6.027s]       |                                                               [01;35m[K~~~~~~~~~~~~^~~~~~~[m[K
+[6.027s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.027s]    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
+[6.027s]       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+[6.033s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:51[m[K:
+[6.033s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
+[6.033s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.033s]    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
+[6.033s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+[6.052s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[Kreset[m[K(sl_u32)[m[K’:
+[6.052s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:511:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.052s]   511 |         sl_result reset([01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[6.052s]       |                         [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.055s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KstartScan[m[K(bool, bool, sl_u32, sl::LidarScanMode*)[m[K’:
+[6.055s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:586:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Koptions[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.055s]   586 |         sl_result startScan(bool force, bool useTypicalScan, [01;35m[Ksl_u32 options = 0[m[K, LidarScanMode* outUsedScanMode = nullptr)
+[6.055s]       |                                                              [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[6.056s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[Kstop[m[K(sl_u32)[m[K’:
+[6.056s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:763:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.056s]   763 |         sl_result stop([01;35m[Ksl_u32 timeout = DEFAULT_TIMEOUT[m[K)
+[6.056s]       |                        [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.057s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KgetFrequency[m[K(const sl::LidarScanMode&, const sl_lidar_response_measurement_node_hq_t*, size_t, float&)[m[K’:
+[6.057s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:880:110:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knodes[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.058s]   880 |         sl_result getFrequency(const LidarScanMode& scanMode, [01;35m[Kconst sl_lidar_response_measurement_node_hq_t* nodes[m[K, size_t count, float& frequency)
+[6.058s]       |                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[6.059s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Kvirtual sl_result sl::SlamtecLidarDriver::[01;32m[KgetMotorInfo[m[K(sl::LidarMotorInfo&, sl_u32)[m[K’:
+[6.059s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1023:66:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.059s]  1023 |         sl_result getMotorInfo(LidarMotorInfo &motorInfo, [01;35m[Ksl_u32 timeoutInMs[m[K)
+[6.059s]       |                                                           [01;35m[K~~~~~~~^~~~~~~~~~~[m[K
+[6.060s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K In member function ‘[01m[Ku_result sl::SlamtecLidarDriver::[01;32m[KgetScanModeCount[m[K(sl_u16&, sl_u32)[m[K’:
+[6.060s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1199:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KtimeoutInMs[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.060s]  1199 |         u_result getScanModeCount(sl_u16& modeCount, [01;35m[Ksl_u32 timeoutInMs = DEFAULT_TIMEOUT[m[K)
+[6.060s]       |                                                      [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.089s] /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp: In instantiation of ‘[01m[Kvoid sl::RawSampleNodeHolder<T>::[01;32m[KpushNode[m[K(_u64, const T*) [35m[K[with T = sl_lidar_response_measurement_node_hq_t; _u64 = long unsigned int][m[K[m[K’:
+[6.089s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:1648:42:[m[K   required from here
+[6.089s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:202:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp_uS[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[6.089s]   202 |         void pushNode([01;35m[K_u64 timestamp_uS[m[K, const T* node)
+[6.089s]       |                       [01;35m[K~~~~~^~~~~~~~~~~~[m[K
+[6.171s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:[m[K At global scope:
+[6.171s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:83:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t&, sl_lidar_response_measurement_node_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[6.172s]    83 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_hq_t& from, sl_lidar_response_measurement_node_t& to)
+[6.172s]       |                 [01;35m[K^~~~~~~[m[K
+[6.172s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:75:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[Kconvert[m[K(const sl_lidar_response_measurement_node_t&, sl_lidar_response_measurement_node_hq_t&)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[6.172s]    75 |     static void [01;35m[Kconvert[m[K(const sl_lidar_response_measurement_node_t& from, sl_lidar_response_measurement_node_hq_t& to)
+[6.172s]       |                 [01;35m[K^~~~~~~[m[K
+[6.172s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/src/sl_lidar_driver.cpp:70:17:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid sl::[01;32m[KprintDeprecationWarn[m[K(const char*, const char*)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+[6.172s]    70 |     static void [01;35m[KprintDeprecationWarn[m[K(const char* fn, const char* replacement)
+[6.172s]       |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[6.831s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[6.831s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[6.831s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[6.831s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[6.831s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[6.831s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[6.831s]       |                [01;35m[K^[m[K
+[6.831s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[6.831s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[6.831s]       |                    [01;35m[K^[m[K
+[7.143s] In file included from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:41[m[K,
+[7.144s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_driver.h:54[m[K,
+[7.144s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar.h:36[m[K,
+[7.144s]                  from [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/src/rplidar_node.cpp:38[m[K:
+[7.144s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[7.144s]    66 |     sl_u8 data[[01;35m[K0[m[K];
+[7.144s]       |                [01;35m[K^[m[K
+[7.144s] [01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros/sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[7.144s]   324 |     sl_u8  payload[[01;35m[K0[m[K];
+[7.144s]       |                    [01;35m[K^[m[K
+[10.258s] [ 94%] [32m[1mLinking CXX executable rplidar_node[0m
+[10.471s] [ 94%] Built target rplidar_node
+[10.533s] [ 97%] [32m[1mLinking CXX executable rplidar_composition[0m
+[10.744s] [ 97%] Built target rplidar_composition
+[12.050s] [100%] [32m[1mLinking CXX executable rplidar_client[0m
+[12.276s] [100%] Built target rplidar_client
+[12.288s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros -- -j16 -l16
+[12.289s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros
+[12.297s] -- Install configuration: ""
+[12.298s] -- Execute custom install script
+[12.298s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py
+[12.307s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py
+[12.319s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz
+[12.330s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_node
+[12.339s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_composition
+[12.350s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_client
+[12.359s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros
+[12.368s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros
+[12.378s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh
+[12.388s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv
+[12.399s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/path.sh
+[12.407s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/path.dsv
+[12.417s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.bash
+[12.426s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.sh
+[12.434s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.zsh
+[12.444s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.dsv
+[12.453s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/package.dsv
+[12.462s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros
+[12.472s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.481s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[12.489s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake
+[12.499s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake
+[12.508s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/package.xml
+[12.521s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros

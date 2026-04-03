@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "ired_msgs/srv/detail/pid_tuning__struct.h"
-#include "ired_msgs/srv/detail/pid_tuning__functions.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "ired_msgs/srv/detail/pid_tuning__type_support.h"
+#include "ired_msgs/srv/detail/pid_tuning__struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "ired_msgs/srv/detail/pid_tuning__functions.h"
 
 #ifdef __cplusplus
 extern "C"

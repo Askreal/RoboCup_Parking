@@ -1,0 +1,37 @@
+[1.532s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build
+[1.790s] running develop
+[1.940s] Removing /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired-movetogoal.egg-link (link to .)
+[2.008s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build
+[2.009s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_movetogoal': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_movetogoal build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/install.log --single-version-externally-managed install_data --force
+[2.211s] running egg_info
+[2.223s] writing ../../../build/ired_movetogoal/ired_movetogoal.egg-info/PKG-INFO
+[2.223s] writing dependency_links to ../../../build/ired_movetogoal/ired_movetogoal.egg-info/dependency_links.txt
+[2.224s] writing entry points to ../../../build/ired_movetogoal/ired_movetogoal.egg-info/entry_points.txt
+[2.224s] writing requirements to ../../../build/ired_movetogoal/ired_movetogoal.egg-info/requires.txt
+[2.224s] writing top-level names to ../../../build/ired_movetogoal/ired_movetogoal.egg-info/top_level.txt
+[2.248s] reading manifest file '../../../build/ired_movetogoal/ired_movetogoal.egg-info/SOURCES.txt'
+[2.248s] adding license file 'LICENSE'
+[2.249s] writing manifest file '../../../build/ired_movetogoal/ired_movetogoal.egg-info/SOURCES.txt'
+[2.249s] running build
+[2.249s] running build_py
+[2.249s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build
+[2.249s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib
+[2.249s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib/ired_movetogoal
+[2.250s] copying ired_movetogoal/movetogoal.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib/ired_movetogoal
+[2.250s] copying ired_movetogoal/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib/ired_movetogoal
+[2.250s] running install
+[2.254s] running install_lib
+[2.266s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal
+[2.267s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib/ired_movetogoal/movetogoal.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal
+[2.267s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build/lib/ired_movetogoal/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal
+[2.267s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal/movetogoal.py to movetogoal.cpython-312.pyc
+[2.268s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal/__init__.py to __init__.cpython-312.pyc
+[2.268s] running install_data
+[2.268s] copying resource/ired_movetogoal -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/share/ament_index/resource_index/packages
+[2.268s] copying package.xml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/share/ired_movetogoal
+[2.268s] running install_egg_info
+[2.285s] Copying ../../../build/ired_movetogoal/ired_movetogoal.egg-info to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired_movetogoal-2.0.1-py3.12.egg-info
+[2.286s] running install_scripts
+[2.381s] Installing movetogoal script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/ired_movetogoal
+[2.381s] writing list of installed files to '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/install.log'
+[2.436s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_movetogoal' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_movetogoal build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/install.log --single-version-externally-managed install_data --force

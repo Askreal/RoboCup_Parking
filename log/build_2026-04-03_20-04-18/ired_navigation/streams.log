@@ -1,0 +1,50 @@
+[0.214s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation
+[0.786s] -- The C compiler identification is GNU 13.3.0
+[0.787s] -- The CXX compiler identification is GNU 13.3.0
+[0.787s] -- Detecting C compiler ABI info
+[0.787s] -- Detecting C compiler ABI info - done
+[0.787s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.787s] -- Detecting C compile features
+[0.787s] -- Detecting C compile features - done
+[0.787s] -- Detecting CXX compiler ABI info
+[0.787s] -- Detecting CXX compiler ABI info - done
+[0.787s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.787s] -- Detecting CXX compile features
+[0.787s] -- Detecting CXX compile features - done
+[0.787s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.787s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.787s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.931s] -- Configuring done (0.7s)
+[0.933s] -- Generating done (0.0s)
+[0.935s] -- Build files have been written to: /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation
+[0.997s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation
+[0.998s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation -- -j16 -l16
+[1.054s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation -- -j16 -l16
+[1.066s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation
+[1.075s] -- Install configuration: ""
+[1.076s] -- Execute custom install script
+[1.076s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/config/ired_rplidar_2d.lua
+[1.089s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/launch/navigation.launch.py
+[1.099s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/launch/occupancy_grid.launch.py
+[1.115s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/launch/save_map.launch.py
+[1.128s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/launch/slam.launch.py
+[1.141s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/maps/1
+[1.153s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/maps/map.pgm
+[1.166s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/maps/map.yaml
+[1.176s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/param/navigation.yaml
+[1.190s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ament_index/resource_index/package_run_dependencies/ired_navigation
+[1.203s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ament_index/resource_index/parent_prefix_path/ired_navigation
+[1.216s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/environment/ament_prefix_path.sh
+[1.229s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/environment/ament_prefix_path.dsv
+[1.242s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/environment/path.sh
+[1.251s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/environment/path.dsv
+[1.261s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/local_setup.bash
+[1.273s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/local_setup.sh
+[1.285s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/local_setup.zsh
+[1.297s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/local_setup.dsv
+[1.312s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/package.dsv
+[1.324s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ament_index/resource_index/packages/ired_navigation
+[1.336s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/cmake/ired_navigationConfig.cmake
+[1.349s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/cmake/ired_navigationConfig-version.cmake
+[1.361s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_navigation/share/ired_navigation/package.xml
+[1.374s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_navigation

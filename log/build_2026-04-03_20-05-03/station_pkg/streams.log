@@ -1,0 +1,36 @@
+[1.507s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build
+[1.786s] running develop
+[1.930s] Removing /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station-pkg.egg-link (link to .)
+[1.975s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build
+[1.976s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/station_pkg build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/install.log --single-version-externally-managed install_data --force
+[2.178s] running egg_info
+[2.191s] writing ../../build/station_pkg/station_pkg.egg-info/PKG-INFO
+[2.191s] writing dependency_links to ../../build/station_pkg/station_pkg.egg-info/dependency_links.txt
+[2.192s] writing entry points to ../../build/station_pkg/station_pkg.egg-info/entry_points.txt
+[2.192s] writing requirements to ../../build/station_pkg/station_pkg.egg-info/requires.txt
+[2.192s] writing top-level names to ../../build/station_pkg/station_pkg.egg-info/top_level.txt
+[2.216s] reading manifest file '../../build/station_pkg/station_pkg.egg-info/SOURCES.txt'
+[2.216s] writing manifest file '../../build/station_pkg/station_pkg.egg-info/SOURCES.txt'
+[2.216s] running build
+[2.216s] running build_py
+[2.217s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build
+[2.217s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib
+[2.217s] creating /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib/station_pkg
+[2.217s] copying station_pkg/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib/station_pkg
+[2.217s] copying station_pkg/station_detector.py -> /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib/station_pkg
+[2.218s] running install
+[2.221s] running install_lib
+[2.234s] creating /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.234s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib/station_pkg/__init__.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.235s] copying /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build/lib/station_pkg/station_detector.py -> /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.235s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg/__init__.py to __init__.cpython-312.pyc
+[2.235s] byte-compiling /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg/station_detector.py to station_detector.cpython-312.pyc
+[2.236s] running install_data
+[2.236s] copying resource/station_pkg -> /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/share/ament_index/resource_index/packages
+[2.236s] copying package.xml -> /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/share/station_pkg
+[2.236s] running install_egg_info
+[2.252s] Copying ../../build/station_pkg/station_pkg.egg-info to /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg-0.0.0-py3.12.egg-info
+[2.253s] running install_scripts
+[2.349s] Installing station_detector script to /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/station_pkg
+[2.349s] writing list of installed files to '/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/install.log'
+[2.410s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/src/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/station_pkg build --build-base /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build install --record /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/install.log --single-version-externally-managed install_data --force
