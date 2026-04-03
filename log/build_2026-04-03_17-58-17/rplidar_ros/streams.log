@@ -1,0 +1,13 @@
+[0.699s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/rplidar_ros -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/rplidar_ros
+[0.713s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.900s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.909s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.939s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.947s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.959s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.970s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.022s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.023s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.085s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.135s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.198s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)

@@ -1,0 +1,17 @@
+[1.436s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build --no-deps symlink_data
+[1.668s] running develop
+[1.796s] running egg_info
+[1.807s] writing station_pkg.egg-info/PKG-INFO
+[1.807s] writing dependency_links to station_pkg.egg-info/dependency_links.txt
+[1.808s] writing entry points to station_pkg.egg-info/entry_points.txt
+[1.808s] writing requirements to station_pkg.egg-info/requires.txt
+[1.808s] writing top-level names to station_pkg.egg-info/top_level.txt
+[1.831s] reading manifest file 'station_pkg.egg-info/SOURCES.txt'
+[1.831s] writing manifest file 'station_pkg.egg-info/SOURCES.txt'
+[1.846s] running build_ext
+[1.846s] Creating /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station-pkg.egg-link (link to .)
+[1.848s] Installing station_detector script to /home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/station_pkg
+[1.848s] 
+[1.848s] Installed /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg
+[1.848s] running symlink_data
+[1.896s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/station_pkg/build --no-deps symlink_data

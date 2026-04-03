@@ -1,0 +1,17 @@
+[1.481s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build --no-deps symlink_data
+[1.760s] running develop
+[1.903s] running egg_info
+[1.916s] writing ired_teleop.egg-info/PKG-INFO
+[1.916s] writing dependency_links to ired_teleop.egg-info/dependency_links.txt
+[1.917s] writing entry points to ired_teleop.egg-info/entry_points.txt
+[1.917s] writing requirements to ired_teleop.egg-info/requires.txt
+[1.917s] writing top-level names to ired_teleop.egg-info/top_level.txt
+[1.942s] reading manifest file 'ired_teleop.egg-info/SOURCES.txt'
+[1.942s] writing manifest file 'ired_teleop.egg-info/SOURCES.txt'
+[1.956s] running build_ext
+[1.956s] Creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired-teleop.egg-link (link to .)
+[1.957s] Installing teleop_keyboard script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/ired_teleop
+[1.957s] 
+[1.957s] Installed /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop
+[1.957s] running symlink_data
+[2.010s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_teleop/build --no-deps symlink_data
