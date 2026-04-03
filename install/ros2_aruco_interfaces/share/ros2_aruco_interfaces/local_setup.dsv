@@ -1,1 +1,4 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_environment_hooks/local_setup.dsv
+source;share/ros2_aruco_interfaces/environment/ament_prefix_path.sh
+source;share/ros2_aruco_interfaces/environment/library_path.sh
+source;share/ros2_aruco_interfaces/environment/path.sh
+source;share/ros2_aruco_interfaces/environment/pythonpath.sh

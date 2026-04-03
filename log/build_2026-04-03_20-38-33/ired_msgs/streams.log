@@ -1,0 +1,385 @@
+[0.064s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs
+[0.983s] -- The C compiler identification is GNU 13.3.0
+[0.984s] -- The CXX compiler identification is GNU 13.3.0
+[0.984s] -- Detecting C compiler ABI info
+[0.984s] -- Detecting C compiler ABI info - done
+[0.984s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.984s] -- Detecting C compile features
+[0.984s] -- Detecting C compile features - done
+[0.984s] -- Detecting CXX compiler ABI info
+[0.984s] -- Detecting CXX compiler ABI info - done
+[0.984s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.984s] -- Detecting CXX compile features
+[0.984s] -- Detecting CXX compile features - done
+[0.984s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.984s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.984s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.984s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.985s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.985s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.985s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.985s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.006s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.074s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[4.337s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.251s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.273s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[5.586s] -- Found PythonExtra: /usr/bin/python3  
+[6.280s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[6.335s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[6.381s] -- Added test 'lint_cmake' to check CMake code style
+[6.383s] -- Added test 'xmllint' to check XML markup files
+[6.387s] -- Configuring done (6.3s)
+[6.431s] -- Generating done (0.0s)
+[6.442s] -- Build files have been written to: /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs
+[6.455s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs -DCMAKE_INSTALL_PREFIX=/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs
+[6.457s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs -- -j16 -l16
+[6.515s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[6.534s] [  1%] Built target ament_cmake_python_copy_ired_msgs
+[6.757s] [  1%] Built target ired_msgs__rosidl_generator_type_description
+[6.770s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.782s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.820s] running egg_info
+[6.821s] creating ired_msgs.egg-info
+[6.847s] writing ired_msgs.egg-info/PKG-INFO
+[6.847s] writing dependency_links to ired_msgs.egg-info/dependency_links.txt
+[6.847s] writing top-level names to ired_msgs.egg-info/top_level.txt
+[6.847s] writing manifest file 'ired_msgs.egg-info/SOURCES.txt'
+[6.921s] reading manifest file 'ired_msgs.egg-info/SOURCES.txt'
+[6.921s] writing manifest file 'ired_msgs.egg-info/SOURCES.txt'
+[6.975s] [  4%] Built target ament_cmake_python_build_ired_msgs_egg
+[7.233s] [  4%] Built target ired_msgs__cpp
+[7.426s] [  6%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/imu_data__description.c.o[0m
+[7.426s] [  6%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/imu_data__type_support.c.o[0m
+[7.426s] [  8%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/imu_data__functions.c.o[0m
+[7.426s] [  9%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_control__functions.c.o[0m
+[7.426s] [ 10%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_control__description.c.o[0m
+[7.430s] [ 12%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_data__description.c.o[0m
+[7.433s] [ 13%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_control__type_support.c.o[0m
+[7.435s] [ 16%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_data__type_support.c.o[0m
+[7.435s] [ 16%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_speed__description.c.o[0m
+[7.443s] [ 17%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/srv/detail/pid_tuning__description.c.o[0m
+[7.443s] [ 18%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_speed__functions.c.o[0m
+[7.443s] [ 20%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_data__functions.c.o[0m
+[7.443s] [ 22%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/detail/motor_speed__type_support.c.o[0m
+[7.443s] [ 22%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/srv/detail/pid_tuning__functions.c.o[0m
+[7.448s] [ 24%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/srv/detail/pid_tuning__type_support.c.o[0m
+[7.540s] [ 25%] [32m[1mLinking C shared library libired_msgs__rosidl_generator_c.so[0m
+[7.583s] [ 25%] Built target ired_msgs__rosidl_generator_c
+[7.599s] [ 33%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.599s] [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[7.599s] [ 33%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[7.599s] [ 33%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.599s] [ 33%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[7.599s] [ 33%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.049s] [ 36%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ired_msgs/msg/motor_data__type_support.cpp.o[0m
+[8.049s] [ 36%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ired_msgs/msg/imu_data__type_support.cpp.o[0m
+[8.050s] [ 39%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ired_msgs/msg/motor_control__type_support.cpp.o[0m
+[8.050s] [ 37%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ired_msgs/msg/motor_control__type_support.cpp.o[0m
+[8.053s] [ 40%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ired_msgs/msg/imu_data__type_support.cpp.o[0m
+[8.056s] [ 43%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ired_msgs/msg/detail/imu_data__type_support.cpp.o[0m
+[8.056s] [ 43%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ired_msgs/srv/pid_tuning__type_support.cpp.o[0m
+[8.058s] [ 44%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ired_msgs/msg/motor_speed__type_support.cpp.o[0m
+[8.061s] [ 45%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ired_msgs/msg/motor_data__type_support.cpp.o[0m
+[8.068s] [ 47%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ired_msgs/msg/detail/motor_control__type_support.cpp.o[0m
+[8.072s] [ 48%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ired_msgs/srv/pid_tuning__type_support.cpp.o[0m
+[8.076s] [ 50%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ired_msgs/msg/motor_speed__type_support.cpp.o[0m
+[8.095s] [ 51%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ired_msgs/msg/detail/motor_data__type_support.cpp.o[0m
+[8.126s] [ 52%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ired_msgs/msg/detail/motor_speed__type_support.cpp.o[0m
+[8.133s] [ 54%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ired_msgs/srv/detail/pid_tuning__type_support.cpp.o[0m
+[8.200s] [ 55%] [32m[1mLinking CXX shared library libired_msgs__rosidl_typesupport_c.so[0m
+[8.209s] [ 56%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ired_msgs/msg/detail/imu_data__type_support.c.o[0m
+[8.276s] [ 58%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ired_msgs/msg/detail/motor_control__type_support.c.o[0m
+[8.293s] [ 59%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ired_msgs/msg/detail/motor_data__type_support.c.o[0m
+[8.332s] [ 60%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ired_msgs/msg/detail/dds_fastrtps/motor_control__type_support.cpp.o[0m
+[8.337s] [ 62%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ired_msgs/msg/detail/dds_fastrtps/imu_data__type_support.cpp.o[0m
+[8.348s] [ 62%] Built target ired_msgs__rosidl_typesupport_c
+[8.375s] [ 63%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ired_msgs/msg/detail/motor_speed__type_support.c.o[0m
+[8.377s] [ 64%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ired_msgs/msg/detail/imu_data__type_support_c.cpp.o[0m
+[8.419s] [ 66%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ired_msgs/srv/detail/pid_tuning__type_support.c.o[0m
+[8.432s] [ 67%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ired_msgs/msg/detail/motor_control__type_support_c.cpp.o[0m
+[8.486s] [ 68%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ired_msgs/msg/detail/dds_fastrtps/motor_data__type_support.cpp.o[0m
+[8.501s] [ 70%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ired_msgs/msg/detail/dds_fastrtps/motor_speed__type_support.cpp.o[0m
+[8.525s] [ 71%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ired_msgs/msg/detail/motor_speed__type_support_c.cpp.o[0m
+[8.526s] [ 72%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ired_msgs/msg/detail/motor_data__type_support_c.cpp.o[0m
+[8.531s] [ 74%] [32m[1mLinking C shared library libired_msgs__rosidl_typesupport_introspection_c.so[0m
+[8.547s] [ 75%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ired_msgs/srv/detail/pid_tuning__type_support_c.cpp.o[0m
+[8.580s] [ 77%] [32mBuilding CXX object CMakeFiles/ired_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ired_msgs/srv/detail/dds_fastrtps/pid_tuning__type_support.cpp.o[0m
+[8.595s] [ 77%] Built target ired_msgs__rosidl_typesupport_introspection_c
+[8.712s] [ 78%] [32m[1mLinking CXX shared library libired_msgs__rosidl_typesupport_cpp.so[0m
+[8.764s] [ 79%] [32m[1mLinking CXX shared library libired_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[8.909s] [ 79%] Built target ired_msgs__rosidl_typesupport_cpp
+[8.993s] [ 79%] Built target ired_msgs__rosidl_typesupport_introspection_cpp
+[9.220s] [ 81%] [32m[1mLinking CXX shared library libired_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[9.315s] [ 82%] [32m[1mLinking CXX shared library libired_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[9.322s] [ 82%] Built target ired_msgs__rosidl_typesupport_fastrtps_c
+[9.405s] [ 82%] Built target ired_msgs__rosidl_typesupport_fastrtps_cpp
+[9.428s] [ 82%] Built target ired_msgs
+[9.454s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[9.950s] [ 83%] Built target ired_msgs__py
+[9.975s] [ 86%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_py.dir/rosidl_generator_py/ired_msgs/msg/_motor_speed_s.c.o[0m
+[9.975s] [ 86%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_py.dir/rosidl_generator_py/ired_msgs/msg/_imu_data_s.c.o[0m
+[9.976s] [ 89%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_py.dir/rosidl_generator_py/ired_msgs/msg/_motor_data_s.c.o[0m
+[9.976s] [ 89%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_py.dir/rosidl_generator_py/ired_msgs/msg/_motor_control_s.c.o[0m
+[9.976s] [ 90%] [32mBuilding C object CMakeFiles/ired_msgs__rosidl_generator_py.dir/rosidl_generator_py/ired_msgs/srv/_pid_tuning_s.c.o[0m
+[10.115s] [ 91%] [32m[1mLinking C shared library libired_msgs__rosidl_generator_py.so[0m
+[10.164s] [ 91%] Built target ired_msgs__rosidl_generator_py
+[10.187s] [ 95%] [32mBuilding C object CMakeFiles/ired_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[10.188s] [ 95%] [32mBuilding C object CMakeFiles/ired_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[10.188s] [ 95%] [32mBuilding C object CMakeFiles/ired_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[10.289s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[10.289s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so[0m
+[10.293s] [100%] [32m[1mLinking C shared module rosidl_generator_py/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[10.322s] [100%] Built target ired_msgs_s__rosidl_typesupport_c
+[10.322s] [100%] Built target ired_msgs_s__rosidl_typesupport_introspection_c
+[10.328s] [100%] Built target ired_msgs_s__rosidl_typesupport_fastrtps_c
+[10.343s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs -- -j16 -l16
+[10.344s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs
+[10.355s] -- Install configuration: ""
+[10.355s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/rosidl_interfaces/ired_msgs
+[10.355s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.json
+[10.355s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.json
+[10.355s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.json
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.json
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.json
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/imu_data.h
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_control.h
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_generator_c__visibility_control.h
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_speed.h
+[10.356s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_data.h
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__struct.h
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__struct.h
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__description.c
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__functions.c
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__description.c
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.c
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.h
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__functions.c
+[10.357s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.c
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__description.c
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__functions.c
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__functions.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.c
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__functions.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__functions.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__struct.h
+[10.358s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__struct.h
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__functions.c
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.h
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__description.c
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.c
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__functions.h
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__description.c
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__struct.h
+[10.359s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.c
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__functions.h
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__functions.c
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.h
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/pid_tuning.h
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/library_path.sh
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/library_path.dsv
+[10.360s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_c.so
+[10.361s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_c.so" to ""
+[10.361s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.361s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.361s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[10.361s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.361s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_fastrtps_c.h
+[10.361s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_fastrtps_c.h
+[10.361s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+[10.361s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_fastrtps_c.h
+[10.361s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.361s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.362s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_fastrtps_c.h
+[10.362s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_c.so
+[10.362s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[10.362s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.362s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.362s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[10.362s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_control.hpp
+[10.362s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/imu_data.hpp
+[10.363s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__struct.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__builder.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__builder.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__traits.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__struct.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__struct.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__traits.hpp
+[10.363s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__struct.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__builder.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__builder.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__traits.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__traits.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_speed.hpp
+[10.364s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_data.hpp
+[10.364s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/pid_tuning.hpp
+[10.365s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.hpp
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__builder.hpp
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__struct.hpp
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__traits.hpp
+[10.365s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.365s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.365s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[10.365s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_fastrtps_cpp.hpp
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_fastrtps_cpp.hpp
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_fastrtps_cpp.hpp
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/dds_fastrtps
+[10.366s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.366s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_fastrtps_cpp.hpp
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/dds_fastrtps
+[10.366s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.367s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.367s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.367s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.367s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[10.367s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.367s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_introspection_c.h
+[10.367s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.c
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.c
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.c
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_introspection_c.h
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_introspection_c.h
+[10.368s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.c
+[10.369s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.369s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.369s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.c
+[10.369s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_introspection_c.h
+[10.369s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_c.so
+[10.369s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_c.so" to ""
+[10.369s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_c.so
+[10.370s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_c.so" to ""
+[10.370s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs
+[10.370s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg
+[10.370s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.cpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.cpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.cpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_introspection_cpp.hpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.cpp
+[10.370s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_introspection_cpp.hpp
+[10.371s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_introspection_cpp.hpp
+[10.371s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv
+[10.371s] -- Up-to-date: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail
+[10.371s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_introspection_cpp.hpp
+[10.371s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.cpp
+[10.371s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_cpp.so
+[10.372s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[10.372s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_cpp.so
+[10.372s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_cpp.so" to ""
+[10.372s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/pythonpath.sh
+[10.372s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/pythonpath.dsv
+[10.372s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info
+[10.372s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/PKG-INFO
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/top_level.txt
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/dependency_links.txt
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/SOURCES.txt
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/__init__.py
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_c.c
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_control_s.c
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_speed_s.c
+[10.373s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_imu_data.py
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_speed.py
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/__init__.py
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_imu_data_s.c
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_data.py
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_control.py
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_data_s.c
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so
+[10.374s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/__init__.py
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/_pid_tuning.py
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/_pid_tuning_s.c
+[10.375s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[10.420s] Listing '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/__init__.py'...
+[10.420s] Listing '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/__init__.py'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_imu_data.py'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_control.py'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_data.py'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_speed.py'...
+[10.420s] Listing '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/__init__.py'...
+[10.420s] Compiling '/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/_pid_tuning.py'...
+[10.425s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.425s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[10.425s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so
+[10.426s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[10.426s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so
+[10.426s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so" to ""
+[10.426s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_py.so
+[10.427s] -- Set non-toolchain portion of runtime path of "/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_py.so" to ""
+[10.427s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.idl
+[10.427s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.idl
+[10.427s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.idl
+[10.427s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.idl
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.idl
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.msg
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.msg
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.msg
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.msg
+[10.428s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.srv
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/package_run_dependencies/ired_msgs
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/parent_prefix_path/ired_msgs
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/ament_prefix_path.sh
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/ament_prefix_path.dsv
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/path.sh
+[10.429s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/path.dsv
+[10.430s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.bash
+[10.430s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.sh
+[10.430s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.zsh
+[10.430s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.dsv
+[10.430s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/package.dsv
+[10.431s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/packages/ired_msgs
+[10.431s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cExport.cmake
+[10.431s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cExport-noconfig.cmake
+[10.431s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[10.431s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[10.432s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cppExport.cmake
+[10.433s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.433s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[10.433s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cExport.cmake
+[10.434s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[10.434s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cExport.cmake
+[10.434s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[10.434s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[10.434s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[10.435s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cppExport.cmake
+[10.435s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[10.435s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_pyExport.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_pyExport-noconfig.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake-extras.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[10.436s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.437s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.437s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgsConfig.cmake
+[10.437s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgsConfig-version.cmake
+[10.437s] -- Installing: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_msgs/share/ired_msgs/package.xml
+[10.439s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs

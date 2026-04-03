@@ -1,1 +1,5 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs/msg/MotorControl.msg
+float64[4] speed
+float64[3] pid_motor_front_left
+float64[3] pid_motor_front_right
+float64[3] pid_motor_rear_left
+float64[3] pid_motor_rear_right

@@ -1,1 +1,2 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/ros2_aruco_interfaces
+msg/ArucoMarkers.idl
+msg/ArucoMarkers.msg

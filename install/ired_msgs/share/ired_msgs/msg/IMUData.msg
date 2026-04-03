@@ -1,1 +1,3 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs/msg/IMUData.msg
+float64 roll
+float64 pitch
+float64 yaw

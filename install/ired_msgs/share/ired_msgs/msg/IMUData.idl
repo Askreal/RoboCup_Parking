@@ -1,1 +1,16 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/IMUData.idl
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from ired_msgs/msg/IMUData.msg
+// generated code does not contain a copyright notice
+
+
+module ired_msgs {
+  module msg {
+    struct IMUData {
+      double roll;
+
+      double pitch;
+
+      double yaw;
+    };
+  };
+};

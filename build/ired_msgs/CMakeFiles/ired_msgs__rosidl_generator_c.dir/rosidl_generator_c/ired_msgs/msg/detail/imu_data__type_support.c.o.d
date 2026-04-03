@@ -13,6 +13,7 @@ CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/de
  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/include/strings.h \
+ /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
  /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_generator_c/ired_msgs/msg/detail/imu_data__functions.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h /usr/include/stdlib.h \
  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
@@ -66,7 +67,6 @@ CMakeFiles/ired_msgs__rosidl_generator_c.dir/rosidl_generator_c/ired_msgs/msg/de
  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
- /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
  /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_generator_c/ired_msgs/msg/rosidl_generator_c__visibility_control.h \
  /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_generator_c/ired_msgs/msg/detail/imu_data__struct.h \

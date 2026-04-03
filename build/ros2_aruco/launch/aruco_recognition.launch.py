@@ -1,1 +1,0 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ros2_aruco/ros2_aruco/launch/aruco_recognition.launch.py

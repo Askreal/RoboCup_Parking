@@ -1,1 +1,7 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms/include/csm/csm.h
+#ifndef H_CSM_H
+#define H_CSM_H
+
+#include <csm/laser_data.h>
+#include <csm/algos.h>
+
+#endif
