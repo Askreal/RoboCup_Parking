@@ -1,0 +1,18 @@
+[2.272s] Invoking command in '/home/pp/RoboCup_Parking/build/ros2_aruco': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data
+[2.583s] running develop
+[2.766s] running egg_info
+[2.785s] writing ros2_aruco.egg-info/PKG-INFO
+[2.785s] writing dependency_links to ros2_aruco.egg-info/dependency_links.txt
+[2.786s] writing entry points to ros2_aruco.egg-info/entry_points.txt
+[2.786s] writing requirements to ros2_aruco.egg-info/requires.txt
+[2.786s] writing top-level names to ros2_aruco.egg-info/top_level.txt
+[2.821s] reading manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[2.821s] writing manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[2.842s] running build_ext
+[2.842s] Creating /home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages/ros2-aruco.egg-link (link to .)
+[2.843s] Installing aruco_generate_marker script to /home/pp/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[2.843s] Installing aruco_node script to /home/pp/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[2.843s] 
+[2.843s] Installed /home/pp/RoboCup_Parking/build/ros2_aruco
+[2.843s] running symlink_data
+[2.901s] Invoked command in '/home/pp/RoboCup_Parking/build/ros2_aruco' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data

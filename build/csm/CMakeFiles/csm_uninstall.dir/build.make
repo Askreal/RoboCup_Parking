@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms
+CMAKE_SOURCE_DIR = /home/pp/RoboCup_Parking/src/robot/cms
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/pi/tawanpe_comback/RoboCup_Parking/build/csm
+CMAKE_BINARY_DIR = /home/pp/RoboCup_Parking/build/csm
 
 # Utility rule file for csm_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/csm_uninstall.dir/compiler_depend.make
 include CMakeFiles/csm_uninstall.dir/progress.make
 
 CMakeFiles/csm_uninstall:
-	/usr/bin/cmake -P /home/pi/tawanpe_comback/RoboCup_Parking/build/csm/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/pp/RoboCup_Parking/build/csm/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 csm_uninstall: CMakeFiles/csm_uninstall
 csm_uninstall: CMakeFiles/csm_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/csm_uninstall.dir/clean:
 .PHONY : CMakeFiles/csm_uninstall.dir/clean
 
 CMakeFiles/csm_uninstall.dir/depend:
-	cd /home/pi/tawanpe_comback/RoboCup_Parking/build/csm && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms /home/pi/tawanpe_comback/RoboCup_Parking/src/robot/cms /home/pi/tawanpe_comback/RoboCup_Parking/build/csm /home/pi/tawanpe_comback/RoboCup_Parking/build/csm /home/pi/tawanpe_comback/RoboCup_Parking/build/csm/CMakeFiles/csm_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/pp/RoboCup_Parking/build/csm && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/pp/RoboCup_Parking/src/robot/cms /home/pp/RoboCup_Parking/src/robot/cms /home/pp/RoboCup_Parking/build/csm /home/pp/RoboCup_Parking/build/csm /home/pp/RoboCup_Parking/build/csm/CMakeFiles/csm_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/csm_uninstall.dir/depend
 

@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ired_aruco/config/camera_calibration/ost.txt
+/home/pp/RoboCup_Parking/src/aruco_marker/ired_aruco/config/camera_calibration/ost.txt

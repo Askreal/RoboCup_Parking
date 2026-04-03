@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs/msg/MotorControl.msg
+/home/pp/RoboCup_Parking/src/robot/ired_msgs/msg/MotorControl.msg

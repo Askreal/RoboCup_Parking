@@ -1,8 +1,8 @@
-# Install script for directory: /home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/ros2_aruco_interfaces__py
+# Install script for directory: /home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/ros2_aruco_interfaces__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco_interfaces")
+  set(CMAKE_INSTALL_PREFIX "/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

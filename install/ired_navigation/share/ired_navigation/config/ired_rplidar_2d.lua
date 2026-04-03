@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_navigation/config/ired_rplidar_2d.lua
+/home/pp/RoboCup_Parking/src/robot/ired_navigation/config/ired_rplidar_2d.lua

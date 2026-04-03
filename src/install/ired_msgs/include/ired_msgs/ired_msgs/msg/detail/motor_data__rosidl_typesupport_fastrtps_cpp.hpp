@@ -1,1 +1,0 @@
-/home/pp/Tawan-pe-/src/build/ired_msgs/rosidl_typesupport_fastrtps_cpp/ired_msgs/msg/detail/motor_data__rosidl_typesupport_fastrtps_cpp.hpp

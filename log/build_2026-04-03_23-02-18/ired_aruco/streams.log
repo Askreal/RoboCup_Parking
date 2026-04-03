@@ -1,0 +1,51 @@
+[0.084s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/aruco_marker/ired_aruco -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/ired_aruco
+[1.657s] -- The C compiler identification is GNU 13.3.0
+[1.657s] -- The CXX compiler identification is GNU 13.3.0
+[1.657s] -- Detecting C compiler ABI info
+[1.657s] -- Detecting C compiler ABI info - done
+[1.657s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.658s] -- Detecting C compile features
+[1.658s] -- Detecting C compile features - done
+[1.658s] -- Detecting CXX compiler ABI info
+[1.658s] -- Detecting CXX compiler ABI info - done
+[1.658s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.658s] -- Detecting CXX compile features
+[1.658s] -- Detecting CXX compile features - done
+[1.659s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.659s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.660s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.660s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.660s] -- Found ros2_aruco_interfaces: 0.1.0 (/home/pp/Tawan-pe-/install/ros2_aruco_interfaces/share/ros2_aruco_interfaces/cmake)
+[1.660s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.660s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.660s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.661s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.746s] -- Configuring done (1.7s)
+[1.755s] -- Generating done (0.0s)
+[1.763s] -- Build files have been written to: /home/pp/RoboCup_Parking/build/ired_aruco
+[1.775s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/aruco_marker/ired_aruco -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/ired_aruco
+[1.778s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/ired_aruco -- -j12 -l12
+[1.862s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/ired_aruco -- -j12 -l12
+[1.886s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_aruco': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/ired_aruco
+[1.904s] -- Install configuration: ""
+[1.904s] -- Execute custom install script
+[1.906s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/launch/aruco_detect.launch.py
+[1.925s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/rviz/aruco.rviz
+[1.945s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/config/camera_calibration/ost.txt
+[1.966s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/config/camera_calibration/ost.yaml
+[1.986s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/package_run_dependencies/ired_aruco
+[2.001s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/parent_prefix_path/ired_aruco
+[2.016s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/ament_prefix_path.sh
+[2.030s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/ament_prefix_path.dsv
+[2.044s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/path.sh
+[2.057s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/environment/path.dsv
+[2.070s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.bash
+[2.081s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.sh
+[2.092s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.zsh
+[2.104s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/local_setup.dsv
+[2.116s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/package.dsv
+[2.127s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ament_index/resource_index/packages/ired_aruco
+[2.140s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/cmake/ired_arucoConfig.cmake
+[2.150s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/cmake/ired_arucoConfig-version.cmake
+[2.161s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_aruco/share/ired_aruco/package.xml
+[2.177s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_aruco' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/ired_aruco

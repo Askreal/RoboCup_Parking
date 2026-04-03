@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/csm/ament_cmake_core/csmConfig.cmake
+/home/pp/RoboCup_Parking/build/csm/ament_cmake_core/csmConfig.cmake

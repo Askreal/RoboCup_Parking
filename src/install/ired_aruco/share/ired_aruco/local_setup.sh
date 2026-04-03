@@ -1,1 +1,0 @@
-/home/pp/Tawan-pe-/src/build/ired_aruco/ament_cmake_environment_hooks/local_setup.sh

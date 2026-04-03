@@ -1,0 +1,41 @@
+[2.449s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/ired_teleop/build
+[2.737s] running develop
+[3.028s] Removing /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired-teleop.egg-link (link to .)
+[3.083s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/ired_teleop/build
+[3.084s] Invoking command in '/home/pp/RoboCup_Parking/src/robot/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_teleop build --build-base /home/pp/RoboCup_Parking/build/ired_teleop/build install --record /home/pp/RoboCup_Parking/build/ired_teleop/install.log --single-version-externally-managed install_data --force
+[3.388s] running egg_info
+[3.406s] writing ../../../build/ired_teleop/ired_teleop.egg-info/PKG-INFO
+[3.406s] writing dependency_links to ../../../build/ired_teleop/ired_teleop.egg-info/dependency_links.txt
+[3.406s] writing entry points to ../../../build/ired_teleop/ired_teleop.egg-info/entry_points.txt
+[3.406s] writing requirements to ../../../build/ired_teleop/ired_teleop.egg-info/requires.txt
+[3.407s] writing top-level names to ../../../build/ired_teleop/ired_teleop.egg-info/top_level.txt
+[3.445s] reading manifest file '../../../build/ired_teleop/ired_teleop.egg-info/SOURCES.txt'
+[3.446s] writing manifest file '../../../build/ired_teleop/ired_teleop.egg-info/SOURCES.txt'
+[3.446s] running build
+[3.446s] running build_py
+[3.446s] creating /home/pp/RoboCup_Parking/build/ired_teleop/build
+[3.447s] creating /home/pp/RoboCup_Parking/build/ired_teleop/build/lib
+[3.447s] creating /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop
+[3.447s] copying ired_teleop/__init__.py -> /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop
+[3.447s] creating /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[3.447s] copying ired_teleop/script/teleop_keyboard.py -> /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[3.447s] copying ired_teleop/script/__init__.py -> /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script
+[3.447s] running install
+[3.454s] running install_lib
+[3.472s] creating /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop
+[3.472s] creating /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[3.473s] copying /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script/teleop_keyboard.py -> /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[3.473s] copying /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/script/__init__.py -> /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script
+[3.473s] copying /home/pp/RoboCup_Parking/build/ired_teleop/build/lib/ired_teleop/__init__.py -> /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop
+[3.473s] byte-compiling /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script/teleop_keyboard.py to teleop_keyboard.cpython-312.pyc
+[3.475s] byte-compiling /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/script/__init__.py to __init__.cpython-312.pyc
+[3.475s] byte-compiling /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop/__init__.py to __init__.cpython-312.pyc
+[3.475s] running install_data
+[3.475s] copying resource/ired_teleop -> /home/pp/RoboCup_Parking/install/ired_teleop/share/ament_index/resource_index/packages
+[3.475s] copying package.xml -> /home/pp/RoboCup_Parking/install/ired_teleop/share/ired_teleop
+[3.475s] running install_egg_info
+[3.496s] Copying ../../../build/ired_teleop/ired_teleop.egg-info to /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired_teleop-2.0.1-py3.12.egg-info
+[3.497s] running install_scripts
+[3.623s] Installing teleop_keyboard script to /home/pp/RoboCup_Parking/install/ired_teleop/lib/ired_teleop
+[3.623s] writing list of installed files to '/home/pp/RoboCup_Parking/build/ired_teleop/install.log'
+[3.660s] Invoked command in '/home/pp/RoboCup_Parking/src/robot/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ired_teleop build --build-base /home/pp/RoboCup_Parking/build/ired_teleop/build install --record /home/pp/RoboCup_Parking/build/ired_teleop/install.log --single-version-externally-managed install_data --force

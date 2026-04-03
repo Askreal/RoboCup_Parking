@@ -1,0 +1,24 @@
+[2.695s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ired_teleop/build --no-deps symlink_data
+[3.773s] running develop
+[4.350s] running egg_info
+[4.350s] creating ired_teleop.egg-info
+[4.382s] writing ired_teleop.egg-info/PKG-INFO
+[4.382s] writing dependency_links to ired_teleop.egg-info/dependency_links.txt
+[4.383s] writing entry points to ired_teleop.egg-info/entry_points.txt
+[4.383s] writing requirements to ired_teleop.egg-info/requires.txt
+[4.383s] writing top-level names to ired_teleop.egg-info/top_level.txt
+[4.383s] writing manifest file 'ired_teleop.egg-info/SOURCES.txt'
+[4.447s] reading manifest file 'ired_teleop.egg-info/SOURCES.txt'
+[4.448s] writing manifest file 'ired_teleop.egg-info/SOURCES.txt'
+[4.482s] running build_ext
+[4.482s] Creating /home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages/ired-teleop.egg-link (link to .)
+[4.483s] Installing teleop_keyboard script to /home/pp/RoboCup_Parking/install/ired_teleop/lib/ired_teleop
+[4.484s] 
+[4.484s] Installed /home/pp/RoboCup_Parking/build/ired_teleop
+[4.485s] running symlink_data
+[4.485s] creating /home/pp/RoboCup_Parking/install/ired_teleop/share/ament_index
+[4.485s] creating /home/pp/RoboCup_Parking/install/ired_teleop/share/ament_index/resource_index
+[4.488s] creating /home/pp/RoboCup_Parking/install/ired_teleop/share/ament_index/resource_index/packages
+[4.488s] symbolically linking /home/pp/RoboCup_Parking/build/ired_teleop/resource/ired_teleop -> /home/pp/RoboCup_Parking/install/ired_teleop/share/ament_index/resource_index/packages
+[4.488s] symbolically linking /home/pp/RoboCup_Parking/build/ired_teleop/package.xml -> /home/pp/RoboCup_Parking/install/ired_teleop/share/ired_teleop
+[4.674s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ired_teleop/build --no-deps symlink_data

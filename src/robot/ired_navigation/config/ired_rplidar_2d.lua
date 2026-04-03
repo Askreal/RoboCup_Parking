@@ -10,7 +10,7 @@ options = {
   odom_frame = "odom",
   provide_odom_frame = false,
   publish_frame_projected_to_2d = true,
-  use_odometry = false,
+  use_odometry = true,
   use_nav_sat = false,
   use_landmarks = false,
   num_laser_scans = 1,
@@ -31,17 +31,11 @@ options = {
 MAP_BUILDER.use_trajectory_builder_2d = true
 
 TRAJECTORY_BUILDER_2D.min_range = 0.12
-TRAJECTORY_BUILDER_2D.max_range = 3.0
+TRAJECTORY_BUILDER_2D.max_range = 5.0
 TRAJECTORY_BUILDER_2D.missing_data_ray_length = 3.
 TRAJECTORY_BUILDER_2D.use_imu_data = false
 TRAJECTORY_BUILDER_2D.use_online_correlative_scan_matching = true 
 TRAJECTORY_BUILDER_2D.motion_filter.max_angle_radians = math.rad(0.1)
-
--- ======== เพิ่ม/แก้ส่วนนี้ เพื่อสู้กับอาการล้อลื่น (Slip) ========
-TRAJECTORY_BUILDER_2D.ceres_scan_matcher.occupied_space_weight = 30.0  -- เพิ่มน้ำหนักการจับคู่กำแพงเลเซอร์ (เชื่อเลเซอร์สุดๆ)
-TRAJECTORY_BUILDER_2D.ceres_scan_matcher.translation_weight = 5.0      -- ลดความเชื่อใจระยะเดินหน้าจากล้อลงมาก (ให้สไลด์แก้ได้)
-TRAJECTORY_BUILDER_2D.ceres_scan_matcher.rotation_weight = 5.0         -- ลดความเชื่อใจการหมุนจากล้อลงมาก 
--- ==========================================================
 
 POSE_GRAPH.constraint_builder.min_score = 0.65
 POSE_GRAPH.constraint_builder.global_localization_min_score = 0.7

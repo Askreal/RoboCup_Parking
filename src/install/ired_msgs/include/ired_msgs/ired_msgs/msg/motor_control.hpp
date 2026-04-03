@@ -1,1 +1,0 @@
-/home/pp/Tawan-pe-/src/build/ired_msgs/rosidl_generator_cpp/ired_msgs/msg/motor_control.hpp

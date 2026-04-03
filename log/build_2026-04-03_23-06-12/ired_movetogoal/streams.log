@@ -1,0 +1,17 @@
+[1.477s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_movetogoal': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ired_movetogoal/build --no-deps symlink_data
+[1.777s] running develop
+[1.957s] running egg_info
+[1.974s] writing ired_movetogoal.egg-info/PKG-INFO
+[1.974s] writing dependency_links to ired_movetogoal.egg-info/dependency_links.txt
+[1.974s] writing entry points to ired_movetogoal.egg-info/entry_points.txt
+[1.975s] writing requirements to ired_movetogoal.egg-info/requires.txt
+[1.975s] writing top-level names to ired_movetogoal.egg-info/top_level.txt
+[2.011s] reading manifest file 'ired_movetogoal.egg-info/SOURCES.txt'
+[2.012s] writing manifest file 'ired_movetogoal.egg-info/SOURCES.txt'
+[2.031s] running build_ext
+[2.031s] Creating /home/pp/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired-movetogoal.egg-link (link to .)
+[2.031s] Installing movetogoal script to /home/pp/RoboCup_Parking/install/ired_movetogoal/lib/ired_movetogoal
+[2.032s] 
+[2.032s] Installed /home/pp/RoboCup_Parking/build/ired_movetogoal
+[2.032s] running symlink_data
+[2.081s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_movetogoal' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ired_movetogoal/build --no-deps symlink_data

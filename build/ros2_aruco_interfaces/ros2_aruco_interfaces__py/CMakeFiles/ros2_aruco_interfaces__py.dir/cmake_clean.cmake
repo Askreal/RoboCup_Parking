@@ -1,10 +1,10 @@
 file(REMOVE_RECURSE
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_c.c"
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c"
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_introspection_c.c"
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/__init__.py"
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/_aruco_markers.py"
-  "/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/_aruco_markers_s.c"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_c.c"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/_ros2_aruco_interfaces_s.ep.rosidl_typesupport_introspection_c.c"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/__init__.py"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/_aruco_markers.py"
+  "/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/rosidl_generator_py/ros2_aruco_interfaces/msg/_aruco_markers_s.c"
   "CMakeFiles/ros2_aruco_interfaces__py"
 )
 

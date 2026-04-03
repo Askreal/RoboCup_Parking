@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_environment_hooks/local_setup.bash
+/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_environment_hooks/local_setup.bash

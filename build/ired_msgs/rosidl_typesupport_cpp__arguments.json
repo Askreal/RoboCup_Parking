@@ -1,13 +1,13 @@
 {
   "package_name": "ired_msgs",
-  "output_dir": "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_typesupport_cpp/ired_msgs",
+  "output_dir": "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_typesupport_cpp/ired_msgs",
   "template_dir": "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource",
   "idl_tuples": [
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/IMUData.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorControl.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorData.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorSpeed.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:srv/PIDTuning.idl"
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/IMUData.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorControl.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorData.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:msg/MotorSpeed.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs:srv/PIDTuning.idl"
   ],
   "ros_interface_dependencies": [
     "std_msgs:/opt/ros/jazzy/share/std_msgs/msg/Bool.idl",
@@ -51,11 +51,11 @@
     "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/idl__type_support.cpp.em",
     "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/msg__type_support.cpp.em",
     "/opt/ros/jazzy/share/rosidl_typesupport_cpp/resource/srv__type_support.cpp.em",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/IMUData.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorControl.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorData.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorSpeed.idl",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/srv/PIDTuning.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/IMUData.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorControl.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorData.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/msg/MotorSpeed.idl",
+    "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_adapter/ired_msgs/srv/PIDTuning.idl",
     "/opt/ros/jazzy/share/std_msgs/msg/Bool.idl",
     "/opt/ros/jazzy/share/std_msgs/msg/Byte.idl",
     "/opt/ros/jazzy/share/std_msgs/msg/ByteMultiArray.idl",

@@ -1,1 +1,0 @@
-/home/pp/Tawan-pe-/src/robot/cms/include/csm/algos.h

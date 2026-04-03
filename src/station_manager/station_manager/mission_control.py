@@ -28,9 +28,9 @@ class MissionControlNode(Node):
 
         # ── 1. ตั้งค่า Waypoint (พิกัดหน้าแท่นชาร์จ) ───────────────────────────
         # 🎯 ต้องเปลี่ยนตัวเลขพวกนี้ให้ตรงกับแผนที่ของคุณใน RViz2 นะครับ!
-        self.waypoint_a = self.create_pose(x=1.0, y=0.0, yaw=0.0)  # หน้าแท่นฝั่งล่าง
-        self.waypoint_b = self.create_pose(x=5.0, y=0.0, yaw=3.14) # หน้าแท่นฝั่งบน
-
+        self.waypoint_b = self.create_pose(x=-2.1245, y=1.6124, yaw=-1.6553) # หน้าแท่นฝั่งบน
+        self.waypoint = self.create_pose(x=-1.7430, y=-0.5356, yaw=1.5436)
+        
         self.station_a_id = 1
         self.station_b_id = 2
 

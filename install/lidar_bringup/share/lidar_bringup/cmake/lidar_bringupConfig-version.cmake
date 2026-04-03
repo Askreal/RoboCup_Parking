@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/lidar_bringup/ament_cmake_core/lidar_bringupConfig-version.cmake
+/home/pp/RoboCup_Parking/build/lidar_bringup/ament_cmake_core/lidar_bringupConfig-version.cmake

@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake
+/home/pp/RoboCup_Parking/build/ired_rviz/ament_cmake_core/ired_rvizConfig.cmake

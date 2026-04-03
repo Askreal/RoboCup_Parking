@@ -1,9 +1,0 @@
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/uninstall.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/ired_navigation_uninstall.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/test.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/edit_cache.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/rebuild_cache.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/list_install_components.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/install.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/install/local.dir
-/home/pp/Tawan-pe-/src/build/ired_navigation/CMakeFiles/install/strip.dir

@@ -1,10 +1,10 @@
 {
   "package_name": "ired_msgs",
   "non_idl_tuples": [
-    "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs:msg/IMUData.msg",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs:msg/MotorControl.msg",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs:msg/MotorData.msg",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs:msg/MotorSpeed.msg",
-    "/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs:srv/PIDTuning.srv"
+    "/home/pp/RoboCup_Parking/src/robot/ired_msgs:msg/IMUData.msg",
+    "/home/pp/RoboCup_Parking/src/robot/ired_msgs:msg/MotorControl.msg",
+    "/home/pp/RoboCup_Parking/src/robot/ired_msgs:msg/MotorData.msg",
+    "/home/pp/RoboCup_Parking/src/robot/ired_msgs:msg/MotorSpeed.msg",
+    "/home/pp/RoboCup_Parking/src/robot/ired_msgs:srv/PIDTuning.srv"
   ]
 }

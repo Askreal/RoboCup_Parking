@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/lidar_bringup/ament_cmake_environment_hooks/local_setup.bash
+/home/pp/RoboCup_Parking/build/lidar_bringup/ament_cmake_environment_hooks/local_setup.bash

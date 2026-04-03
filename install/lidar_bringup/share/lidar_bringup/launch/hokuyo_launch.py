@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/lidar_bringup/launch/hokuyo_launch.py
+/home/pp/RoboCup_Parking/src/lidar_bringup/launch/hokuyo_launch.py

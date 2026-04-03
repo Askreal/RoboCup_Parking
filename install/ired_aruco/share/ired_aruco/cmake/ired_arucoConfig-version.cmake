@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_aruco/ament_cmake_core/ired_arucoConfig-version.cmake
+/home/pp/RoboCup_Parking/build/ired_aruco/ament_cmake_core/ired_arucoConfig-version.cmake

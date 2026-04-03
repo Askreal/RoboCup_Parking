@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/rplidar_ros/ament_cmake_core/rplidar_rosConfig.cmake
+/home/pp/RoboCup_Parking/build/rplidar_ros/ament_cmake_core/rplidar_rosConfig.cmake

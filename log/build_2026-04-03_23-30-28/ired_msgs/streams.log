@@ -1,0 +1,22 @@
+[0.131s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/rplidar_ros:/home/pp/RoboCup_Parking/install/ros2_laser_scan_matcher:/home/pp/RoboCup_Parking/install/lidar_bringup:/home/pp/RoboCup_Parking/install/ired_rviz:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_msgs:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/RoboCup_Parking/install/ired_aruco:/home/pp/RoboCup_Parking/install/csm:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy:/home/pp/RoboCup_Parking/install/ired_navigation:/home/pp/RoboCup_Parking/install/ired_bringup:/home/pp/Tawan-pe-/install/rplidar_ros:/home/pp/Tawan-pe-/install/ros2_laser_scan_matcher:/home/pp/Tawan-pe-/install/ros2_aruco_interfaces:/home/pp/Tawan-pe-/install/lidar_bringup:/home/pp/Tawan-pe-/install/ired_rviz:/home/pp/Tawan-pe-/install/ired_navigation:/home/pp/Tawan-pe-/install/ired_bringup:/home/pp/Tawan-pe-/install/ired_msgs:/home/pp/Tawan-pe-/install/ired_aruco:/home/pp/Tawan-pe-/install/csm:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/ired_msgs -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/ired_msgs
+[1.681s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.682s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.682s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.682s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.682s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.682s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.682s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.682s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.682s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.682s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.682s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.682s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.683s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.683s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.918s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.967s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.984s] -- Added test 'lint_cmake' to check CMake code style
+[1.986s] -- Added test 'xmllint' to check XML markup files
+[1.991s] -- Configuring done (1.8s)
+[2.064s] -- Generating done (0.1s)
+[2.081s] -- Build files have been written to: /home/pp/RoboCup_Parking/build/ired_msgs

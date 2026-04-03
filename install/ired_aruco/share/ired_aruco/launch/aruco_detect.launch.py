@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ired_aruco/launch/aruco_detect.launch.py
+/home/pp/RoboCup_Parking/src/aruco_marker/ired_aruco/launch/aruco_detect.launch.py

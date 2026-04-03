@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_core/ros2_aruco_interfacesConfig.cmake
+/home/pp/RoboCup_Parking/build/ros2_aruco_interfaces/ament_cmake_core/ros2_aruco_interfacesConfig.cmake

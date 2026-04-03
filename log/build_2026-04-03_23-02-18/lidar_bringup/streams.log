@@ -1,0 +1,48 @@
+[0.793s] Invoking command in '/home/pp/RoboCup_Parking/build/lidar_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/lidar_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/lidar_bringup
+[1.629s] -- The C compiler identification is GNU 13.3.0
+[1.630s] -- The CXX compiler identification is GNU 13.3.0
+[1.630s] -- Detecting C compiler ABI info
+[1.630s] -- Detecting C compiler ABI info - done
+[1.630s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.630s] -- Detecting C compile features
+[1.630s] -- Detecting C compile features - done
+[1.630s] -- Detecting CXX compiler ABI info
+[1.631s] -- Detecting CXX compiler ABI info - done
+[1.631s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.631s] -- Detecting CXX compile features
+[1.631s] -- Detecting CXX compile features - done
+[1.631s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.828s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.034s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.118s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.325s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.325s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.326s] -- Added test 'lint_cmake' to check CMake code style
+[2.328s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.330s] -- Added test 'xmllint' to check XML markup files
+[2.333s] -- Configuring done (1.5s)
+[2.338s] -- Generating done (0.0s)
+[2.340s] -- Build files have been written to: /home/pp/RoboCup_Parking/build/lidar_bringup
+[2.434s] Invoked command in '/home/pp/RoboCup_Parking/build/lidar_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/lidar_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/lidar_bringup
+[2.434s] Invoking command in '/home/pp/RoboCup_Parking/build/lidar_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/lidar_bringup -- -j12 -l12
+[2.484s] Invoked command in '/home/pp/RoboCup_Parking/build/lidar_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/lidar_bringup -- -j12 -l12
+[2.486s] Invoking command in '/home/pp/RoboCup_Parking/build/lidar_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/lidar_bringup
+[2.500s] -- Install configuration: ""
+[2.501s] -- Execute custom install script
+[2.501s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/launch/hokuyo_launch.py
+[2.515s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/ament_index/resource_index/package_run_dependencies/lidar_bringup
+[2.537s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/ament_index/resource_index/parent_prefix_path/lidar_bringup
+[2.559s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/environment/ament_prefix_path.sh
+[2.589s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/environment/ament_prefix_path.dsv
+[2.631s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/environment/path.sh
+[2.659s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/environment/path.dsv
+[2.744s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/local_setup.bash
+[2.744s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/local_setup.sh
+[2.744s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/local_setup.zsh
+[2.768s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/local_setup.dsv
+[2.796s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/package.dsv
+[2.826s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/ament_index/resource_index/packages/lidar_bringup
+[2.855s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/cmake/lidar_bringupConfig.cmake
+[2.882s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/cmake/lidar_bringupConfig-version.cmake
+[2.912s] -- Symlinking: /home/pp/RoboCup_Parking/install/lidar_bringup/share/lidar_bringup/package.xml
+[2.947s] Invoked command in '/home/pp/RoboCup_Parking/build/lidar_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/lidar_bringup

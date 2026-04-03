@@ -1,0 +1,35 @@
+[0.121s] Invoking command in '/home/pp/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/csm -- -j12 -l12
+[1.454s] [100%] Built target csm
+[1.462s] Invoked command in '/home/pp/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/csm -- -j12 -l12
+[1.471s] Invoking command in '/home/pp/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/csm
+[1.497s] -- Install configuration: ""
+[1.497s] -- Execute custom install script
+[1.497s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/lib/libcsm.so
+[1.497s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/algos.h
+[1.497s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/csm.h
+[1.497s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/laser_data.h
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/laser_data_inline.h
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/restrict.h
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/gsl_eigen/gsl_eigen.h
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/resource/csm
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/../gsl_eigen/gsl_eigen.h
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/library_path.sh
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/library_path.dsv
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/package_run_dependencies/csm
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/parent_prefix_path/csm
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.sh
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.dsv
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/path.sh
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/path.dsv
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.bash
+[1.498s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.sh
+[1.499s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.zsh
+[1.499s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.dsv
+[1.499s] -- Symlinking: /home/pp/RoboCup_Parking/install/csm/share/csm/package.dsv
+[1.503s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/packages/csm
+[1.503s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.504s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.504s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_libraries-extras.cmake
+[1.504s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig.cmake
+[1.506s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig-version.cmake
+[1.506s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/package.xml

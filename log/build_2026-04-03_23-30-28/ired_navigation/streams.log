@@ -1,0 +1,28 @@
+[0.492s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/ired_navigation -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/ired_navigation
+[1.650s] -- Configuring incomplete, errors occurred!
+[1.650s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[1.651s]   Compatibility with CMake < 3.5 will be removed from a future version of
+[1.651s]   CMake.
+[1.651s] 
+[1.651s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[1.651s]   CMake that the project does not need compatibility with older versions.
+[1.651s] 
+[1.651s] [0m
+[1.651s] [31mCMake Error at CMakeLists.txt:4 (find_package):
+[1.651s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[1.651s]   asked CMake to find a package configuration file provided by "catkin", but
+[1.651s]   CMake did not find one.
+[1.652s] 
+[1.652s]   Could not find a package configuration file provided by "catkin" with any
+[1.652s]   of the following names:
+[1.652s] 
+[1.652s]     catkinConfig.cmake
+[1.652s]     catkin-config.cmake
+[1.652s] 
+[1.652s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[1.652s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[1.652s]   provides a separate development package or SDK, be sure it has been
+[1.652s]   installed.
+[1.652s] 
+[1.653s] [0m
+[1.662s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_navigation' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/ired_navigation -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/ired_navigation

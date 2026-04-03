@@ -1,1 +1,1 @@
-/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_navigation/launch/save_map.launch.py
+/home/pp/RoboCup_Parking/src/robot/ired_navigation/launch/save_map.launch.py
