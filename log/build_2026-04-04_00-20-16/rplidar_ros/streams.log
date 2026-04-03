@@ -1,0 +1,49 @@
+[1.699s] Invoking command in '/home/pp/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/rplidar_ros
+[1.722s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.412s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.427s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.507s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.521s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.544s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.589s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.746s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.750s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.958s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.143s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[3.284s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[3.517s] -- Configuring done (1.8s)
+[3.556s] -- Generating done (0.0s)
+[3.567s] -- Build files have been written to: /home/pp/RoboCup_Parking/build/rplidar_ros
+[3.582s] Invoked command in '/home/pp/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/rplidar_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/rplidar_ros
+[3.584s] Invoking command in '/home/pp/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/rplidar_ros -- -j12 -l12
+[3.755s] [  5%] Built target rplidar_client
+[3.791s] [ 52%] Built target rplidar_node
+[3.812s] [100%] Built target rplidar_composition
+[3.843s] Invoked command in '/home/pp/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/rplidar_ros -- -j12 -l12
+[3.846s] Invoking command in '/home/pp/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/rplidar_ros
+[3.866s] -- Install configuration: ""
+[3.867s] -- Execute custom install script
+[3.868s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/launch/rplidar_a1_launch.py
+[3.868s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/launch/view_rplidar_a1_launch.py
+[3.869s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/rviz/rplidar_ros.rviz
+[3.869s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_node
+[3.871s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_composition
+[3.871s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/lib/rplidar_ros/rplidar_client
+[3.872s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/package_run_dependencies/rplidar_ros
+[3.872s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/parent_prefix_path/rplidar_ros
+[3.873s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.sh
+[3.874s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/ament_prefix_path.dsv
+[3.874s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/path.sh
+[3.875s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/environment/path.dsv
+[3.876s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.bash
+[3.876s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.sh
+[3.877s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.zsh
+[3.877s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/local_setup.dsv
+[3.879s] -- Symlinking: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/package.dsv
+[3.903s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/ament_index/resource_index/packages/rplidar_ros
+[3.903s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.904s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.904s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig.cmake
+[3.904s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/cmake/rplidar_rosConfig-version.cmake
+[3.905s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/rplidar_ros/share/rplidar_ros/package.xml
+[3.910s] Invoked command in '/home/pp/RoboCup_Parking/build/rplidar_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/rplidar_ros

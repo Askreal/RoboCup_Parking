@@ -12,6 +12,10 @@ resource/station_manager
 station_manager/__init__.py
 station_manager/identifier_node.py
 station_manager/mission_control.py
-test/test_copyright.py
-test/test_flake8.py
-test/test_pep257.py
+station_manager.egg-info/PKG-INFO
+station_manager.egg-info/SOURCES.txt
+station_manager.egg-info/dependency_links.txt
+station_manager.egg-info/entry_points.txt
+station_manager.egg-info/requires.txt
+station_manager.egg-info/top_level.txt
+station_manager.egg-info/zip-safe

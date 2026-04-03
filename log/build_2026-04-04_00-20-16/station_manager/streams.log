@@ -1,0 +1,19 @@
+[1.468s] Invoking command in '/home/pp/RoboCup_Parking/build/station_manager': AMENT_PREFIX_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pp/RoboCup_Parking/build/station_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_manager/lib/python3.12/site-packages:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/station_manager/build --no-deps symlink_data --force
+[2.011s] running develop
+[2.354s] running egg_info
+[2.387s] writing station_manager.egg-info/PKG-INFO
+[2.388s] writing dependency_links to station_manager.egg-info/dependency_links.txt
+[2.388s] writing entry points to station_manager.egg-info/entry_points.txt
+[2.388s] writing requirements to station_manager.egg-info/requires.txt
+[2.388s] writing top-level names to station_manager.egg-info/top_level.txt
+[2.453s] reading manifest file 'station_manager.egg-info/SOURCES.txt'
+[2.454s] writing manifest file 'station_manager.egg-info/SOURCES.txt'
+[2.487s] running build_ext
+[2.487s] Creating /home/pp/RoboCup_Parking/install/station_manager/lib/python3.12/site-packages/station-manager.egg-link (link to .)
+[2.488s] Installing identifier script to /home/pp/RoboCup_Parking/install/station_manager/lib/station_manager
+[2.488s] 
+[2.488s] Installed /home/pp/RoboCup_Parking/build/station_manager
+[2.489s] running symlink_data
+[2.489s] symbolically linking /home/pp/RoboCup_Parking/build/station_manager/resource/station_manager -> /home/pp/RoboCup_Parking/install/station_manager/share/ament_index/resource_index/packages
+[2.489s] symbolically linking /home/pp/RoboCup_Parking/build/station_manager/package.xml -> /home/pp/RoboCup_Parking/install/station_manager/share/station_manager
+[2.535s] Invoked command in '/home/pp/RoboCup_Parking/build/station_manager' returned '0': AMENT_PREFIX_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pp/RoboCup_Parking/build/station_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_manager/lib/python3.12/site-packages:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/station_manager/build --no-deps symlink_data --force

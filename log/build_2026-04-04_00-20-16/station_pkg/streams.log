@@ -1,0 +1,19 @@
+[2.544s] Invoking command in '/home/pp/RoboCup_Parking/build/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/station_pkg/build --no-deps symlink_data --force
+[3.168s] running develop
+[3.507s] running egg_info
+[3.541s] writing station_pkg.egg-info/PKG-INFO
+[3.541s] writing dependency_links to station_pkg.egg-info/dependency_links.txt
+[3.542s] writing entry points to station_pkg.egg-info/entry_points.txt
+[3.542s] writing requirements to station_pkg.egg-info/requires.txt
+[3.542s] writing top-level names to station_pkg.egg-info/top_level.txt
+[3.608s] reading manifest file 'station_pkg.egg-info/SOURCES.txt'
+[3.609s] writing manifest file 'station_pkg.egg-info/SOURCES.txt'
+[3.643s] running build_ext
+[3.643s] Creating /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station-pkg.egg-link (link to .)
+[3.644s] Installing station_detector script to /home/pp/RoboCup_Parking/install/station_pkg/lib/station_pkg
+[3.644s] 
+[3.644s] Installed /home/pp/RoboCup_Parking/build/station_pkg
+[3.644s] running symlink_data
+[3.645s] symbolically linking /home/pp/RoboCup_Parking/build/station_pkg/resource/station_pkg -> /home/pp/RoboCup_Parking/install/station_pkg/share/ament_index/resource_index/packages
+[3.645s] symbolically linking /home/pp/RoboCup_Parking/build/station_pkg/package.xml -> /home/pp/RoboCup_Parking/install/station_pkg/share/station_pkg
+[3.691s] Invoked command in '/home/pp/RoboCup_Parking/build/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/station_pkg/build --no-deps symlink_data --force

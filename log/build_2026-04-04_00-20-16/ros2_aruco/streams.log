@@ -1,0 +1,22 @@
+[3.545s] Invoking command in '/home/pp/RoboCup_Parking/build/ros2_aruco': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data --force
+[4.183s] running develop
+[4.538s] running egg_info
+[4.573s] writing ros2_aruco.egg-info/PKG-INFO
+[4.575s] writing dependency_links to ros2_aruco.egg-info/dependency_links.txt
+[4.575s] writing entry points to ros2_aruco.egg-info/entry_points.txt
+[4.576s] writing requirements to ros2_aruco.egg-info/requires.txt
+[4.576s] writing top-level names to ros2_aruco.egg-info/top_level.txt
+[4.648s] reading manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[4.649s] writing manifest file 'ros2_aruco.egg-info/SOURCES.txt'
+[4.692s] running build_ext
+[4.692s] Creating /home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages/ros2-aruco.egg-link (link to .)
+[4.693s] Installing aruco_generate_marker script to /home/pp/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[4.693s] Installing aruco_node script to /home/pp/RoboCup_Parking/install/ros2_aruco/lib/ros2_aruco
+[4.693s] 
+[4.694s] Installed /home/pp/RoboCup_Parking/build/ros2_aruco
+[4.694s] running symlink_data
+[4.694s] symbolically linking /home/pp/RoboCup_Parking/build/ros2_aruco/resource/ros2_aruco -> /home/pp/RoboCup_Parking/install/ros2_aruco/share/ament_index/resource_index/packages
+[4.694s] symbolically linking /home/pp/RoboCup_Parking/build/ros2_aruco/package.xml -> /home/pp/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco
+[4.695s] symbolically linking /home/pp/RoboCup_Parking/build/ros2_aruco/launch/aruco_recognition.launch.py -> /home/pp/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/launch
+[4.695s] symbolically linking /home/pp/RoboCup_Parking/build/ros2_aruco/config/aruco_parameters.yaml -> /home/pp/RoboCup_Parking/install/ros2_aruco/share/ros2_aruco/config
+[4.750s] Invoked command in '/home/pp/RoboCup_Parking/build/ros2_aruco' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/ros2_aruco/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/ros2_aruco/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pp/RoboCup_Parking/build/ros2_aruco/build --no-deps symlink_data --force
