@@ -1,5 +1,1 @@
-
-std_msgs/Header header
-
-int64[] marker_ids
-geometry_msgs/Pose[] poses
+/home/pi/tawanpe_comback/RoboCup_Parking/src/aruco_marker/ros2_aruco/ros2_aruco_interfaces/msg/ArucoMarkers.msg

@@ -1,1 +1,1 @@
-float64[4] speed
+/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_msgs/msg/MotorSpeed.msg

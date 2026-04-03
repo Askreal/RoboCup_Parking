@@ -1,6 +1,1 @@
-/aruco_node:
-  ros__parameters:
-    marker_size: 0.085
-    aruco_dictionary_id: DICT_ARUCO_ORIGINAL
-    image_topic: /camera/image_raw
-    camera_info_topic: /camera/camera_info
+/home/pi/tawanpe_comback/RoboCup_Parking/build/ros2_aruco/config/aruco_parameters.yaml
