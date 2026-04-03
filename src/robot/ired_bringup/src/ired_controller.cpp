@@ -1,6 +1,8 @@
     #include <ired_bringup/ired_controller.hpp>
     #include <ired_bringup/ired_controller_define.hpp>
 
+    #define ADDR_READ_ALL_DATA 0x00 // เปลี่ยน 0x00 เป็นเลข Address เริ่มต้นของบอร์ดคุณ
+    
     IRED_CONTROLLER::IRED_CONTROLLER()
     : Node("iredcr_modbus_node"){
         /* Initialise Variables and Parameters */
@@ -73,6 +75,13 @@
     void IRED_CONTROLLER::update_callback(){
         rclcpp::Time time_now = this->now();
         
+        // 🚨 ส่วนที่หายไป: ต้องมีคำสั่ง if เพื่ออ่านข้อมูล Modbus มาเก็บไว้ใน modbus_data_ ก่อน
+        // ปล. อย่าลืมเปลี่ยน ADDR_READ_ALL_DATA และ FUNC_... ให้ตรงกับ #define ในไฟล์ .hpp ของคุณนะครับ
+        if (modbus.readData(IREDCR_SLAVE_ID, FUNC_READ_HOLDING_REGISTER, ADDR_READ_ALL_DATA, 10, modbus_data_)) {
+            
+            // ถ้ามีการรับค่าความเร็วมอเตอร์ด้วย น่าจะต้องเพิ่มตรงนี้ (modbus_data_ 0 ถึง 3)
+            // motor_data_msg_.motor_speed_front_left = modbus_data_.at(0); 
+
             imu_raw_msg_.linear.x   = modbus_data_.at(4);
             imu_raw_msg_.linear.y   = modbus_data_.at(5);
             imu_raw_msg_.linear.z   = modbus_data_.at(6);
@@ -82,13 +91,15 @@
 
             motor_data_pub_->publish(motor_data_msg_);
             imu_raw_pub_->publish(imu_raw_msg_);
-            RCLCPP_INFO_ONCE(this->get_logger(), "iRED Controller : Completed to read motor spxeed");
+            RCLCPP_INFO_ONCE(this->get_logger(), "iRED Controller : Completed to read motor speed"); // แก้คำว่า spxeed
             RCLCPP_INFO_ONCE(this->get_logger(), "iRED Controller : Completed to read IMU data");
             
         } else {
             RCLCPP_WARN_THROTTLE(this->get_logger(), *this->get_clock(), 2000, "iRED Controller : Failed to read motor speed");
             RCLCPP_WARN_THROTTLE(this->get_logger(), *this->get_clock(), 2000, "iRED Controller : Failed to read IMU data");
         }
+
+        // --- ส่วนด้านล่างนี้ใช้ของเดิมของคุณได้เลย ---
 
         if (imu_reset_check_) {
             RCLCPP_INFO(this->get_logger(), "iRED Controller : Start calibration of IMU sensor.");
@@ -133,7 +144,7 @@
                     motor_data_msg_.pid_motor_rear_left[i]      = pid_data_.at(i + 6);
                     motor_data_msg_.pid_motor_rear_right[i]     = pid_data_.at(i + 9);
                 }
-            } else{
+            } else
                 RCLCPP_ERROR(this->get_logger(), "iRED Controller : Cannot read PID Data");
             update_pid_data_check_ = false;
         }

@@ -1,0 +1,36 @@
+[0.067s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/csm -- -j16 -l16
+[0.737s] [100%] Built target csm
+[0.741s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/csm -- -j16 -l16
+[0.751s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/csm
+[0.918s] -- Install configuration: ""
+[0.918s] -- Execute custom install script
+[0.918s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/lib/libcsm.so
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/csm/algos.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/csm/csm.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/csm/laser_data.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/csm/laser_data_inline.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/csm/restrict.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/..//include/gsl_eigen/gsl_eigen.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/resource/csm
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/include/../gsl_eigen/gsl_eigen.h
+[0.919s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/library_path.sh
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/library_path.dsv
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/ament_index/resource_index/package_run_dependencies/csm
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/ament_index/resource_index/parent_prefix_path/csm
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.sh
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.dsv
+[0.920s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/path.sh
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/environment/path.dsv
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/local_setup.bash
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/local_setup.sh
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/local_setup.zsh
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/local_setup.dsv
+[0.921s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/package.dsv
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/ament_index/resource_index/packages/csm
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.921s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.922s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_libraries-extras.cmake
+[0.922s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig.cmake
+[0.922s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig-version.cmake
+[0.922s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/csm/share/csm/package.xml
+[0.956s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/csm

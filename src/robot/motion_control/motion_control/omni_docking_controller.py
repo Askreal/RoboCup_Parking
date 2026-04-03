@@ -15,6 +15,11 @@ class OmniDockingController(Node):
             self.error_callback,
             10
         )
+        self.switchPID_sub = self.create_subscription(
+            bool,
+            '/enable_docking',
+            self.
+        )
 
         # ── PID Gains ─────────────────────────────────────────────────────────
         self.kp_x   = 0.5;  self.ki_x   = 0.01;  self.kd_x   = 0.05

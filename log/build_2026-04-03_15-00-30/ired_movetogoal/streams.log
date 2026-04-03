@@ -1,0 +1,17 @@
+[1.409s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build --no-deps symlink_data
+[1.661s] running develop
+[1.802s] running egg_info
+[1.816s] writing ired_movetogoal.egg-info/PKG-INFO
+[1.816s] writing dependency_links to ired_movetogoal.egg-info/dependency_links.txt
+[1.817s] writing entry points to ired_movetogoal.egg-info/entry_points.txt
+[1.817s] writing requirements to ired_movetogoal.egg-info/requires.txt
+[1.817s] writing top-level names to ired_movetogoal.egg-info/top_level.txt
+[1.842s] reading manifest file 'ired_movetogoal.egg-info/SOURCES.txt'
+[1.843s] writing manifest file 'ired_movetogoal.egg-info/SOURCES.txt'
+[1.857s] running build_ext
+[1.857s] Creating /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages/ired-movetogoal.egg-link (link to .)
+[1.857s] Installing movetogoal script to /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/ired_movetogoal
+[1.858s] 
+[1.858s] Installed /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal
+[1.858s] running symlink_data
+[1.920s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_movetogoal/build --no-deps symlink_data

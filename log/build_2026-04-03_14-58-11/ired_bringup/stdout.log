@@ -1,0 +1,5 @@
+[ 54%] Built target inverse_kinematics_node
+[ 54%] Built target odom_node
+[ 54%] Built target imu_node
+[ 72%] Built target forward_kinematics_node
+[ 81%] [32mBuilding CXX object CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o[0m

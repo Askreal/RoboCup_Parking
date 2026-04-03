@@ -1,0 +1,28 @@
+[ 45%] Built target odom_node
+[ 54%] Built target forward_kinematics_node
+[ 54%] Built target inverse_kinematics_node
+[ 72%] Built target imu_node
+[ 81%] [32mBuilding CXX object CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o[0m
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:[m[K In member function ‘[01m[Kvoid IRED_CONTROLLER::[01;32m[Kupdate_callback[m[K()[m[K’:
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:77:70:[m[K [01;31m[Kerror: [m[K‘[01m[KADDR_MOTOR_SPEED[m[K’ was not declared in this scope
+   77 |     if (modbus.readData(IREDCR_SLAVE_ID, FUNC_READ_HOLDING_REGISTER, [01;31m[KADDR_MOTOR_SPEED[m[K, 10, modbus_data_)) {
+      |                                                                      [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:[m[K At global scope:
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:95:7:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+   95 |     } [01;31m[Kelse[m[K {
+      |       [01;31m[K^~~~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:99:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+   99 |     [01;31m[Kif[m[K (imu_reset_check_) {
+      |     [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:108:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  108 |     [01;31m[Kif[m[K (pid_reset_check_) {
+      |     [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:116:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  116 |     [01;31m[Kif[m[K (pid_tuning_check_) {
+      |     [01;31m[K^~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:129:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  129 |     [01;31m[Kif[m[K (update_pid_data_check_) {
+      |     [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/iredcr_modbus_node.dir/build.make:76: CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/iredcr_modbus_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

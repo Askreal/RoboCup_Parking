@@ -1,0 +1,36 @@
+[ 54%] Built target inverse_kinematics_node
+[ 54%] Built target odom_node
+[ 54%] Built target imu_node
+[ 72%] Built target forward_kinematics_node
+[ 81%] [32mBuilding CXX object CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o[0m
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:[m[K In member function ‘[01m[Kvoid IRED_CONTROLLER::[01;32m[Kupdate_callback[m[K()[m[K’:
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:77:70:[m[K [01;31m[Kerror: [m[K‘[01m[KADDR_MOTOR_SPEED[m[K’ was not declared in this scope
+   77 |     if (modbus.readData(IREDCR_SLAVE_ID, FUNC_READ_HOLDING_REGISTER, [01;31m[KADDR_MOTOR_SPEED[m[K, 10, modbus_data_)) {
+      |                                                                      [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:138:50:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  138 |     void IRED_CONTROLLER::commandResetIMUCallback[01;31m[K([m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> request,
+      |                                                  [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:147:50:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  147 |     void IRED_CONTROLLER::commandPIDResetCallback[01;31m[K([m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> request,
+      |                                                  [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:157:51:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  157 |     void IRED_CONTROLLER::commandPIDTuningCallback[01;31m[K([m[Kconst std::shared_ptr<ired_msgs::srv::PIDTuning::Request> request,
+      |                                                   [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:177:52:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  177 |     void IRED_CONTROLLER::commandMotorSpeedCallback[01;31m[K([m[Kconst ired_msgs::msg::MotorSpeed::SharedPtr msg_){
+      |                                                    [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:186:44:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  186 |     bool IRED_CONTROLLER::PIDMotorDataCheck[01;31m[K([m[Kconst std::string& cmd_motor_name, uint16_t& motor_addr){
+      |                                            [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:197:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+  197 |     [01;31m[K{[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:203:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  203 |     }
+      |      [01;31m[K^[m[K
+[01m[K/home/pi/tawanpe_comback/RoboCup_Parking/src/robot/ired_bringup/src/ired_controller.cpp:73:44:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   73 |     void IRED_CONTROLLER::update_callback()[01;36m[K{[m[K
+      |                                            [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/iredcr_modbus_node.dir/build.make:76: CMakeFiles/iredcr_modbus_node.dir/src/ired_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/iredcr_modbus_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
