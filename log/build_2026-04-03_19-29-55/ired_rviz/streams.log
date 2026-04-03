@@ -1,0 +1,32 @@
+[0.281s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz -- -j16 -l16
+[1.293s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.293s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.293s] -- Configuring done (0.4s)
+[1.293s] -- Generating done (0.0s)
+[1.293s] -- Build files have been written to: /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz
+[1.358s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz -- -j16 -l16
+[1.359s] Invoking command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz
+[2.234s] -- Install configuration: ""
+[2.234s] -- Execute custom install script
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/launch/navigation.launch.py
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/launch/slam.launch.py
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/rviz/bringup.rviz
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/rviz/navi.rviz
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/rviz/robot_urdf.rviz
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/rviz/slam.rviz
+[2.234s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ament_index/resource_index/package_run_dependencies/ired_rviz
+[2.235s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ament_index/resource_index/parent_prefix_path/ired_rviz
+[2.235s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/environment/ament_prefix_path.sh
+[2.235s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/environment/ament_prefix_path.dsv
+[2.237s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/environment/path.sh
+[2.237s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/environment/path.dsv
+[2.237s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/local_setup.bash
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/local_setup.sh
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/local_setup.zsh
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/local_setup.dsv
+[2.238s] -- Symlinking: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/package.dsv
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ament_index/resource_index/packages/ired_rviz
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/cmake/ired_rvizConfig.cmake
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/cmake/ired_rvizConfig-version.cmake
+[2.238s] -- Up-to-date symlink: /home/pi/tawanpe_comback/RoboCup_Parking/install/ired_rviz/share/ired_rviz/package.xml
+[2.447s] Invoked command in '/home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_pkg:/home/pi/tawanpe_comback/RoboCup_Parking/install/station_manager:/home/pi/tawanpe_comback/RoboCup_Parking/install/ros2_aruco:/home/pi/tawanpe_comback/RoboCup_Parking/install/motion_control:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_teleop:/home/pi/tawanpe_comback/RoboCup_Parking/install/ired_movetogoal:/home/pi/robot_ws/install/ros2_aruco:/home/pi/robot_ws/install/ired_teleop:/home/pi/robot_ws/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pi/tawanpe_comback/RoboCup_Parking/build/ired_rviz
