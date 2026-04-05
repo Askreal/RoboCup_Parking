@@ -1,9 +1,0 @@
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/uninstall.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/lidar_bringup_uninstall.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/test.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/edit_cache.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/rebuild_cache.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/list_install_components.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/install.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/install/local.dir
-/home/pp/RoboCup_Parking/build/lidar_bringup/CMakeFiles/install/strip.dir

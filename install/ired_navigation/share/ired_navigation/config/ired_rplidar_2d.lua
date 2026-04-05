@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/robot/ired_navigation/config/ired_rplidar_2d.lua

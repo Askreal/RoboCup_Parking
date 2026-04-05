@@ -1,4 +1,0 @@
-[1.355s] Invoking command in '/home/pp/RoboCup_Parking/build/rplidar_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/rplidar_ros -- -j12 -l12
-[1.415s] [  5%] Built target rplidar_client
-[1.419s] [100%] Built target rplidar_composition
-[1.419s] [100%] Built target rplidar_node

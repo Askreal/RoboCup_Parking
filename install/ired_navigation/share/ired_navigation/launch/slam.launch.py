@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/robot/ired_navigation/launch/slam.launch.py

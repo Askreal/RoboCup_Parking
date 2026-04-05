@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_generator_py/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so" "TARGETS" "ired_msgs_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/ired_msgs")

@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/build/ired_aruco/ament_cmake_environment_hooks/local_setup.zsh

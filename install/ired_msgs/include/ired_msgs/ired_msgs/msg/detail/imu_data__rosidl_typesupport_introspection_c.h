@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/build/ired_msgs/rosidl_typesupport_introspection_c/ired_msgs/msg/detail/imu_data__rosidl_typesupport_introspection_c.h

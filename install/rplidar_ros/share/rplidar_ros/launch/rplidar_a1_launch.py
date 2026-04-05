@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/robot/rplidar_ros/launch/rplidar_a1_launch.py

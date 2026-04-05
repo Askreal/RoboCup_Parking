@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/robot/cms/include/csm/laser_data_inline.h

@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/build/rplidar_ros/ament_cmake_core/rplidar_rosConfig.cmake

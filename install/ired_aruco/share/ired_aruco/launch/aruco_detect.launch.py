@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/aruco_marker/ired_aruco/launch/aruco_detect.launch.py
