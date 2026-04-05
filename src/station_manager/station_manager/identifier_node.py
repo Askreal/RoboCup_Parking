@@ -11,12 +11,20 @@ class StationIdentifierNode(Node):
         self.subscription = self.create_subscription(
             ArucoMarkers,
             '/aruco_markers',
-            self.callback,
+            self.aruco_callback,
             10)
             
         # 2. Publisher: สร้างช่องทางส่งข้อมูลชื่อสถานี
         self.name_pub_ = self.create_publisher(String, '/current_station_name', 10)
         
+        # --- ⏳ เวทมนตร์แห่งความทรงจำ (Debouncing Variables) ---
+        self.current_station = "None"
+        self.last_seen_time = self.get_clock().now()
+        self.memory_timeout = 1.0  # ระยะเวลาจำชื่อสถานี (วินาที) ปรับลดได้ตามต้องการ
+        
+        # สร้าง Timer ให้ปากท่องชื่อสถานีออกไปตลอดเวลา (10 Hz หรือ ทุกๆ 0.1 วิ)
+        self.timer = self.create_timer(0.1, self.timer_callback)
+
         # 3. ฐานข้อมูล ID อ้างอิงตามกติกา RoboCup Logistics League
         self.station_db = {
             # ================= CYAN TEAM (1xx) =================
@@ -38,26 +46,42 @@ class StationIdentifierNode(Node):
             242: "Magenta_SS_Input",  241: "Magenta_SS_Output"
         }
         
-        self.get_logger().info('Perception Wizard is sipping coffee and watching for ArUco IDs...')
+        self.get_logger().info('Perception Wizard is sipping coffee, with Debounce Spell activated! ☕✨')
 
-    def callback(self, msg):
-        # ถ้าไม่เจอป้ายอะไรเลย ให้ข้ามไป
+    def aruco_callback(self, msg):
+        """ ฟังก์ชันนี้ทำงานเฉพาะตอนที่กล้องมองเห็น ArUco (อัปเดตความจำ) """
         if not msg.marker_ids:
             return
 
-        # ดึงแค่ ID ออกมาใช้งาน (ไม่สนใจ Pose แล้ว)
-        for marker_id in msg.marker_ids:
+        # เลือก ID ตัวแรกสุดที่เห็น (ป้องกันกรณีบังเอิญเห็น 2 ป้ายพร้อมกัน)
+        marker_id = msg.marker_ids[0]
+        
+        # แปลง ID เป็นชื่อสถานี
+        station_name = self.station_db.get(marker_id, f"Unknown_ID_{marker_id}")
+        
+        # จรดปากกาจดชื่อลงสมอง และรีเซ็ตนาฬิกาทราย!
+        self.current_station = station_name
+        self.last_seen_time = self.get_clock().now()
+
+    def timer_callback(self):
+        """ ฟังก์ชันนี้ทำงานตลอดเวลา ไม่แคร์ว่ากล้องจะดับหรือกระพริบ (ตีพิมพ์ค่าส่งให้ Motion) """
+        now = self.get_clock().now()
+        
+        # คำนวณว่าเห็นสถานีครั้งล่าสุดผ่านมากี่วินาทีแล้ว
+        time_since_last_seen = (now - self.last_seen_time).nanoseconds / 1e9
+        
+        out_msg = String()
+        
+        if time_since_last_seen <= self.memory_timeout:
+            # ถ้าย้อนเวลาไปไม่เกิน 1.0 วินาที -> ให้ส่งชื่อที่จำไว้
+            out_msg.data = self.current_station
+        else:
+            # ถ้าหายไปนานกว่า 1.0 วินาที -> ลืมมันซะ
+            self.current_station = "None"
+            out_msg.data = "None"
             
-            # แปลง ID เป็นชื่อสถานี
-            station_name = self.station_db.get(marker_id, f"Unknown_ID_{marker_id}")
-            
-            # ส่งข้อความออกไปให้ The Motion Master
-            out_msg = String()
-            out_msg.data = station_name
-            self.name_pub_.publish(out_msg)
-            
-            # ตะโกนบอกใน Terminal โชว์ผลงานแบบชิลๆ
-            self.get_logger().info(f'Marker ID = {marker_id} [{station_name}] ')
+        # ส่งข้อความให้ Motion Master อย่างเสถียร
+        self.name_pub_.publish(out_msg)
 
 def main(args=None):
     rclpy.init(args=args)
