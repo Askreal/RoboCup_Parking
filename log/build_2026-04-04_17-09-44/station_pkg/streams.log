@@ -1,0 +1,32 @@
+[1.188s] Invoking command in '/home/pp/RoboCup_Parking/build/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/station_pkg/build
+[1.585s] running develop
+[1.818s] Removing /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station-pkg.egg-link (link to .)
+[1.875s] Invoked command in '/home/pp/RoboCup_Parking/build/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/station_pkg/build
+[1.876s] Invoking command in '/home/pp/RoboCup_Parking/src/station_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/station_pkg build --build-base /home/pp/RoboCup_Parking/build/station_pkg/build install --record /home/pp/RoboCup_Parking/build/station_pkg/install.log --single-version-externally-managed install_data --force
+[2.230s] running egg_info
+[2.255s] writing ../../build/station_pkg/station_pkg.egg-info/PKG-INFO
+[2.255s] writing dependency_links to ../../build/station_pkg/station_pkg.egg-info/dependency_links.txt
+[2.255s] writing entry points to ../../build/station_pkg/station_pkg.egg-info/entry_points.txt
+[2.256s] writing requirements to ../../build/station_pkg/station_pkg.egg-info/requires.txt
+[2.256s] writing top-level names to ../../build/station_pkg/station_pkg.egg-info/top_level.txt
+[2.296s] reading manifest file '../../build/station_pkg/station_pkg.egg-info/SOURCES.txt'
+[2.297s] writing manifest file '../../build/station_pkg/station_pkg.egg-info/SOURCES.txt'
+[2.298s] running build
+[2.298s] running build_py
+[2.298s] copying station_pkg/station_detector.py -> /home/pp/RoboCup_Parking/build/station_pkg/build/lib/station_pkg
+[2.298s] running install
+[2.304s] running install_lib
+[2.325s] creating /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.325s] copying /home/pp/RoboCup_Parking/build/station_pkg/build/lib/station_pkg/__init__.py -> /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.325s] copying /home/pp/RoboCup_Parking/build/station_pkg/build/lib/station_pkg/station_detector.py -> /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg
+[2.325s] byte-compiling /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg/__init__.py to __init__.cpython-312.pyc
+[2.325s] byte-compiling /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg/station_detector.py to station_detector.cpython-312.pyc
+[2.326s] running install_data
+[2.327s] copying resource/station_pkg -> /home/pp/RoboCup_Parking/install/station_pkg/share/ament_index/resource_index/packages
+[2.327s] copying package.xml -> /home/pp/RoboCup_Parking/install/station_pkg/share/station_pkg
+[2.327s] running install_egg_info
+[2.352s] Copying ../../build/station_pkg/station_pkg.egg-info to /home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages/station_pkg-0.0.0-py3.12.egg-info
+[2.352s] running install_scripts
+[2.501s] Installing station_detector script to /home/pp/RoboCup_Parking/install/station_pkg/lib/station_pkg
+[2.502s] writing list of installed files to '/home/pp/RoboCup_Parking/build/station_pkg/install.log'
+[2.534s] Invoked command in '/home/pp/RoboCup_Parking/src/station_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/station_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/station_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/station_pkg build --build-base /home/pp/RoboCup_Parking/build/station_pkg/build install --record /home/pp/RoboCup_Parking/build/station_pkg/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,31 @@
+[2.153s] Invoking command in '/home/pp/RoboCup_Parking/build/motion_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/motion_control/build
+[2.540s] running develop
+[2.804s] Removing /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion-control.egg-link (link to .)
+[2.912s] Invoked command in '/home/pp/RoboCup_Parking/build/motion_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pp/RoboCup_Parking/build/motion_control/build
+[2.913s] Invoking command in '/home/pp/RoboCup_Parking/src/robot/motion_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/motion_control build --build-base /home/pp/RoboCup_Parking/build/motion_control/build install --record /home/pp/RoboCup_Parking/build/motion_control/install.log --single-version-externally-managed install_data --force
+[3.222s] running egg_info
+[3.241s] writing ../../../build/motion_control/motion_control.egg-info/PKG-INFO
+[3.242s] writing dependency_links to ../../../build/motion_control/motion_control.egg-info/dependency_links.txt
+[3.242s] writing entry points to ../../../build/motion_control/motion_control.egg-info/entry_points.txt
+[3.242s] writing requirements to ../../../build/motion_control/motion_control.egg-info/requires.txt
+[3.242s] writing top-level names to ../../../build/motion_control/motion_control.egg-info/top_level.txt
+[3.282s] reading manifest file '../../../build/motion_control/motion_control.egg-info/SOURCES.txt'
+[3.283s] writing manifest file '../../../build/motion_control/motion_control.egg-info/SOURCES.txt'
+[3.283s] running build
+[3.283s] running build_py
+[3.284s] running install
+[3.292s] running install_lib
+[3.309s] creating /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control
+[3.310s] copying /home/pp/RoboCup_Parking/build/motion_control/build/lib/motion_control/omni_docking_controller.py -> /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control
+[3.310s] copying /home/pp/RoboCup_Parking/build/motion_control/build/lib/motion_control/__init__.py -> /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control
+[3.310s] byte-compiling /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control/omni_docking_controller.py to omni_docking_controller.cpython-312.pyc
+[3.312s] byte-compiling /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control/__init__.py to __init__.cpython-312.pyc
+[3.312s] running install_data
+[3.312s] copying resource/motion_control -> /home/pp/RoboCup_Parking/install/motion_control/share/ament_index/resource_index/packages
+[3.313s] copying package.xml -> /home/pp/RoboCup_Parking/install/motion_control/share/motion_control
+[3.313s] running install_egg_info
+[3.335s] Copying ../../../build/motion_control/motion_control.egg-info to /home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages/motion_control-0.0.0-py3.12.egg-info
+[3.336s] running install_scripts
+[3.475s] Installing omni_docking_controller script to /home/pp/RoboCup_Parking/install/motion_control/lib/motion_control
+[3.475s] writing list of installed files to '/home/pp/RoboCup_Parking/build/motion_control/install.log'
+[3.525s] Invoked command in '/home/pp/RoboCup_Parking/src/robot/motion_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pp/RoboCup_Parking/build/motion_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pp/RoboCup_Parking/install/motion_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/motion_control build --build-base /home/pp/RoboCup_Parking/build/motion_control/build install --record /home/pp/RoboCup_Parking/build/motion_control/install.log --single-version-externally-managed install_data --force

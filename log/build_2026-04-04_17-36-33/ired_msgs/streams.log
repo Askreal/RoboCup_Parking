@@ -1,0 +1,195 @@
+[0.081s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/rplidar_ros:/home/pp/RoboCup_Parking/install/ros2_laser_scan_matcher:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:/home/pp/RoboCup_Parking/install/lidar_bringup:/home/pp/RoboCup_Parking/install/ired_rviz:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy:/home/pp/RoboCup_Parking/install/ired_navigation:/home/pp/RoboCup_Parking/install/ired_bringup:/home/pp/RoboCup_Parking/install/ired_msgs:/home/pp/RoboCup_Parking/install/ired_aruco:/home/pp/RoboCup_Parking/install/csm:/home/pp/Tawan-pe-/install/rplidar_ros:/home/pp/Tawan-pe-/install/ros2_laser_scan_matcher:/home/pp/Tawan-pe-/install/ros2_aruco_interfaces:/home/pp/Tawan-pe-/install/lidar_bringup:/home/pp/Tawan-pe-/install/ired_rviz:/home/pp/Tawan-pe-/install/ired_navigation:/home/pp/Tawan-pe-/install/ired_bringup:/home/pp/Tawan-pe-/install/ired_msgs:/home/pp/Tawan-pe-/install/ired_aruco:/home/pp/Tawan-pe-/install/csm:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/ired_msgs -- -j12 -l12
+[1.013s] [  1%] Built target ired_msgs__rosidl_generator_type_description
+[1.013s] [  1%] Built target ament_cmake_python_symlink_ired_msgs
+[1.013s] [  2%] Built target ired_msgs__cpp
+[1.013s] [ 25%] Built target ired_msgs__rosidl_generator_c
+[1.013s] [ 35%] Built target ired_msgs__rosidl_typesupport_fastrtps_cpp
+[1.013s] [ 44%] Built target ired_msgs__rosidl_typesupport_fastrtps_c
+[1.013s] [ 54%] Built target ired_msgs__rosidl_typesupport_c
+[1.013s] [ 63%] Built target ired_msgs__rosidl_typesupport_introspection_cpp
+[1.014s] [ 72%] Built target ired_msgs__rosidl_typesupport_cpp
+[1.014s] [ 82%] Built target ired_msgs__rosidl_typesupport_introspection_c
+[1.014s] [ 82%] Built target ired_msgs
+[1.014s] [ 83%] Built target ired_msgs__py
+[1.014s] [ 91%] Built target ired_msgs__rosidl_generator_py
+[1.014s] [ 94%] Built target ired_msgs_s__rosidl_typesupport_fastrtps_c
+[1.014s] [ 97%] Built target ired_msgs_s__rosidl_typesupport_introspection_c
+[1.014s] [100%] Built target ired_msgs_s__rosidl_typesupport_c
+[1.014s] running egg_info
+[1.014s] writing ired_msgs.egg-info/PKG-INFO
+[1.014s] writing dependency_links to ired_msgs.egg-info/dependency_links.txt
+[1.014s] writing top-level names to ired_msgs.egg-info/top_level.txt
+[1.014s] reading manifest file 'ired_msgs.egg-info/SOURCES.txt'
+[1.014s] writing manifest file 'ired_msgs.egg-info/SOURCES.txt'
+[1.014s] [100%] Built target ament_cmake_python_build_ired_msgs_egg
+[1.033s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_msgs' returned '0': CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/rplidar_ros:/home/pp/RoboCup_Parking/install/ros2_laser_scan_matcher:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:/home/pp/RoboCup_Parking/install/lidar_bringup:/home/pp/RoboCup_Parking/install/ired_rviz:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy:/home/pp/RoboCup_Parking/install/ired_navigation:/home/pp/RoboCup_Parking/install/ired_bringup:/home/pp/RoboCup_Parking/install/ired_msgs:/home/pp/RoboCup_Parking/install/ired_aruco:/home/pp/RoboCup_Parking/install/csm:/home/pp/Tawan-pe-/install/rplidar_ros:/home/pp/Tawan-pe-/install/ros2_laser_scan_matcher:/home/pp/Tawan-pe-/install/ros2_aruco_interfaces:/home/pp/Tawan-pe-/install/lidar_bringup:/home/pp/Tawan-pe-/install/ired_rviz:/home/pp/Tawan-pe-/install/ired_navigation:/home/pp/Tawan-pe-/install/ired_bringup:/home/pp/Tawan-pe-/install/ired_msgs:/home/pp/Tawan-pe-/install/ired_aruco:/home/pp/Tawan-pe-/install/csm:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/ired_msgs -- -j12 -l12
+[1.034s] Invoking command in '/home/pp/RoboCup_Parking/build/ired_msgs': CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/rplidar_ros:/home/pp/RoboCup_Parking/install/ros2_laser_scan_matcher:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:/home/pp/RoboCup_Parking/install/lidar_bringup:/home/pp/RoboCup_Parking/install/ired_rviz:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy:/home/pp/RoboCup_Parking/install/ired_navigation:/home/pp/RoboCup_Parking/install/ired_bringup:/home/pp/RoboCup_Parking/install/ired_msgs:/home/pp/RoboCup_Parking/install/ired_aruco:/home/pp/RoboCup_Parking/install/csm:/home/pp/Tawan-pe-/install/rplidar_ros:/home/pp/Tawan-pe-/install/ros2_laser_scan_matcher:/home/pp/Tawan-pe-/install/ros2_aruco_interfaces:/home/pp/Tawan-pe-/install/lidar_bringup:/home/pp/Tawan-pe-/install/ired_rviz:/home/pp/Tawan-pe-/install/ired_navigation:/home/pp/Tawan-pe-/install/ired_bringup:/home/pp/Tawan-pe-/install/ired_msgs:/home/pp/Tawan-pe-/install/ired_aruco:/home/pp/Tawan-pe-/install/csm:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/ired_msgs
+[1.048s] -- Install configuration: ""
+[1.048s] -- Execute custom install script
+[1.048s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/rosidl_interfaces/ired_msgs
+[1.048s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.json
+[1.049s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.json
+[1.049s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.json
+[1.049s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.json
+[1.049s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.json
+[1.051s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__functions.h
+[1.051s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__struct.h
+[1.051s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.h
+[1.051s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__functions.h
+[1.051s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__struct.h
+[1.052s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.h
+[1.056s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__functions.h
+[1.056s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__struct.h
+[1.056s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.h
+[1.057s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__functions.h
+[1.057s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__struct.h
+[1.057s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.h
+[1.057s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/imu_data.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_control.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_data.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_speed.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__functions.h
+[1.058s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__struct.h
+[1.059s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.h
+[1.059s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/pid_tuning.h
+[1.059s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/library_path.sh
+[1.060s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/library_path.dsv
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_fastrtps_c.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_fastrtps_c.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_fastrtps_c.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_fastrtps_c.h
+[1.064s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__builder.hpp
+[1.065s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__struct.hpp
+[1.065s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__traits.hpp
+[1.065s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__type_support.hpp
+[1.065s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__builder.hpp
+[1.065s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__struct.hpp
+[1.066s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__traits.hpp
+[1.067s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__type_support.hpp
+[1.067s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__builder.hpp
+[1.067s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__struct.hpp
+[1.067s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__traits.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__type_support.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__builder.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__struct.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__traits.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__type_support.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/imu_data.hpp
+[1.069s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_control.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_data.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/motor_speed.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__builder.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__struct.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__traits.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__type_support.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/pid_tuning.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+[1.071s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_fastrtps_cpp.hpp
+[1.072s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_fastrtps_cpp.hpp
+[1.072s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_fastrtps_cpp.hpp
+[1.073s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.073s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_fastrtps_cpp.hpp
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_introspection_c.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_introspection_c.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_introspection_c.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_introspection_c.h
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_control__rosidl_typesupport_introspection_cpp.hpp
+[1.076s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_data__rosidl_typesupport_introspection_cpp.hpp
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/msg/detail/motor_speed__rosidl_typesupport_introspection_cpp.hpp
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/include/ired_msgs/ired_msgs/srv/detail/pid_tuning__rosidl_typesupport_introspection_cpp.hpp
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/pythonpath.sh
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/pythonpath.dsv
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/PKG-INFO
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/SOURCES.txt
+[1.077s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/dependency_links.txt
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs-2.0.1-py3.12.egg-info/top_level.txt
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/__init__.py
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_c.c
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/_ired_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.078s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/__init__.py
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_imu_data.py
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_imu_data_s.c
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_control.py
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_control_s.c
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_data.py
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_data_s.c
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_speed.py
+[1.079s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg/_motor_speed_s.c
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/__init__.py
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/_pid_tuning.py
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv/_pid_tuning_s.c
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_introspection_c.so
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/ired_msgs_s__rosidl_typesupport_c.so
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.idl
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.idl
+[1.080s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.idl
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.idl
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.idl
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/IMUData.msg
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorControl.msg
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorData.msg
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/msg/MotorSpeed.msg
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/srv/PIDTuning.srv
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/package_run_dependencies/ired_msgs
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/parent_prefix_path/ired_msgs
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/ament_prefix_path.sh
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/ament_prefix_path.dsv
+[1.081s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/path.sh
+[1.082s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/environment/path.dsv
+[1.082s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.bash
+[1.082s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.sh
+[1.082s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.zsh
+[1.082s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/local_setup.dsv
+[1.082s] -- Symlinking: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/package.dsv
+[1.088s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ament_index/resource_index/packages/ired_msgs
+[1.090s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgsConfig.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgsConfig-version.cmake
+[1.091s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/package.xml
+[1.091s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_c.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_c.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_c.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_c.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_introspection_cpp.so
+[1.092s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_typesupport_cpp.so
+[1.144s] Listing '/home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs'...
+[1.144s] Listing '/home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/msg'...
+[1.144s] Listing '/home/pp/RoboCup_Parking/install/ired_msgs/lib/python3.12/site-packages/ired_msgs/srv'...
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/lib/libired_msgs__rosidl_generator_py.so
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cExport.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_cppExport.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.156s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cExport.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cppExport.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/ired_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_pyExport.cmake
+[1.157s] -- Up-to-date: /home/pp/RoboCup_Parking/install/ired_msgs/share/ired_msgs/cmake/export_ired_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.222s] Invoked command in '/home/pp/RoboCup_Parking/build/ired_msgs' returned '0': CMAKE_PREFIX_PATH=/home/pp/RoboCup_Parking/install/rplidar_ros:/home/pp/RoboCup_Parking/install/ros2_laser_scan_matcher:/home/pp/RoboCup_Parking/install/ros2_aruco_interfaces:/home/pp/RoboCup_Parking/install/lidar_bringup:/home/pp/RoboCup_Parking/install/ired_rviz:/home/pp/RoboCup_Parking/install/station_pkg:/home/pp/RoboCup_Parking/install/station_manager:/home/pp/RoboCup_Parking/install/ros2_aruco:/home/pp/RoboCup_Parking/install/motion_control:/home/pp/RoboCup_Parking/install/ired_teleop:/home/pp/RoboCup_Parking/install/ired_movetogoal:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy:/home/pp/RoboCup_Parking/install/ired_navigation:/home/pp/RoboCup_Parking/install/ired_bringup:/home/pp/RoboCup_Parking/install/ired_msgs:/home/pp/RoboCup_Parking/install/ired_aruco:/home/pp/RoboCup_Parking/install/csm:/home/pp/Tawan-pe-/install/rplidar_ros:/home/pp/Tawan-pe-/install/ros2_laser_scan_matcher:/home/pp/Tawan-pe-/install/ros2_aruco_interfaces:/home/pp/Tawan-pe-/install/lidar_bringup:/home/pp/Tawan-pe-/install/ired_rviz:/home/pp/Tawan-pe-/install/ired_navigation:/home/pp/Tawan-pe-/install/ired_bringup:/home/pp/Tawan-pe-/install/ired_msgs:/home/pp/Tawan-pe-/install/ired_aruco:/home/pp/Tawan-pe-/install/csm:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/ired_msgs

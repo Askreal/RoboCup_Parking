@@ -1,1 +1,0 @@
-/home/pp/RoboCup_Parking/src/robot/ired_movetogoal/setup.py

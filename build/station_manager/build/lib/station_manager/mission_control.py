@@ -2,11 +2,10 @@ import rclpy
 from rclpy.node import Node
 from rclpy.action import ActionClient
 from geometry_msgs.msg import PoseStamped, TwistStamped, Vector3
-from std_msgs.msg import Bool
+from std_msgs.msg import Bool, String  # 🌟 เปลี่ยนมารับ String แทน ArucoMarkers
 from nav2_msgs.action import NavigateToPose
-# ⚠️ สมมติว่าใช้ ros2_aruco_interfaces ถ้าของคุณใช้ชื่ออื่นให้แก้ตรงนี้นะครับ
-from ros2_aruco_interfaces.msg import ArucoMarkers 
 from enum import Enum
+import math
 
 class MissionState(Enum):
     INIT = 0
@@ -26,13 +25,14 @@ class MissionControlNode(Node):
     def __init__(self):
         super().__init__('mission_control_node')
 
-        # ── 1. ตั้งค่า Waypoint (พิกัดหน้าแท่นชาร์จ) ───────────────────────────
-        # 🎯 ต้องเปลี่ยนตัวเลขพวกนี้ให้ตรงกับแผนที่ของคุณใน RViz2 นะครับ!
-        self.waypoint_a = self.create_pose(x=1.0, y=0.0, yaw=0.0)  # หน้าแท่นฝั่งล่าง
-        self.waypoint_b = self.create_pose(x=5.0, y=0.0, yaw=3.14) # หน้าแท่นฝั่งบน
-
-        self.station_a_id = 1
-        self.station_b_id = 2
+        # ── 1. ตั้งค่า Waypoint และชื่อสถานีเป้าหมาย ───────────────────────────
+        # 🎯 เอาพิกัดจาก RViz2 (Position X, Y และ Angle) มาใส่ตรงนี้ครับ
+        self.waypoint_b = self.create_pose(x=-2.1245, y=1.6124, yaw=-1.6553) # หน้าแท่นฝั่งบน
+        self.waypoint = self.create_pose(x=-1.7430, y=-0.5356, yaw=1.5436)
+        
+        # 🎯 ตั้งชื่อสถานีให้ตรงกับที่ Wizard เขียนไว้ในฐานข้อมูล
+        self.target_station_a = "Cyan_CS1_Input"   
+        self.target_station_b = "Magenta_CS1_Input"
 
         # ── 2. Publishers & Subscribers & Action Clients ──────────────────────
         self.nav_client = ActionClient(self, NavigateToPose, 'navigate_to_pose')
@@ -40,20 +40,20 @@ class MissionControlNode(Node):
         self.enable_pid_pub = self.create_publisher(Bool, '/enable_docking', 10)
         self.cmd_vel_pub = self.create_publisher(TwistStamped, '/cmd_vel', 10)
         
-        # คอยสอดแนมระยะจาก Lidar เพื่อดูว่า PID จอดเสร็จหรือยัง (X < 0.05)
+        # รับระยะจาก Lidar เพื่อดูว่า PID จอดเสร็จหรือยัง
         self.station_vector_sub = self.create_subscription(Vector3, '/station_vector', self.vector_callback, 10)
         self.current_distance_x = 999.0
 
-        # คอยดูป้าย Aruco
-        self.aruco_sub = self.create_subscription(ArucoMarkers, '/aruco_markers', self.aruco_callback, 10)
-        self.visible_aruco_ids = []
+        # 🌟 รับชื่อสถานีจาก The Perception Wizard
+        self.station_name_sub = self.create_subscription(String, '/current_station_name', self.station_name_callback, 10)
+        self.current_visible_station = ""
 
         # ── 3. State Machine Variables ────────────────────────────────────────
         self.state = MissionState.INIT
         self.next_state = MissionState.INIT
         self.state_start_time = 0.0
 
-        # รัน State Machine Loop ทุกๆ 0.1 วินาที (10Hz)
+        # รัน State Machine Loop 10Hz
         self.timer = self.create_timer(0.1, self.state_machine_loop)
 
         self.get_logger().info('🚀 Mission Control is READY! Waiting for Nav2 Server...')
@@ -61,99 +61,90 @@ class MissionControlNode(Node):
         self.get_logger().info('✅ Nav2 Server is UP! Starting Mission...')
         self.state = MissionState.NAV_TO_A
 
-    # ── 🧠 หัวใจหลัก: State Machine Loop ──────────────────────────────────────
+    # ── 🧠 State Machine Loop ─────────────────────────────────────────────────
     def state_machine_loop(self):
         now = self.get_clock().now().nanoseconds / 1e9
 
-        # ---------------------------------------------------------
-        # สเต็ปที่ 1: สั่ง Nav2 วิ่งไปแท่น A
+        # ------------------- สถานี A -------------------
         if self.state == MissionState.NAV_TO_A:
-            self.get_logger().info('🗺️ Navigating to Station A...')
+            self.get_logger().info(f'🗺️ Navigating to {self.target_station_a}...')
+            self.current_visible_station = "" # เคลียร์ความจำเก่าก่อนเริ่มวิ่ง
             self.send_nav_goal(self.waypoint_a)
             self.next_state = MissionState.CHECK_ID_A
             self.state = MissionState.WAITING_FOR_NAV
 
-        # สเต็ปที่ 2: ถึงที่หมาย เช็คป้าย Aruco ID=1
         elif self.state == MissionState.CHECK_ID_A:
-            if self.station_a_id in self.visible_aruco_ids:
-                self.get_logger().info('🎯 Found Aruco ID 1! Commencing Docking A...')
+            # 🌟 เช็คว่าชื่อสถานีที่กล้องเห็น ตรงกับเป้าหมายของเราไหม
+            if self.current_visible_station == self.target_station_a:
+                self.get_logger().info(f'🎯 Confirmed {self.target_station_a}! Commencing Docking...')
                 self.publish_enable_pid(True)
                 self.state = MissionState.DOCKING_A
             else:
-                self.get_logger().warn('👀 Looking for Station A (ID 1)...', throttle_duration_sec=2.0)
+                self.get_logger().warn(f'👀 Looking for {self.target_station_a}... (Currently seeing: {self.current_visible_station or "Nothing"})', throttle_duration_sec=2.0)
 
-        # สเต็ปที่ 3: รอ PID เสียบเข้าจอดจนจบ (เช็คจากระยะ X)
         elif self.state == MissionState.DOCKING_A:
-            if self.current_distance_x < 0.055:  # เข้าใกล้กว่า 5.5 cm ถือว่าเสร็จ!
-                self.get_logger().info('🔋 Docking A Complete! Starting charge...')
+            if self.current_distance_x < 0.055:  # เข้าใกล้กว่า 5.5 cm
+                self.get_logger().info('🔋 Docking Complete! Starting charge...')
                 self.state_start_time = now
                 self.state = MissionState.CHARGING_A
 
-        # สเต็ปที่ 4: ชาร์จแบต 5 วินาที
         elif self.state == MissionState.CHARGING_A:
-            if (now - self.state_start_time) > 5.0:
-                self.get_logger().info('⚡ Charge A complete. Undocking...')
-                self.publish_enable_pid(False)  # สั่งปิด PID
+            if (now - self.state_start_time) > 5.0: # รอ 5 วิ
+                self.get_logger().info('⚡ Action complete. Undocking...')
+                self.publish_enable_pid(False)  # ปิด PID
                 self.state_start_time = now
                 self.state = MissionState.UNDOCKING_A
 
-        # สเต็ปที่ 5: ถอยรถออกจากแท่น 3 วินาที
         elif self.state == MissionState.UNDOCKING_A:
             self.publish_reverse_velocity()
-            if (now - self.state_start_time) > 3.0:
+            if (now - self.state_start_time) > 3.0: # ถอยหลัง 3 วิ
                 self.publish_stop()
                 self.state = MissionState.NAV_TO_B
 
-        # ---------------------------------------------------------
-        # สเต็ปที่ 6: สั่ง Nav2 วิ่งไปแท่น B
+        # ------------------- สถานี B -------------------
         elif self.state == MissionState.NAV_TO_B:
-            self.get_logger().info('🗺️ Navigating to Station B...')
+            self.get_logger().info(f'🗺️ Navigating to {self.target_station_b}...')
+            self.current_visible_station = "" # เคลียร์ความจำเก่าก่อนเริ่มวิ่ง
             self.send_nav_goal(self.waypoint_b)
             self.next_state = MissionState.CHECK_ID_B
             self.state = MissionState.WAITING_FOR_NAV
 
-        # สเต็ปที่ 7: ถึงที่หมาย เช็คป้าย Aruco ID=2
         elif self.state == MissionState.CHECK_ID_B:
-            if self.station_b_id in self.visible_aruco_ids:
-                self.get_logger().info('🎯 Found Aruco ID 2! Commencing Docking B...')
+            # 🌟 เช็คชื่อเป้าหมายที่ 2
+            if self.current_visible_station == self.target_station_b:
+                self.get_logger().info(f'🎯 Confirmed {self.target_station_b}! Commencing Docking...')
                 self.publish_enable_pid(True)
                 self.state = MissionState.DOCKING_B
             else:
-                self.get_logger().warn('👀 Looking for Station B (ID 2)...', throttle_duration_sec=2.0)
+                self.get_logger().warn(f'👀 Looking for {self.target_station_b}... (Currently seeing: {self.current_visible_station or "Nothing"})', throttle_duration_sec=2.0)
 
-        # สเต็ปที่ 8: รอ PID เสียบเข้าจอด
         elif self.state == MissionState.DOCKING_B:
             if self.current_distance_x < 0.055:
-                self.get_logger().info('🔋 Docking B Complete! Starting charge...')
+                self.get_logger().info('🔋 Docking Complete! Starting charge...')
                 self.state_start_time = now
                 self.state = MissionState.CHARGING_B
 
-        # สเต็ปที่ 9: ชาร์จแบต 5 วินาที
         elif self.state == MissionState.CHARGING_B:
             if (now - self.state_start_time) > 5.0:
-                self.get_logger().info('⚡ Charge B complete. Undocking...')
-                self.publish_enable_pid(False)  # สั่งปิด PID
+                self.get_logger().info('⚡ Action complete. Undocking...')
+                self.publish_enable_pid(False)  
                 self.state_start_time = now
                 self.state = MissionState.UNDOCKING_B
 
-        # สเต็ปที่ 10: ถอยรถออกจากแท่น 3 วินาที แล้ววนกลับไปแท่น A ใหม่!
         elif self.state == MissionState.UNDOCKING_B:
             self.publish_reverse_velocity()
             if (now - self.state_start_time) > 3.0:
                 self.publish_stop()
-                self.state = MissionState.NAV_TO_A  # 🌟 วนลูปกลับไปเริ่มต้นใหม่!
+                self.state = MissionState.NAV_TO_A  # วนลูปกลับไปที่ A ใหม่!
 
         elif self.state == MissionState.WAITING_FOR_NAV:
-            # รอเงียบๆ จนกว่า Nav2 Action จะทำงานเสร็จ
             pass
 
-    # ── ฟังก์ชันตัวช่วยต่างๆ (Helpers) ─────────────────────────────────────────
+    # ── ฟังก์ชันตัวช่วยต่างๆ ───────────────────────────────────────────────────
 
     def send_nav_goal(self, pose):
         goal_msg = NavigateToPose.Goal()
         goal_msg.pose = pose
-        
-        # ส่งเป้าหมายไปหา Nav2 และผูกฟังก์ชันแจ้งเตือนตอนเสร็จ
         send_goal_future = self.nav_client.send_goal_async(goal_msg)
         send_goal_future.add_done_callback(self.nav_goal_response_callback)
 
@@ -162,20 +153,18 @@ class MissionControlNode(Node):
         if not goal_handle.accepted:
             self.get_logger().error('❌ Nav2 rejected the goal!')
             return
-        # ถ้า Nav2 ยอมรับเป้าหมาย ให้รอจนกว่าจะวิ่งถึง
         result_future = goal_handle.get_result_async()
         result_future.add_done_callback(self.nav_result_callback)
 
     def nav_result_callback(self, future):
         self.get_logger().info('✅ Arrived at Waypoint!')
-        # พอวิ่งถึงที่หมายปุ๊บ ให้ State Machine ไปทำสเต็ปต่อไป (CHECK_ID)
         self.state = self.next_state
 
-    def aruco_callback(self, msg):
-        self.visible_aruco_ids = list(msg.marker_ids)
+    # 🌟 ฟังก์ชันรับชื่อสถานีจากโหนดของ Wizard
+    def station_name_callback(self, msg):
+        self.current_visible_station = msg.data
 
     def vector_callback(self, msg):
-        # สอดแนมระยะจาก Lidar เพื่อดูว่า PID วิ่งเข้าใกล้เป้าหมายหรือยัง
         self.current_distance_x = abs(msg.x)
 
     def publish_enable_pid(self, is_enable):
@@ -187,7 +176,7 @@ class MissionControlNode(Node):
         cmd = TwistStamped()
         cmd.header.stamp = self.get_clock().now().to_msg()
         cmd.header.frame_id = 'base_link'
-        cmd.twist.linear.x = -0.15  # ถอยหลังด้วยความเร็ว -0.15 m/s
+        cmd.twist.linear.x = -0.15
         self.cmd_vel_pub.publish(cmd)
 
     def publish_stop(self):
@@ -197,13 +186,10 @@ class MissionControlNode(Node):
         self.cmd_vel_pub.publish(cmd)
 
     def create_pose(self, x, y, yaw):
-        # แปลง x,y,yaw เป็น PoseStamped สำหรับ Nav2
         pose = PoseStamped()
         pose.header.frame_id = 'map'
         pose.pose.position.x = float(x)
         pose.pose.position.y = float(y)
-        # คำนวณ Quaternion จากมุม Yaw (แกน Z)
-        import math
         pose.pose.orientation.z = math.sin(yaw / 2.0)
         pose.pose.orientation.w = math.cos(yaw / 2.0)
         return pose
@@ -214,7 +200,7 @@ def main(args=None):
     try:
         rclpy.spin(node)
     except KeyboardInterrupt:
-        node.get_logger().info('Shutting down Mission Control...')
+        pass
     finally:
         node.destroy_node()
         rclpy.shutdown()

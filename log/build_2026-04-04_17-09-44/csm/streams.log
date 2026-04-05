@@ -1,0 +1,51 @@
+[0.083s] Invoking command in '/home/pp/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/cms -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/csm
+[1.055s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.056s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.056s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.056s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.056s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.057s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.057s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.057s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.057s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.057s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.057s] -- Configuring done (0.8s)
+[1.057s] -- Generating done (0.0s)
+[1.057s] -- Build files have been written to: /home/pp/RoboCup_Parking/build/csm
+[1.066s] Invoked command in '/home/pp/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pp/RoboCup_Parking/src/robot/cms -DCMAKE_INSTALL_PREFIX=/home/pp/RoboCup_Parking/install/csm
+[1.067s] Invoking command in '/home/pp/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/csm -- -j12 -l12
+[1.232s] [100%] Built target csm
+[1.535s] Invoked command in '/home/pp/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pp/RoboCup_Parking/build/csm -- -j12 -l12
+[1.536s] Invoking command in '/home/pp/RoboCup_Parking/build/csm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/csm
+[1.545s] -- Install configuration: ""
+[1.546s] -- Execute custom install script
+[1.546s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/lib/libcsm.so
+[1.547s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/algos.h
+[1.547s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/csm.h
+[1.547s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/laser_data.h
+[1.548s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/laser_data_inline.h
+[1.548s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/csm/restrict.h
+[1.549s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/..//include/gsl_eigen/gsl_eigen.h
+[1.549s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/resource/csm
+[1.550s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/include/../gsl_eigen/gsl_eigen.h
+[1.551s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/library_path.sh
+[1.551s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/library_path.dsv
+[1.551s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/package_run_dependencies/csm
+[1.552s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/parent_prefix_path/csm
+[1.552s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.sh
+[1.552s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/ament_prefix_path.dsv
+[1.553s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/path.sh
+[1.553s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/environment/path.dsv
+[1.553s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.bash
+[1.553s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.sh
+[1.555s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.zsh
+[1.555s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/local_setup.dsv
+[1.555s] -- Symlinking: /home/pp/RoboCup_Parking/install/csm/share/csm/package.dsv
+[1.572s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/ament_index/resource_index/packages/csm
+[1.572s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.572s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.573s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/ament_cmake_export_libraries-extras.cmake
+[1.573s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig.cmake
+[1.574s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/cmake/csmConfig-version.cmake
+[1.574s] -- Up-to-date symlink: /home/pp/RoboCup_Parking/install/csm/share/csm/package.xml
+[1.577s] Invoked command in '/home/pp/RoboCup_Parking/build/csm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pp/Tawan-pe-/install/station_pkg:/home/pp/Tawan-pe-/install/station_manager:/home/pp/Tawan-pe-/install/ros2_aruco:/home/pp/Tawan-pe-/install/motion_control:/home/pp/Tawan-pe-/install/ired_teleop:/home/pp/Tawan-pe-/install/ired_movetogoal:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pp/RoboCup_Parking/build/csm

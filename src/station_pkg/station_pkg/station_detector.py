@@ -38,9 +38,9 @@ class StationDetector(Node):
 
         # --- การตั้งค่าหุ่นยนต์ (Calibration) ---
 
-        self.robot_offset = 0.19  
+        self.robot_offset = 0.20  
 
-        self.min_range = 0.25      # กรองจุดที่ใกล้ตัวเกินไป (ป้องกันการมองเห็นตัวเอง)
+        self.min_range = 0.21      # กรองจุดที่ใกล้ตัวเกินไป (ป้องกันการมองเห็นตัวเอง)
 
         self.max_range = 3.0       # ระยะไกลสุดที่สนใจ
 
@@ -171,44 +171,27 @@ class StationDetector(Node):
         # 3. ประมวลผลด้วย RANSAC
 
         if len(valid_points) > 0:
-
             result = self.fit_line_to_points(np.array(valid_points))
-
             
-
             if result:
-
                 cx, cy, herr = result
-
                 
-
                 # สร้าง Message ส่งออก
-
                 vec = Vector3()
-
-                # ระยะจากหน้าหุ่น (Bumper) = ระยะจากกลางหุ่น - ค่า Offset
-
                 vec.x = float(cx - self.robot_offset) 
-
                 vec.y = float(cy)
-
-                vec.z = math.radians(float(herr)) # ค่า Orientation (องศา)
-
+                vec.z = math.radians(float(herr)) 
                 
-
                 self.publisher_.publish(vec)
-
                 
-
                 # แสดงผลในหน้าจอ Terminal
-
-                self.get_logger().info(f"DETECTED -> X: {vec.x:.3f}m (Face), Y: {vec.y:.3f}m, Z: {vec.z:.1f}deg")
-
+                self.get_logger().info(f"STATION -> X: {vec.x:.3f}m, Y: {vec.y:.3f}m, Z: {vec.z:.3f}rad")
             else:
-
-                # กรณีมองเห็นจุดแต่หาเส้นตรงไม่เจอ
-
-                pass
+                # ถ้าเข้าเงื่อนไขนี้ แปลว่า RANSAC พัง หรือจุดกระจัดกระจายเกินไป
+                self.get_logger().warn(f"⚠️ RANSAC fail! (have {len(valid_points)} points but can not create line)")
+        else:
+            # ถ้าเข้าเงื่อนไขนี้ แปลว่าโดนกรองทิ้งหมดเลยตั้งแต่ขั้นตอน fov หรือ min_range
+            self.get_logger().warn("🚨 Can not see the station! ")
 
 
 

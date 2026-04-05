@@ -4,6 +4,3 @@ source;share/station_manager/hook/pythonpath.sh
 source;share/station_manager/hook/ament_prefix_path.ps1
 source;share/station_manager/hook/ament_prefix_path.dsv
 source;share/station_manager/hook/ament_prefix_path.sh
-source;../../build/station_manager/share/station_manager/hook/pythonpath_develop.ps1
-source;../../build/station_manager/share/station_manager/hook/pythonpath_develop.dsv
-source;../../build/station_manager/share/station_manager/hook/pythonpath_develop.sh
