@@ -3,6 +3,7 @@ from rclpy.node import Node
 from geometry_msgs.msg import TwistStamped, Vector3
 from std_msgs.msg import Bool   # 🌟 นำเข้าชนิดข้อความ Bool สำหรับสวิตช์เปิด/ปิด
 import math
+from docking_stopwatch import DockingStopwatch
 
 class OmniDockingController(Node):
     def __init__(self):
@@ -11,6 +12,8 @@ class OmniDockingController(Node):
         # ── 🌟 State ควบคุมการเปิด/ปิด ───────────────────────────────────────
         self.is_enabled = False  # เริ่มต้นให้ "ปิด" ไว้ก่อน เพื่อให้ Nav2 ขับได้
         self.docking_complete = False
+        self.stopwatch = DockingStopwatch(logger=self.get_logger())
+
 
         # ── Publishers & Subscribers ──────────────────────────────────────────
         self.cmd_pub = self.create_publisher(TwistStamped, '/cmd_vel', 10)
@@ -29,7 +32,7 @@ class OmniDockingController(Node):
             self.enable_callback,
             10
         )
-
+        
         # ── PID Gains ─────────────────────────────────────────────────────────
         self.kp_x   = 0.5;  self.ki_x   = 0.01;  self.kd_x   = 0.05
         self.kp_y   = 1.2;  self.ki_y   = 0.01;  self.kd_y   = 0.05
@@ -85,6 +88,8 @@ class OmniDockingController(Node):
             self.get_logger().info('🟢 PID Docking ENABLED! Taking control from Nav2.')
             self.reset_internal_states()  # ล้างค่าเก่าทิ้งให้หมด เริ่มต้นใหม่แบบคลีนๆ
             self.is_enabled = True
+            self.is_enabled = True
+            self.stopwatch.start() 
         
         elif not msg.data and self.is_enabled:
             # เปลี่ยนจาก เปิด -> ปิด
@@ -115,6 +120,13 @@ class OmniDockingController(Node):
         if current_x < self.goal_x:
             self.get_logger().info('🎯 Docking Complete!')
             self.docking_complete = True
+            elapsed = self.stopwatch.stop() # ← stop and log time
+            self.get_logger().info(
+                f'🎯 Docking Complete in {DockingStopwatch.format(elapsed)}'
+                f' | Sessions: {self.stopwatch.session_count}'
+                f' | Best: {DockingStopwatch.format(self.stopwatch.best_time)}'
+            )
+            self.publish_stop()
             self.publish_stop()
             # ส่งค้างไว้แบบนี้ State Machine (ผู้จัดการ) จะเป็นคนรับรู้เองว่าจอดเสร็จแล้ว แล้วสั่ง Disable เราทีหลัง
             return
@@ -237,6 +249,8 @@ class OmniDockingController(Node):
     @staticmethod
     def _clamp(value: float, limit: float) -> float:
         return max(min(value, limit), -limit)
+
+
 
 def main(args=None):
     rclpy.init(args=args)
