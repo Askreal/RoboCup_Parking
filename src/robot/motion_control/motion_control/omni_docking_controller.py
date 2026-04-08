@@ -1,23 +1,59 @@
 import rclpy
 from rclpy.node import Node
 from geometry_msgs.msg import TwistStamped, Vector3
-from std_msgs.msg import Bool   # 🌟 นำเข้าชนิดข้อความ Bool สำหรับสวิตช์เปิด/ปิด
+from std_msgs.msg import Bool
 import math
-from docking_stopwatch import DockingStopwatch
+import time
+
+
+# ── Inlined DockingStopwatch (removed external module dependency) ─────────────
+class DockingStopwatch:
+    def __init__(self, logger=None):
+        self.logger        = logger
+        self.session_count = 0
+        self.best_time     = None
+        self._start_time   = None
+
+    def start(self):
+        self._start_time = time.monotonic()
+        if self.logger:
+            self.logger.info('⏱️  Stopwatch started.')
+
+    def stop(self) -> float:
+        if self._start_time is None:
+            return 0.0
+        elapsed = time.monotonic() - self._start_time
+        self._start_time = None
+        self.session_count += 1
+        if self.best_time is None or elapsed < self.best_time:
+            self.best_time = elapsed
+        if self.logger:
+            self.logger.info(f'⏱️  Stopwatch stopped: {self.format(elapsed)}')
+        return elapsed
+
+    @staticmethod
+    def format(seconds: float) -> str:
+        if seconds is None:
+            return 'N/A'
+        m = int(seconds // 60)
+        s = seconds % 60
+        return f'{m}m {s:.2f}s' if m > 0 else f'{s:.2f}s'
+
+
+# ─────────────────────────────────────────────────────────────────────────────
 
 class OmniDockingController(Node):
     def __init__(self):
         super().__init__('omni_docking_controller')
 
-        # ── 🌟 State ควบคุมการเปิด/ปิด ───────────────────────────────────────
-        self.is_enabled = False  # เริ่มต้นให้ "ปิด" ไว้ก่อน เพื่อให้ Nav2 ขับได้
+        # ── State ควบคุมการเปิด/ปิด ───────────────────────────────────────
+        self.is_enabled = False
         self.docking_complete = False
         self.stopwatch = DockingStopwatch(logger=self.get_logger())
 
-
         # ── Publishers & Subscribers ──────────────────────────────────────────
         self.cmd_pub = self.create_publisher(TwistStamped, '/cmd_vel', 10)
-        
+
         self.error_sub = self.create_subscription(
             Vector3,
             '/station_vector',
@@ -25,24 +61,26 @@ class OmniDockingController(Node):
             10
         )
 
-        # 🌟 สวิตช์กุญแจรถ (รับค่า True/False เพื่อเปิด/ปิดการทำงาน)
         self.enable_sub = self.create_subscription(
             Bool,
             '/enable_docking',
             self.enable_callback,
             10
         )
-        
-        # ── PID Gains ─────────────────────────────────────────────────────────
-        self.kp_x   = 0.5;  self.ki_x   = 0.01;  self.kd_x   = 0.05
-        self.kp_y   = 1.2;  self.ki_y   = 0.01;  self.kd_y   = 0.05
-        self.kp_yaw = 0.8;  self.ki_yaw = 0.02;  self.kd_yaw = 0.1
+
+        # ── Velocity Limits ───────────────────────────
+        self.max_linear  = 0.5    # was 0.3 — allow faster approach
+        self.max_angular = 0.6    # was 0.5 — slightly faster yaw
+
+        # ── PID Gains ─────────────────────────────────
+        self.kp_x   = 0.8;  self.ki_x   = 0.01;  self.kd_x   = 0.05  # was 0.5
+        self.kp_y   = 1.2;  self.ki_y   = 0.01;  self.kd_y   = 0.05  # unchanged, already good
+        self.kp_yaw = 1.0;  self.ki_yaw = 0.02;  self.kd_yaw = 0.1   # was 0.8
+
 
         # ── Velocity Limits ───────────────────────────────────────────────────
-        self.max_linear  = 0.3    # m/s
-        self.max_angular = 0.5    # rad/s
-        self.min_vel_x   = 0.08   
-        self.min_vel_y   = 0.06   
+        self.min_vel_x   = 0.08
+        self.min_vel_y   = 0.06
 
         # ── Deadband ──────────────────────────────────────────────────────────
         self.deadband_xy  = 0.008
@@ -53,26 +91,28 @@ class OmniDockingController(Node):
         self.phase_2_threshold = 0.40
         self.phase_3_threshold = 0.15
 
-        self.x_speed_phase1 = self.max_linear           
-        self.x_speed_phase2 = self.max_linear * 0.3     
-        self.x_speed_phase3 = self.max_linear * 0.3     
-        self.x_speed_phase4 = self.max_linear * 0.15    
+        # ── Speed per phase ────────────────────────────
+        self.x_speed_phase1 = self.max_linear           # 0.50 m/s — was 0.30
+        self.x_speed_phase2 = self.max_linear * 0.4     # 0.20 m/s — was 0.09
+        self.x_speed_phase3 = self.max_linear * 0.4     # 0.20 m/s — was 0.09
+        self.x_speed_phase4 = self.max_linear * 0.2     # 0.10 m/s — was 0.045
+
 
         # ── Docking Settings ──────────────────────────────────────────────────
-        self.goal_x = 0.05    
-        
-        self.gate_y   = 0.015   
+        self.goal_x = 0.05
+
+        self.gate_y   = 0.015
         self.gate_yaw = 0.15
-        self.gate_pass_required = 3   
-        
-        self.bailout_y      = 0.05    
-        self.bailout_yaw    = 0.20    
-        self.backup_target  = 0.20    
+        self.gate_pass_required = 2
+
+        self.bailout_y      = 0.05
+        self.bailout_yaw    = 0.20
+        self.backup_target  = 0.20
 
         # ── PID State ─────────────────────────────────────────────────────────
         self.integral_limit = 0.3
         self.dt = 0.05
-        self.reset_internal_states() # 🌟 แยกฟังก์ชัน Reset ออกมาเพื่อให้เคลียร์ค่าได้ตอนถูกเปิดใหม่
+        self.reset_internal_states()
 
         # ── Watchdog ──────────────────────────────────────────────────────────
         self.watchdog_timeout = 0.5
@@ -81,27 +121,23 @@ class OmniDockingController(Node):
 
         self.get_logger().info('✅ Omni Docking Controller Ready! (Currently DISABLED, waiting for Nav2)')
 
-    # ── 🌟 ฟังก์ชันจัดการสวิตช์เปิด/ปิด ─────────────────────────────────────────
+    # ── Enable/Disable switch ────────────────────────────────────────────────
     def enable_callback(self, msg: Bool):
         if msg.data and not self.is_enabled:
-            # เปลี่ยนจาก ปิด -> เปิด
             self.get_logger().info('🟢 PID Docking ENABLED! Taking control from Nav2.')
-            self.reset_internal_states()  # ล้างค่าเก่าทิ้งให้หมด เริ่มต้นใหม่แบบคลีนๆ
+            self.reset_internal_states()
             self.is_enabled = True
-            self.is_enabled = True
-            self.stopwatch.start() 
-        
+            self.stopwatch.start()
+
         elif not msg.data and self.is_enabled:
-            # เปลี่ยนจาก เปิด -> ปิด
             self.get_logger().info('🔴 PID Docking DISABLED! Yielding control back to Nav2.')
             self.is_enabled = False
-            self.publish_stop() # เบรกหุ่นให้หยุดนิ่งก่อนคืนพวงมาลัยให้ Nav2
+            self.publish_stop()
 
-    # ── 🌟 ฟังก์ชันล้างความจำ ───────────────────────────────────────────────────
+    # ── Reset internal state ─────────────────────────────────────────────────
     def reset_internal_states(self):
-        """ รีเซ็ตค่าสะสมต่างๆ ของ PID และระบบประตู เพื่อเตรียมเข้าจอดรอบใหม่ """
-        self.integral   = [0.0, 0.0, 0.0]
-        self.prev_error = [0.0, 0.0, 0.0]
+        self.integral        = [0.0, 0.0, 0.0]
+        self.prev_error      = [0.0, 0.0, 0.0]
         self.gate_pass_count = 0
         self.gate_committed  = False
         self.backing_up      = False
@@ -109,7 +145,6 @@ class OmniDockingController(Node):
 
     # ─────────────────────────────────────────────────────────────────────────
     def error_callback(self, msg):
-        # 🌟 ถ้าสวิตช์ปิดอยู่ หรือจอดเสร็จแล้ว ให้เมินข้อความนี้ไปเลย! (ไม่แย่ง Nav2 ส่ง cmd_vel)
         if not self.is_enabled or self.docking_complete:
             return
 
@@ -118,9 +153,8 @@ class OmniDockingController(Node):
 
         # ── 1. Docking complete check ─────────────────────────────────────────
         if current_x < self.goal_x:
-            self.get_logger().info('🎯 Docking Complete!')
             self.docking_complete = True
-            elapsed = self.stopwatch.stop() # ← stop and log time
+            elapsed = self.stopwatch.stop()
             self.get_logger().info(
                 f'🎯 Docking Complete in {DockingStopwatch.format(elapsed)}'
                 f' | Sessions: {self.stopwatch.session_count}'
@@ -128,7 +162,6 @@ class OmniDockingController(Node):
             )
             self.publish_stop()
             self.publish_stop()
-            # ส่งค้างไว้แบบนี้ State Machine (ผู้จัดการ) จะเป็นคนรับรู้เองว่าจอดเสร็จแล้ว แล้วสั่ง Disable เราทีหลัง
             return
 
         # ── 2. Bailout check ──────────────────────────────────────────────────
@@ -145,7 +178,7 @@ class OmniDockingController(Node):
                 cmd = TwistStamped()
                 cmd.header.stamp = self.get_clock().now().to_msg()
                 cmd.header.frame_id = 'base_link'
-                cmd.twist.linear.x = -self.x_speed_phase3   # reverse
+                cmd.twist.linear.x = -self.x_speed_phase3
                 self.cmd_pub.publish(cmd)
                 return
             else:
@@ -153,9 +186,9 @@ class OmniDockingController(Node):
                 self.get_logger().info('✅ Backed up, resuming alignment.')
 
         # ── 4. Deadband ───────────────────────────────────────────────────────
-        error_x   = msg.x   if abs(msg.x) >= self.deadband_xy  else 0.0
-        error_y   = msg.y   if abs(msg.y) >= self.deadband_xy  else 0.0
-        error_yaw = msg.z   if abs(msg.z) >= self.deadband_yaw else 0.0
+        error_x   = msg.x if abs(msg.x) >= self.deadband_xy  else 0.0
+        error_y   = msg.y if abs(msg.y) >= self.deadband_xy  else 0.0
+        error_yaw = msg.z if abs(msg.z) >= self.deadband_yaw else 0.0
 
         # ── 5. PID calculation ────────────────────────────────────────────────
         errors  = [error_x, error_y, error_yaw]
@@ -197,8 +230,10 @@ class OmniDockingController(Node):
                 y_ready   = abs(error_y)   < self.gate_y
                 yaw_ready = abs(error_yaw) < self.gate_yaw
 
-                if y_ready and yaw_ready: self.gate_pass_count += 1
-                else: self.gate_pass_count = 0
+                if y_ready and yaw_ready:
+                    self.gate_pass_count += 1
+                else:
+                    self.gate_pass_count = 0
 
                 if self.gate_pass_count >= self.gate_pass_required:
                     self.gate_committed = True
@@ -220,20 +255,21 @@ class OmniDockingController(Node):
 
         # ── 8. Overcome motor deadzone ────────────────────────────────────────
         if phase == 3 and x_limit == 0.0 and abs(cmd.twist.linear.y) > 0.001:
-            cmd.twist.linear.y = math.copysign(max(abs(cmd.twist.linear.y), self.min_vel_y), cmd.twist.linear.y)
+            cmd.twist.linear.y = math.copysign(
+                max(abs(cmd.twist.linear.y), self.min_vel_y), cmd.twist.linear.y)
 
         if phase == 4 and abs(cmd.twist.linear.x) > 0.001:
-            cmd.twist.linear.x = math.copysign(max(abs(cmd.twist.linear.x), self.min_vel_x), cmd.twist.linear.x)
+            cmd.twist.linear.x = math.copysign(
+                max(abs(cmd.twist.linear.x), self.min_vel_x), cmd.twist.linear.x)
 
         # ── 9. Publish ────────────────────────────────────────────────────────
         self.cmd_pub.publish(cmd)
 
     # ─────────────────────────────────────────────────────────────────────────
     def watchdog_callback(self):
-        # 🌟 ถ้าระบบโดนปิดอยู่ หรือจอดเสร็จแล้ว ไม่ต้องสน Watchdog
         if not self.is_enabled or self.docking_complete:
             return
-            
+
         elapsed = (self.get_clock().now() - self.last_msg_time).nanoseconds / 1e9
         if elapsed > self.watchdog_timeout:
             self.get_logger().debug(f'⚠️ No message for {elapsed:.1f}s — stopping.')
@@ -251,7 +287,6 @@ class OmniDockingController(Node):
         return max(min(value, limit), -limit)
 
 
-
 def main(args=None):
     rclpy.init(args=args)
     node = OmniDockingController()
@@ -264,6 +299,7 @@ def main(args=None):
             node.publish_stop()
             node.destroy_node()
             rclpy.shutdown()
+
 
 if __name__ == '__main__':
     main()
